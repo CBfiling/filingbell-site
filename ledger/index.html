@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=e487b1b8d6">
+<link rel="stylesheet" href="../site.css?v=7f6248c8cf">
 <script>try{var t=localStorage.getItem('fb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <script src="../theme.js?v=34ea638ee7" defer></script>
 </head>
@@ -65,18 +65,25 @@
 
   <h2 id="verify">Check it yourself</h2>
   <ol>
-    <li>Download a record, for example <code>ledger/5.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
+    <li>Download a record, for example <code>ledger/6.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
     <li>Open the record: its <code>prev_sha256</code> must equal the fingerprint of the record before it.</li>
     <li>Or check the whole chain at once with <code>scripts/verify_ledger.py</code>, which reads <a href="../ledger/index.json"><code>ledger/index.json</code></a> and every record.</li>
   </ol>
 
   <h2 id="records">Records</h2>
-  <p>5 records since 2026-11-24, covering 223 alerts.</p>
+  <p>6 records since 2026-11-24, covering 223 alerts.</p>
   <div class="data-frame">
     <table class="data-table">
       <caption>Ledger records, newest first</caption>
       <thead><tr><th scope="col">#</th><th scope="col">Day</th><th scope="col">Alerts</th><th scope="col">SHA-256</th><th scope="col">Record</th></tr></thead>
       <tbody>
+        <tr>
+          <td data-label="#">6</td>
+          <td data-label="Day"><time datetime="2026-11-29">2026-11-29</time></td>
+          <td data-label="Alerts">0</td>
+          <td data-label="SHA-256"><code class="hash">7b917c22e47a57aa827f99a5da50d455c3958b1527c1328e8e0580b6706e4992</code></td>
+          <td data-label="Record"><a class="edgar" href="../ledger/6.json">ledger/6.json</a></td>
+        </tr>
         <tr>
           <td data-label="#">5</td>
           <td data-label="Day"><time datetime="2026-11-28">2026-11-28</time></td>
@@ -136,6 +143,7 @@
   <nav class="footer-nav" aria-label="About FilingBell">
     <ul>
       <li><a href="../methodology/index.html">Methodology</a></li>
+      <li><a href="../live-record/index.html">Live record</a></li>
       <li><a href="../track-record/index.html">Track record</a></li>
       <li><a href="../ledger/index.html" aria-current="page">Alert ledger</a></li>
       <li><a href="../status/index.html">Status</a></li>

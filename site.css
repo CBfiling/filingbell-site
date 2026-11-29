@@ -637,3 +637,12 @@ a.edgar { font-family: var(--mono); font-size: 12.5px; white-space: nowrap; }
 .prose .ref-table td { color: var(--fg); }
 .name-list { columns: 2 16em; column-gap: 28px; font-family: var(--mono); font-size: 13px; }
 .name-list li { break-inside: avoid; margin-bottom: 4px; font-size: 13px; }
+/* Live record (filingbell/site/live.py) */
+.month-nav { font-family: var(--mono); font-size: 13px; margin: 24px 0 8px; line-height: 2; }
+.month-nav a { color: var(--accent); }
+.terms { margin-top: 6px; font-size: 13px; }
+.terms summary { cursor: pointer; color: var(--accent); }
+.terms .facts li { margin: 6px 0; }
+.terms .quote { font-size: 12.5px; margin-top: 2px; overflow-wrap: anywhere; }
+.prose .data-table .terms li, .prose .data-table .terms p { color: var(--card-fg); font-size: 13px; }
+.prose .data-table .terms .muted { color: var(--card-dim); }
