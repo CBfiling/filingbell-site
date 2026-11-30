@@ -1,0 +1,1489 @@
+{
+ "components": {
+  "schemas": {
+   "Alert": {
+    "properties": {
+     "accession_number": {
+      "example": "0001213900-26-119274",
+      "type": "string"
+     },
+     "category": {
+      "type": "string"
+     },
+     "company": {
+      "type": "string"
+     },
+     "edgar_url": {
+      "format": "uri",
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "facts": {
+      "items": {
+       "properties": {
+        "term": {
+         "type": "string"
+        },
+        "value": {
+         "type": "string"
+        }
+       },
+       "type": "object"
+      },
+      "type": "array"
+     },
+     "filed_date": {
+      "format": "date",
+      "type": "string"
+     },
+     "form_type": {
+      "type": "string"
+     },
+     "label": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "ticker": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "tradingview_url": {
+      "format": "uri",
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "type": "object"
+   },
+   "AlertList": {
+    "properties": {
+     "count": {
+      "type": "integer"
+     },
+     "history_days": {
+      "type": "integer"
+     },
+     "note": {
+      "type": "string"
+     },
+     "plan": {
+      "type": "string"
+     },
+     "plan_limit": {
+      "description": "Present when the plan left rows out.",
+      "type": "string"
+     },
+     "results": {
+      "items": {
+       "$ref": "#/components/schemas/Alert"
+      },
+      "type": "array"
+     }
+    },
+    "required": [
+     "plan",
+     "count",
+     "results",
+     "note"
+    ],
+    "type": "object"
+   },
+   "Error": {
+    "properties": {
+     "error": {
+      "properties": {
+       "code": {
+        "type": "string"
+       },
+       "message": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "code",
+       "message"
+      ],
+      "type": "object"
+     },
+     "note": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "error"
+    ],
+    "type": "object"
+   },
+   "WebhookEvent": {
+    "description": "Webhook body (POSTed to your URL).",
+    "properties": {
+     "created_at": {
+      "format": "date-time",
+      "type": "string"
+     },
+     "data": {
+      "properties": {
+       "accession_number": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "alert_url": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "category": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "cik": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "company": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "edgar_url": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "filed_date": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "form_type": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "label": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "ledger_seq": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "sec_accepted_at": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "sent_at": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       },
+       "ticker": {
+        "type": [
+         "string",
+         "integer",
+         "null"
+        ]
+       }
+      },
+      "type": "object"
+     },
+     "id": {
+      "type": "string"
+     },
+     "note": {
+      "type": "string"
+     },
+     "type": {
+      "const": "alert.created"
+     }
+    },
+    "type": "object"
+   }
+  },
+  "securitySchemes": {
+   "apiKey": {
+    "bearerFormat": "fbk_ API key",
+    "scheme": "bearer",
+    "type": "http"
+   }
+  }
+ },
+ "info": {
+  "description": "Special-situation events found by software rules in public SEC filings: merger agreements, going-private deals, tender offers, 13D stakes, insider buying clusters, delistings and more. The same alerts as the FilingBell site, email and MCP connector; every row links to the filing on SEC.gov. SEC filing data only: no prices, market caps or returns. Labels come from software rules and can be wrong; check the filing.\n\nAuthentication: `Authorization: Bearer fbk_...` (an API key from your account). Each request counts against your plan's daily limit (midnight UTC reset); responses carry `X-RateLimit-Limit` and `X-RateLimit-Remaining`.\n\nWebhooks (plans with webhooks): FilingBell POSTs each new alert as JSON with headers `FilingBell-Event-Id`, `FilingBell-Timestamp` (unix seconds) and `FilingBell-Signature` = `v1=` + hex HMAC-SHA256 of `<event id>.<timestamp>.<raw body>` with your signing secret. Compare in constant time and reject timestamps older than 5 minutes. Any 2xx answer counts as delivered; otherwise it is retried after 1, 5, 30, 120, 360, 720, 1440 minutes, then dropped.\n\nFilingBell surfaces public SEC filings for information only. It is not investment advice and does not recommend buying or selling any security. Check every detail in the SEC filing at edgar_url.",
+  "license": {
+   "name": "Proprietary"
+  },
+  "title": "FilingBell API",
+  "version": "1.0.0"
+ },
+ "openapi": "3.1.0",
+ "paths": {
+  "/v1/alerts": {
+   "get": {
+    "description": "Newest FilingBell alerts from SEC filings, newest first, within the plan's history. Same rows as the site's feed and the daily email.",
+    "operationId": "list_alerts",
+    "parameters": [
+     {
+      "description": "Earliest filed date, YYYY-MM-DD.",
+      "example": "2026-11-24",
+      "in": "query",
+      "name": "since",
+      "required": false,
+      "schema": {
+       "format": "date",
+       "type": "string"
+      }
+     },
+     {
+      "description": "Only these categories (repeat the parameter).",
+      "example": [
+       "Merger Agreement"
+      ],
+      "explode": true,
+      "in": "query",
+      "name": "category",
+      "required": false,
+      "schema": {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      },
+      "style": "form"
+     },
+     {
+      "description": "Rows to return (the plan caps it).",
+      "example": 20,
+      "in": "query",
+      "name": "limit",
+      "required": false,
+      "schema": {
+       "minimum": 1,
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/AlertList"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Newest alerts",
+    "tags": [
+     "Alerts"
+    ]
+   }
+  },
+  "/v1/categories": {
+   "get": {
+    "description": "The kinds of SEC filing events FilingBell detects, with recent alert counts.",
+    "operationId": "list_categories",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Categories",
+    "tags": [
+     "Reference"
+    ]
+   }
+  },
+  "/v1/companies/{ticker}": {
+   "get": {
+    "description": "Every alert for one ticker (within the plan's history) and what later filings reported for alerts FilingBell published.",
+    "operationId": "get_company",
+    "parameters": [
+     {
+      "description": "Ticker.",
+      "example": "RAIN",
+      "in": "path",
+      "name": "ticker",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "description": "Rows to return (the plan caps it).",
+      "example": 20,
+      "in": "query",
+      "name": "limit",
+      "required": false,
+      "schema": {
+       "minimum": 1,
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/AlertList"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "404": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not found"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "One company",
+    "tags": [
+     "Alerts"
+    ]
+   }
+  },
+  "/v1/filings/{accession_number}": {
+   "get": {
+    "description": "What FilingBell found in one filing (with the quoted sentence), deal terms read from it, SEC acceptance time, live-record outcome and links.",
+    "operationId": "get_filing",
+    "parameters": [
+     {
+      "description": "SEC accession number.",
+      "example": "0001213900-26-119274",
+      "in": "path",
+      "name": "accession_number",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "404": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not found"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "One filing",
+    "tags": [
+     "Alerts"
+    ]
+   }
+  },
+  "/v1/openapi.json": {
+   "get": {
+    "description": "No key needed.",
+    "operationId": "get_openapi",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     }
+    },
+    "security": [],
+    "summary": "This API's OpenAPI document",
+    "tags": [
+     "Reference"
+    ]
+   }
+  },
+  "/v1/search": {
+   "get": {
+    "description": "Search by text (company, label, filing facts), ticker, category, form type and filed dates.",
+    "operationId": "search_alerts",
+    "parameters": [
+     {
+      "description": "Text to match.",
+      "example": "tender",
+      "in": "query",
+      "name": "q",
+      "required": false,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "description": "Ticker.",
+      "example": "RAIN",
+      "in": "query",
+      "name": "ticker",
+      "required": false,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "description": "A category name from /v1/categories.",
+      "example": "Merger Agreement",
+      "in": "query",
+      "name": "category",
+      "required": false,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "description": "SEC form type.",
+      "example": "8-K",
+      "in": "query",
+      "name": "form_type",
+      "required": false,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "description": "Earliest filed date.",
+      "in": "query",
+      "name": "date_from",
+      "required": false,
+      "schema": {
+       "format": "date",
+       "type": "string"
+      }
+     },
+     {
+      "description": "Latest filed date.",
+      "in": "query",
+      "name": "date_to",
+      "required": false,
+      "schema": {
+       "format": "date",
+       "type": "string"
+      }
+     },
+     {
+      "description": "Rows to return (the plan caps it).",
+      "example": 20,
+      "in": "query",
+      "name": "limit",
+      "required": false,
+      "schema": {
+       "minimum": 1,
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/AlertList"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Search alerts",
+    "tags": [
+     "Alerts"
+    ]
+   }
+  },
+  "/v1/track-record": {
+   "get": {
+    "description": "For each alert in the public ledger, what later SEC filings reported. Counts of later filings only; not a success rate or a measure of past performance.",
+    "operationId": "get_track_record",
+    "parameters": [
+     {
+      "description": "A category name from /v1/categories.",
+      "example": "Merger Agreement",
+      "in": "query",
+      "name": "category",
+      "required": false,
+      "schema": {
+       "type": "string"
+      }
+     },
+     {
+      "description": "Rows to return (the plan caps it).",
+      "example": 20,
+      "in": "query",
+      "name": "limit",
+      "required": false,
+      "schema": {
+       "minimum": 1,
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Live record",
+    "tags": [
+     "Record"
+    ]
+   }
+  },
+  "/v1/usage": {
+   "get": {
+    "description": "Your plan, its daily call limit and the calls used today (UTC).",
+    "operationId": "get_usage",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Your usage today",
+    "tags": [
+     "Account"
+    ]
+   }
+  },
+  "/v1/watchlist": {
+   "get": {
+    "description": "Tickers you chose to follow (paid plans). Needs a plan with `watchlist`.",
+    "operationId": "get_watchlist",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Your watchlist",
+    "tags": [
+     "Watchlist"
+    ]
+   }
+  },
+  "/v1/watchlist/alerts": {
+   "get": {
+    "description": "Default: the last 7 days. Needs a plan with `watchlist`.",
+    "operationId": "list_watchlist_alerts",
+    "parameters": [
+     {
+      "description": "Earliest filed date, YYYY-MM-DD.",
+      "example": "2026-11-24",
+      "in": "query",
+      "name": "since",
+      "required": false,
+      "schema": {
+       "format": "date",
+       "type": "string"
+      }
+     },
+     {
+      "description": "Rows to return (the plan caps it).",
+      "example": 20,
+      "in": "query",
+      "name": "limit",
+      "required": false,
+      "schema": {
+       "minimum": 1,
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/AlertList"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Alerts for your watchlist",
+    "tags": [
+     "Watchlist"
+    ]
+   }
+  },
+  "/v1/watchlist/{ticker}": {
+   "delete": {
+    "description": " Needs a plan with `watchlist`.",
+    "operationId": "remove_from_watchlist",
+    "parameters": [
+     {
+      "description": "Ticker.",
+      "example": "RAIN",
+      "in": "path",
+      "name": "ticker",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "404": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not found"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Stop following a ticker",
+    "tags": [
+     "Watchlist"
+    ]
+   },
+   "put": {
+    "description": "Add a ticker you chose. The list only filters the same alerts everyone gets. Needs a plan with `watchlist`.",
+    "operationId": "add_to_watchlist",
+    "parameters": [
+     {
+      "description": "Ticker.",
+      "example": "RAIN",
+      "in": "path",
+      "name": "ticker",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "404": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not found"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Follow a ticker",
+    "tags": [
+     "Watchlist"
+    ]
+   }
+  },
+  "/v1/webhooks": {
+   "get": {
+    "description": "Webhooks on your account (never their signing secrets). Needs a plan with `webhooks`.",
+    "operationId": "list_webhooks",
+    "parameters": [],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Your webhooks",
+    "tags": [
+     "Webhooks"
+    ]
+   },
+   "post": {
+    "description": "FilingBell POSTs each new alert (the same alerts as the daily email) to this HTTPS URL, signed with HMAC-SHA256. The signing secret is in this response only. Needs a plan with `webhooks`.",
+    "operationId": "create_webhook",
+    "parameters": [],
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "additionalProperties": false,
+        "properties": {
+         "categories": {
+          "description": "Only these categories (default all).",
+          "items": {
+           "type": "string"
+          },
+          "type": "array"
+         },
+         "url": {
+          "description": "https:// URL on a public host, port 443.",
+          "format": "uri",
+          "type": "string"
+         }
+        },
+        "required": [
+         "url"
+        ],
+        "type": "object"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "201": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Add a webhook",
+    "tags": [
+     "Webhooks"
+    ]
+   }
+  },
+  "/v1/webhooks/{webhook_id}": {
+   "delete": {
+    "description": "Stops deliveries; pending ones are dropped. Needs a plan with `webhooks`.",
+    "operationId": "delete_webhook",
+    "parameters": [
+     {
+      "description": "Webhook id.",
+      "example": 1,
+      "in": "path",
+      "name": "webhook_id",
+      "required": true,
+      "schema": {
+       "minimum": 1,
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      },
+      "description": "OK"
+     },
+     "400": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Bad request"
+     },
+     "401": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "No or bad API key"
+     },
+     "403": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not in your plan, or account disabled"
+     },
+     "404": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Not found"
+     },
+     "429": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      },
+      "description": "Daily call limit reached"
+     }
+    },
+    "summary": "Delete a webhook",
+    "tags": [
+     "Webhooks"
+    ]
+   }
+  }
+ },
+ "security": [
+  {
+   "apiKey": []
+  }
+ ],
+ "tags": [
+  {
+   "name": "Alerts"
+  },
+  {
+   "name": "Record"
+  },
+  {
+   "name": "Reference"
+  },
+  {
+   "name": "Account"
+  },
+  {
+   "name": "Watchlist"
+  },
+  {
+   "name": "Webhooks"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data dictionary — FilingBell</title>
+<meta name="description" content="Every field FilingBell publishes in its API, feed, sample data, alert ledger and webhooks, with its categories and sources.">
+<link rel="canonical" href="https://cbfiling.github.io/filingbell-site/data-dictionary/">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" type="image/png" href="../favicon.png?v=30dc208ea3">
+
+<meta property="og:site_name" content="FilingBell">
+<meta property="og:title" content="Data dictionary — FilingBell">
+<meta property="og:description" content="Every field FilingBell publishes, explained.">
+<meta property="og:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cbfiling.github.io/filingbell-site/data-dictionary/">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Data dictionary — FilingBell">
+<meta name="twitter:description" content="Every field FilingBell publishes, explained.">
+<meta name="twitter:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css?v=d627200f2f">
+<script>try{var t=localStorage.getItem('fb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script src="../theme.js?v=34ea638ee7" defer></script>
+</head>
+<body>
+
+<nav class="wrap" aria-label="Main">
+  <a class="logo" href="../index.html">Filing<b>Bell</b></a>
+  <div class="nav-right">
+    <div class="nav-links">SEC EDGAR &middot; 8-K, Form 4, 13D/G, 13F &middot; Daily</div>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" hidden><span aria-hidden="true">&#9680;</span><span class="visually-hidden">Dark theme</span></button>
+  </div>
+  <ul class="nav-menu">
+    <li><a href="../feed/index.html">Feed</a></li>
+    <li><a href="../special-situations/index.html">Special situations</a></li>
+    <li><a href="../insiders/index.html">Insiders</a></li>
+    <li><a href="../institutions/index.html">Institutions</a></li>
+    <li><a href="../daily/index.html">Daily</a></li>
+  </ul>
+</nav>
+
+<main>
+<article class="page-head wrap prose">
+  <div class="section-label"><a class="text-link" href="../api/index.html">Developers</a></div>
+  <h1 class="page-title">Data dictionary</h1>
+  <p class="lead">Every field FilingBell publishes: in the API, the feed, the sample data, the alert ledger and webhooks. All of it comes from public SEC filings on EDGAR.</p>
+
+  <h2 id="conventions">Conventions</h2>
+  <ul class="prose-list">
+    <li>Times are UTC, in ISO 8601 (<code>2026-11-24T20:43:03+00:00</code>). Dates are filing dates as EDGAR lists them (<code>YYYY-MM-DD</code>, US/Eastern). Pages show US/Eastern.</li>
+    <li>An alert is one filing and one company: the strongest finding in that filing about that company, at rule strength 2 or more (the same bar as the daily email). Findings that link two filings (for example a 13D stake followed by a deal) are alerts of their own.</li>
+    <li>Labels and facts are read from filing text by software rules. They can be wrong; the filing at <code>edgar_url</code> is the authority.</li>
+  </ul>
+
+  <h2 id="alert">Alert fields</h2>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>API results, feed and sample rows</caption>
+      <thead><tr><th scope="col">Field</th><th scope="col">Type</th><th scope="col">Meaning</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Field"><code>accession_number</code></td><td data-label="Type">text</td><td data-label="Meaning">SEC accession number of the filing, e.g. 0001213900-26-119274. Unique per filing.</td></tr>
+        <tr><td data-label="Field"><code>company</code></td><td data-label="Type">text</td><td data-label="Meaning">The company the alert is about (the subject or issuer), as named in EDGAR.</td></tr>
+        <tr><td data-label="Field"><code>ticker</code></td><td data-label="Type">text or null</td><td data-label="Meaning">Its ticker where FilingBell could match one to the company&#39;s SEC CIK; null otherwise (private companies, funds, some foreign issuers).</td></tr>
+        <tr><td data-label="Field"><code>filed_date</code></td><td data-label="Type">date</td><td data-label="Meaning">Filing date as EDGAR lists it (YYYY-MM-DD, US/Eastern).</td></tr>
+        <tr><td data-label="Field"><code>form_type</code></td><td data-label="Type">text</td><td data-label="Meaning">SEC form, e.g. 8-K, SC TO-T, 4, SCHEDULE 13D.</td></tr>
+        <tr><td data-label="Field"><code>category</code></td><td data-label="Type">text</td><td data-label="Meaning">FilingBell category (list below).</td></tr>
+        <tr><td data-label="Field"><code>label</code></td><td data-label="Type">text</td><td data-label="Meaning">What the software rule found, e.g. Signed Merger Agreement.</td></tr>
+        <tr><td data-label="Field"><code>source</code></td><td data-label="Type">text</td><td data-label="Meaning">Which kind of filings it came from (list below).</td></tr>
+        <tr><td data-label="Field"><code>facts</code></td><td data-label="Type">list</td><td data-label="Meaning">Term and value pairs read from the filing (items, shares, value, filer...). Read by software; check the filing.</td></tr>
+        <tr><td data-label="Field"><code>edgar_url</code></td><td data-label="Type">URL</td><td data-label="Meaning">The filing on SEC.gov.</td></tr>
+        <tr><td data-label="Field"><code>tradingview_url</code></td><td data-label="Type">URL or null</td><td data-label="Meaning">A link to the ticker&#39;s chart on TradingView (a link only; FilingBell holds no market data).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The sample files add <code>alert_url</code> (the alert's FilingBell page) and give <code>facts</code> as one text cell. Sample: <a class="text-link" href="../sample/alerts.csv"><code>sample/alerts.csv</code></a> and <a class="text-link" href="../sample/alerts.json"><code>sample/alerts.json</code></a> (812 alerts from the last 30 days). In the CSV, a cell that would start with <code>=</code>, <code>+</code>, <code>-</code> or <code>@</code> starts with an apostrophe so spreadsheets don't run it as a formula.</p>
+
+  <h2 id="categories">Categories</h2>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>Categories and the labels in each</caption>
+      <thead><tr><th scope="col">Category</th><th scope="col">Labels</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Category">13G Stake</td><td data-label="Labels">13G Amendment; New 13G Stake</td></tr>
+        <tr><td data-label="Category">Agreement</td><td data-label="Labels">Material Agreement Terminated; Material Definitive Agreement</td></tr>
+        <tr><td data-label="Category">Change in Control</td><td data-label="Labels">Change in Control</td></tr>
+        <tr><td data-label="Category">Completed Transaction</td><td data-label="Labels">Completed Acquisition or Disposition</td></tr>
+        <tr><td data-label="Category">Deal Update</td><td data-label="Labels">Going-Private Statement Amended (13E-3/A); Merger Agreement Update</td></tr>
+        <tr><td data-label="Category">Defensive Measure</td><td data-label="Labels">Shareholder Rights Plan Adopted</td></tr>
+        <tr><td data-label="Category">Distress</td><td data-label="Labels">Bankruptcy or Receivership; Obligation Accelerated or Increased</td></tr>
+        <tr><td data-label="Category">Going-Private Proposal</td><td data-label="Labels">Going-Private Proposal</td></tr>
+        <tr><td data-label="Category">Going-Private Transaction</td><td data-label="Labels">Going-Private Transaction Statement (13E-3)</td></tr>
+        <tr><td data-label="Category">Insider Purchase</td><td data-label="Labels">Insider Purchase Reported; Large Insider Purchase Reported; Purchases by 3+ Insiders Within 30 Days</td></tr>
+        <tr><td data-label="Category">Investment Company</td><td data-label="Labels">Investment Company Tender Offer, Merger or Registration Filing</td></tr>
+        <tr><td data-label="Category">Linked Filings</td><td data-label="Labels">13D Stake and Purchases by 3+ Insiders Within 90 Days; 13D Stake and Strategic-Review 8-K Within 90 Days; 13D Stake and Tracked Manager&#39;s 13F New or Larger Position Within 120 Days; 13D Stake, Purchases by 3+ Insiders and Strategic-Review 8-K Within 90 Days; Insider Purchases and Strategic-Review 8-K Within 90 Days</td></tr>
+        <tr><td data-label="Category">Listing Status</td><td data-label="Labels">Common Stock Removed from Exchange Listing (Form 25); Debt, Preferred, Warrant or Fund Shares Removed from Listing (Form 25); Delisting Notice or Listing Deficiency; Deregistration Under Section 12(g) (Form 15); Deregistration of Listed Securities (Form 15); Exchange Delisting for Failure to Meet Listing Standards; Suspension of Reporting Obligations (Form 15-15D)</td></tr>
+        <tr><td data-label="Category">Management Change</td><td data-label="Labels">Director or Officer Change</td></tr>
+        <tr><td data-label="Category">Manager Holdings (13F)</td><td data-label="Labels">Manager Disclosed New Position; Manager Reported 50%+ Fewer Shares; Manager Reported 50%+ More Shares; Position No Longer in Manager&#39;s 13F</td></tr>
+        <tr><td data-label="Category">Merger Agreement</td><td data-label="Labels">Signed Merger Agreement</td></tr>
+        <tr><td data-label="Category">Merger Vote</td><td data-label="Labels">Definitive Merger Proxy Filed; Preliminary Merger Proxy Filed; Preliminary SPAC Business-Combination Proxy; SPAC Business-Combination Proxy Filed</td></tr>
+        <tr><td data-label="Category">Ownership Stake</td><td data-label="Labels">13D Amendment; 13D Stake: Item 4 States Plans for the Company; New 13D Stake</td></tr>
+        <tr><td data-label="Category">Process Ended</td><td data-label="Labels">Merger Agreement Terminated; Strategic Review Concluded</td></tr>
+        <tr><td data-label="Category">Registration</td><td data-label="Labels">Exchange Registration on Form 10 (Often a Spin-Off); Form 10 Registration Amended; Form 10 Registration Under Section 12(g)</td></tr>
+        <tr><td data-label="Category">Strategic Review</td><td data-label="Labels">Acquisition Proposal Received; Engaged a Financial Advisor; Exploring Strategic Alternatives; Reviewing Strategic Alternatives; Special Committee Formed; Strategic Alternatives Process</td></tr>
+        <tr><td data-label="Category">Tender Offer</td><td data-label="Labels">Board Response to Tender Offer (Schedule 14D-9); Issuer Tender Offer for Its Own Shares; Tender Offer Filing Amended; Tender Offer Pre-Commencement Communication; Tender Offer for the Company&#39;s Shares; Third-Party Tender Offer Launched</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="sources">Sources</h2>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>Value of <code>source</code> and the filings behind it</caption>
+      <thead><tr><th scope="col">Key</th><th scope="col">Filings</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Key"><code>form8k</code></td><td data-label="Filings">8-K</td></tr>
+        <tr><td data-label="Key"><code>events</code></td><td data-label="Filings">Tender, proxy &amp; listing forms</td></tr>
+        <tr><td data-label="Key"><code>crosslink</code></td><td data-label="Filings">Linked filings</td></tr>
+        <tr><td data-label="Key"><code>form4</code></td><td data-label="Filings">Form 4</td></tr>
+        <tr><td data-label="Key"><code>sc13d</code></td><td data-label="Filings">Schedule 13D/G</td></tr>
+        <tr><td data-label="Key"><code>form13f</code></td><td data-label="Filings">Form 13F</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The API's <code>source</code> field holds the name in the right-hand column. The <a class="text-link" href="../learn/index.html">Learn</a> guides explain each kind of filing.</p>
+
+  <h2 id="ledger">Alert ledger fields</h2>
+  <p>Each <a class="text-link" href="../ledger/index.html">ledger</a> record is <code>{version, seq, day, prev_sha256, alerts}</code>; its SHA-256 covers the exact bytes. Each alert in it has:</p>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>Fields of a ledger alert</caption>
+      <thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Field"><code>accession_no</code></td><td data-label="Meaning">SEC accession number.</td></tr>
+        <tr><td data-label="Field"><code>signal_type</code></td><td data-label="Meaning">Internal rule key, e.g. 8k.merger_agreement.</td></tr>
+        <tr><td data-label="Field"><code>cik</code></td><td data-label="Meaning">SEC CIK of the company the alert is about.</td></tr>
+        <tr><td data-label="Field"><code>company</code></td><td data-label="Meaning">Company name.</td></tr>
+        <tr><td data-label="Field"><code>ticker</code></td><td data-label="Meaning">Ticker, or null.</td></tr>
+        <tr><td data-label="Field"><code>form_type</code></td><td data-label="Meaning">SEC form.</td></tr>
+        <tr><td data-label="Field"><code>filed_date</code></td><td data-label="Meaning">Filing date (YYYY-MM-DD).</td></tr>
+        <tr><td data-label="Field"><code>accepted_at</code></td><td data-label="Meaning">When EDGAR accepted the filing (UTC).</td></tr>
+        <tr><td data-label="Field"><code>first_seen_at</code></td><td data-label="Meaning">When FilingBell first downloaded it (UTC).</td></tr>
+        <tr><td data-label="Field"><code>sent_at</code></td><td data-label="Meaning">When the alert email went out (UTC).</td></tr>
+        <tr><td data-label="Field"><code>strength</code></td><td data-label="Meaning">Rule strength 1 to 5, fixed per kind of event by FilingBell&#39;s rules (not a rating of the company and not a prediction).</td></tr>
+        <tr><td data-label="Field"><code>label</code></td><td data-label="Meaning">What the rule found.</td></tr>
+        <tr><td data-label="Field"><code>url</code></td><td data-label="Meaning">The filing on SEC.gov.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="webhooks">Webhook body</h2>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>JSON POSTed to a webhook (see <a href="../api/index.html#webhooks">signing</a>)</caption>
+      <thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Field"><code>type</code></td><td data-label="Meaning">Always alert.created.</td></tr>
+        <tr><td data-label="Field"><code>id</code></td><td data-label="Meaning">The alert&#39;s id (also its page: /a/&lt;id&gt;/). Same as the FilingBell-Event-Id header.</td></tr>
+        <tr><td data-label="Field"><code>created_at</code></td><td data-label="Meaning">When the alert was sent (UTC).</td></tr>
+        <tr><td data-label="Field"><code>data</code></td><td data-label="Meaning">accession_number, cik, company, ticker, form_type, filed_date, label, category, sec_accepted_at, sent_at, ledger_seq, edgar_url, alert_url.</td></tr>
+        <tr><td data-label="Field"><code>note</code></td><td data-label="Meaning">The not-investment-advice note.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</article>
+</main>
+
+<footer class="wrap">
+  <h2>Join the waitlist for the daily digest.</h2>
+  <form class="signup" action="https://formspree.io/f/mbdnkwqj" method="POST">
+    <label for="footer-email" class="visually-hidden">Email address</label>
+    <input type="hidden" name="_subject" value="New FilingBell waitlist signup">
+    <input type="email" id="footer-email" name="email" placeholder="you@email.com" autocomplete="email" required>
+    <button class="cta" type="submit">Join the waitlist</button>
+  </form>
+  <div class="form-note">Join the waitlist &mdash; we'll email you when the daily digest opens. <a class="text-link" href="../privacy/index.html">Privacy</a></div>
+  <nav class="footer-nav" aria-label="About FilingBell">
+    <ul>
+      <li><a href="../methodology/index.html">Methodology</a></li>
+      <li><a href="../live-record/index.html">Live record</a></li>
+      <li><a href="../track-record/index.html">Track record</a></li>
+      <li><a href="../ledger/index.html">Alert ledger</a></li>
+      <li><a href="../metrics/index.html">Speed and volume</a></li>
+      <li><a href="../learn/index.html">Learn</a></li>
+      <li><a href="../glossary/index.html">Glossary</a></li>
+      <li><a href="../for-funds/index.html">For funds</a></li>
+      <li><a href="../api/index.html" aria-current="page">API</a></li>
+      <li><a href="../connect/index.html">Claude &amp; ChatGPT</a></li>
+      <li><a href="../status/index.html">Status</a></li>
+      <li><a href="../privacy/index.html">Privacy</a></li>
+    </ul>
+  </nav>
+  <div class="disclaimer">FilingBell surfaces public SEC filings for informational purposes only. It is not investment advice and does not recommend buying or selling any security. Always read the primary filing before making a decision. Data is drawn from SEC EDGAR and may be delayed, incomplete or contain parsing errors. FilingBell is not affiliated with or endorsed by the SEC.</div>
+</footer>
+
+</body>
+</html>

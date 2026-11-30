@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speed and volume — FilingBell</title>
+<meta name="description" content="How long FilingBell takes from SEC acceptance to the alert email, how many alerts it sends and whether each daily run happened, measured from the public alert ledger.">
+<link rel="canonical" href="https://cbfiling.github.io/filingbell-site/metrics/">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" type="image/png" href="../favicon.png?v=30dc208ea3">
+
+<meta property="og:site_name" content="FilingBell">
+<meta property="og:title" content="Speed and volume — FilingBell">
+<meta property="og:description" content="FilingBell speed and volume, from the public alert ledger.">
+<meta property="og:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cbfiling.github.io/filingbell-site/metrics/">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Speed and volume — FilingBell">
+<meta name="twitter:description" content="FilingBell speed and volume, from the public alert ledger.">
+<meta name="twitter:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css?v=d627200f2f">
+<script>try{var t=localStorage.getItem('fb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script src="../theme.js?v=34ea638ee7" defer></script>
+</head>
+<body>
+
+<nav class="wrap" aria-label="Main">
+  <a class="logo" href="../index.html">Filing<b>Bell</b></a>
+  <div class="nav-right">
+    <div class="nav-links">SEC EDGAR &middot; 8-K, Form 4, 13D/G, 13F &middot; Daily</div>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" hidden><span aria-hidden="true">&#9680;</span><span class="visually-hidden">Dark theme</span></button>
+  </div>
+  <ul class="nav-menu">
+    <li><a href="../feed/index.html">Feed</a></li>
+    <li><a href="../special-situations/index.html">Special situations</a></li>
+    <li><a href="../insiders/index.html">Insiders</a></li>
+    <li><a href="../institutions/index.html">Institutions</a></li>
+    <li><a href="../daily/index.html">Daily</a></li>
+  </ul>
+</nav>
+
+<main>
+<article class="page-head wrap prose">
+  <div class="section-label">Record</div>
+  <h1 class="page-title">Speed and volume</h1>
+  <p class="lead">How long FilingBell takes from the moment the SEC accepts a filing to the alert email, how many alerts it finds, and whether each daily run happened. Measured from the <a href="../ledger/index.html">alert ledger</a> and rebuilt after every daily run.</p>
+
+  <div class="notice">
+    <p>These numbers describe how the software runs. They are not investment performance and say nothing about how any stock did. Today FilingBell checks EDGAR once a day, so most alerts go out the day after the SEC accepts the filing. Faster checking is being tested and is not live.</p>
+  </div>
+
+  <h2 id="speed">Speed</h2>
+  <p>Alerts sent from 2026-11-24 to 2026-11-28 (the ledger's last 30 days): 223 of 223 with an SEC acceptance time. From SEC acceptance to the alert email: <strong>median 22.6 h</strong>, 90th percentile 31.9 h. From SEC acceptance to FilingBell first downloading the filing: median 22.6 h, 90th percentile 31.9 h.</p>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>SEC acceptance to alert email, by day the alerts were sent (last 30 days)</caption>
+      <thead><tr><th scope="col">Sent</th><th scope="col">Alerts</th><th scope="col">Median</th><th scope="col">90th percentile</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Sent">2026-11-28</td><td data-label="Alerts">30</td><td data-label="Median">21.1 h</td><td data-label="90th percentile">24.7 h</td></tr>
+        <tr><td data-label="Sent">2026-11-26</td><td data-label="Alerts">59</td><td data-label="Median">22.5 h</td><td data-label="90th percentile">31.0 h</td></tr>
+        <tr><td data-label="Sent">2026-11-25</td><td data-label="Alerts">60</td><td data-label="Median">22.8 h</td><td data-label="90th percentile">32.5 h</td></tr>
+        <tr><td data-label="Sent">2026-11-24</td><td data-label="Alerts">74</td><td data-label="Median">23.5 h</td><td data-label="90th percentile">33.3 h</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>SEC acceptance to alert email, by kind of filing (last 30 days)</caption>
+      <thead><tr><th scope="col">Filings</th><th scope="col">Alerts</th><th scope="col">Median</th><th scope="col">90th percentile</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Filings">Linked filings</td><td data-label="Alerts">4</td><td data-label="Median">23.7 h</td><td data-label="90th percentile">32.9 h</td></tr>
+        <tr><td data-label="Filings">Tender, proxy &amp; listing forms</td><td data-label="Alerts">14</td><td data-label="Median">29.4 h</td><td data-label="90th percentile">3.8 days</td></tr>
+        <tr><td data-label="Filings">Form 4</td><td data-label="Alerts">68</td><td data-label="Median">22.5 h</td><td data-label="90th percentile">30.5 h</td></tr>
+        <tr><td data-label="Filings">8-K</td><td data-label="Alerts">90</td><td data-label="Median">22.6 h</td><td data-label="90th percentile">33.0 h</td></tr>
+        <tr><td data-label="Filings">Schedule 13D/G</td><td data-label="Alerts">47</td><td data-label="Median">22.1 h</td><td data-label="90th percentile">30.3 h</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">Days with no alerts sent have a ledger record with no alerts, so they have no timing.</p>
+
+  <h2 id="volume">Volume</h2>
+  <p>Last 30 days (filed 2026-11-01 to 2026-11-30): <strong>812</strong> alerts out of 9907 SEC filings FilingBell read. Last 7 days: 187.</p>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>Alerts by category, last 30 days</caption>
+      <thead><tr><th scope="col">Category</th><th scope="col">Alerts</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Category">Insider Purchase</td><td data-label="Alerts">325</td></tr>
+        <tr><td data-label="Category">Manager Holdings (13F)</td><td data-label="Alerts">110</td></tr>
+        <tr><td data-label="Category">Listing Status</td><td data-label="Alerts">83</td></tr>
+        <tr><td data-label="Category">Ownership Stake</td><td data-label="Alerts">76</td></tr>
+        <tr><td data-label="Category">13G Stake</td><td data-label="Alerts">48</td></tr>
+        <tr><td data-label="Category">Merger Agreement</td><td data-label="Alerts">36</td></tr>
+        <tr><td data-label="Category">Completed Transaction</td><td data-label="Alerts">25</td></tr>
+        <tr><td data-label="Category">Deal Update</td><td data-label="Alerts">21</td></tr>
+        <tr><td data-label="Category">Tender Offer</td><td data-label="Alerts">20</td></tr>
+        <tr><td data-label="Category">Defensive Measure</td><td data-label="Alerts">16</td></tr>
+        <tr><td data-label="Category">Strategic Review</td><td data-label="Alerts">12</td></tr>
+        <tr><td data-label="Category">Merger Vote</td><td data-label="Alerts">11</td></tr>
+        <tr><td data-label="Category">Change in Control</td><td data-label="Alerts">9</td></tr>
+        <tr><td data-label="Category">Linked Filings</td><td data-label="Alerts">5</td></tr>
+        <tr><td data-label="Category">Going-Private Proposal</td><td data-label="Alerts">4</td></tr>
+        <tr><td data-label="Category">Distress</td><td data-label="Alerts">3</td></tr>
+        <tr><td data-label="Category">Going-Private Transaction</td><td data-label="Alerts">3</td></tr>
+        <tr><td data-label="Category">Registration</td><td data-label="Alerts">3</td></tr>
+        <tr><td data-label="Category">Process Ended</td><td data-label="Alerts">2</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>Alerts by kind of filing, last 30 days</caption>
+      <thead><tr><th scope="col">Filings</th><th scope="col">Alerts</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Filings">Linked filings</td><td data-label="Alerts">5</td></tr>
+        <tr><td data-label="Filings">Tender, proxy &amp; listing forms</td><td data-label="Alerts">49</td></tr>
+        <tr><td data-label="Filings">Form 13F</td><td data-label="Alerts">110</td></tr>
+        <tr><td data-label="Filings">Form 4</td><td data-label="Alerts">325</td></tr>
+        <tr><td data-label="Filings">8-K</td><td data-label="Alerts">199</td></tr>
+        <tr><td data-label="Filings">Schedule 13D/G</td><td data-label="Alerts">124</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">Counted by the date the filing was dated, including filings from before the ledger began, so this can be larger than the number of alerts timed above.</p>
+
+  <h2 id="uptime">Daily runs</h2>
+  <p>Daily runs in the last 30 days: Sent: 14.
+ Newest ledger record: 2026-11-30. No day since the ledger began is missing a record.</p>
+  <p class="muted">Every run that sends the email adds a ledger record, also on days with no alerts, so a missing day means no alert email went out that day. Run details: <a href="../status/index.html">status</a>.</p>
+
+  <h2 id="method">How these are measured</h2>
+  <ul>
+    <li><strong>SEC acceptance</strong> is the time EDGAR accepted the filing, as EDGAR records it (the filing's index page or submission header). <strong>First downloaded</strong> is when FilingBell first stored it. <strong>Sent</strong> is when the daily alert email went out (today to a private list; subscriber emails start at launch). All three are in each alert of the public ledger.</li>
+    <li>Delays are worked out per alert. Alerts without an acceptance time are counted but not timed.</li>
+    <li>Median and 90th percentile use the nearest-rank method, so each figure is one real alert's delay.</li>
+    <li>Alert counts use the same selection as the feed and the daily email (one row per filing and company, strength 2 or more), by the day the filing was dated.</li>
+  </ul>
+  <p>Download the figures: <a href="../metrics/metrics.json"><code>metrics/metrics.json</code></a>. Anyone can recompute the speed figures from the <a href="../ledger/index.html">ledger files</a>.</p>
+</article>
+</main>
+
+<footer class="wrap">
+  <h2>Join the waitlist for the daily digest.</h2>
+  <form class="signup" action="https://formspree.io/f/mbdnkwqj" method="POST">
+    <label for="footer-email" class="visually-hidden">Email address</label>
+    <input type="hidden" name="_subject" value="New FilingBell waitlist signup">
+    <input type="email" id="footer-email" name="email" placeholder="you@email.com" autocomplete="email" required>
+    <button class="cta" type="submit">Join the waitlist</button>
+  </form>
+  <div class="form-note">Join the waitlist &mdash; we'll email you when the daily digest opens. <a class="text-link" href="../privacy/index.html">Privacy</a></div>
+  <nav class="footer-nav" aria-label="About FilingBell">
+    <ul>
+      <li><a href="../methodology/index.html">Methodology</a></li>
+      <li><a href="../live-record/index.html">Live record</a></li>
+      <li><a href="../track-record/index.html">Track record</a></li>
+      <li><a href="../ledger/index.html">Alert ledger</a></li>
+      <li><a href="../metrics/index.html" aria-current="page">Speed and volume</a></li>
+      <li><a href="../learn/index.html">Learn</a></li>
+      <li><a href="../glossary/index.html">Glossary</a></li>
+      <li><a href="../for-funds/index.html">For funds</a></li>
+      <li><a href="../api/index.html">API</a></li>
+      <li><a href="../connect/index.html">Claude &amp; ChatGPT</a></li>
+      <li><a href="../status/index.html">Status</a></li>
+      <li><a href="../privacy/index.html">Privacy</a></li>
+    </ul>
+  </nav>
+  <div class="disclaimer">FilingBell surfaces public SEC filings for informational purposes only. It is not investment advice and does not recommend buying or selling any security. Always read the primary filing before making a decision. Data is drawn from SEC EDGAR and may be delayed, incomplete or contain parsing errors. FilingBell is not affiliated with or endorsed by the SEC.</div>
+</footer>
+
+</body>
+</html>

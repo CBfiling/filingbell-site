@@ -56,7 +56,13 @@
       tk.textContent = r.t || '';
     }
     var f = cell(tr, 'Filing');
-    add(f, 'div', 'sig-label', r.l);
+    var lab = add(f, 'div', 'sig-label');
+    if (/^a\/\d{10}-\d{2}-\d{6}-\d+(?:-[a-z0-9-]+)?\/index\.html$/.test(r.a || '')) {
+      var al = add(lab, 'a', 'alert-link', r.l);
+      al.href = root + r.a;
+    } else {
+      lab.textContent = r.l;
+    }
     var meta = add(f, 'div', 'sig-meta');
     var st = add(meta, 'span', 'strength');
     add(st, 'span', 'pips n' + r.n).setAttribute('aria-hidden', 'true');

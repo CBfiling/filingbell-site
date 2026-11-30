@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Use FilingBell in Claude and ChatGPT — FilingBell</title>
+<meta name="description" content="Add FilingBell&#39;s MCP connector to Claude or ChatGPT and ask about SEC filing alerts in plain English. Opens at launch.">
+<link rel="canonical" href="https://cbfiling.github.io/filingbell-site/connect/">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" type="image/png" href="../favicon.png?v=30dc208ea3">
+
+<meta property="og:site_name" content="FilingBell">
+<meta property="og:title" content="Use FilingBell in Claude and ChatGPT — FilingBell">
+<meta property="og:description" content="FilingBell in Claude and ChatGPT (opens at launch).">
+<meta property="og:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cbfiling.github.io/filingbell-site/connect/">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Use FilingBell in Claude and ChatGPT — FilingBell">
+<meta name="twitter:description" content="FilingBell in Claude and ChatGPT (opens at launch).">
+<meta name="twitter:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css?v=d627200f2f">
+<script>try{var t=localStorage.getItem('fb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<script src="../theme.js?v=34ea638ee7" defer></script>
+</head>
+<body>
+
+<nav class="wrap" aria-label="Main">
+  <a class="logo" href="../index.html">Filing<b>Bell</b></a>
+  <div class="nav-right">
+    <div class="nav-links">SEC EDGAR &middot; 8-K, Form 4, 13D/G, 13F &middot; Daily</div>
+    <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" hidden><span aria-hidden="true">&#9680;</span><span class="visually-hidden">Dark theme</span></button>
+  </div>
+  <ul class="nav-menu">
+    <li><a href="../feed/index.html">Feed</a></li>
+    <li><a href="../special-situations/index.html">Special situations</a></li>
+    <li><a href="../insiders/index.html">Insiders</a></li>
+    <li><a href="../institutions/index.html">Institutions</a></li>
+    <li><a href="../daily/index.html">Daily</a></li>
+  </ul>
+</nav>
+
+<main>
+<article class="page-head wrap prose">
+  <div class="section-label">Connector</div>
+  <h1 class="page-title">Use FilingBell in Claude and ChatGPT</h1>
+  <p class="lead">FilingBell's connector lets an AI assistant look up FilingBell alerts for you: the same SEC filing events as the feed and the daily email, each with a link to the filing on SEC.gov.</p>
+
+  <div class="notice">
+    <p>The connector opens at launch, and its address will appear here. Until then this page shows how it will work.</p>
+    <p>The connector only reads SEC filing data. It has no market data and makes no recommendations, and assistants are told to decline questions about what to buy or sell.</p>
+  </div>
+
+  <h2 id="claude">Claude</h2>
+  <ul class="prose-list">
+    <li><strong>claude.ai, Claude Desktop and mobile:</strong> open Customize, then Connectors, choose "Add custom connector" and paste the connector address. Free Claude plans allow one custom connector.</li>
+    <li><strong>Team and Enterprise:</strong> an owner adds it under Organization settings, then Connectors.</li>
+    <li><strong>Claude Code:</strong> run the command below, then <code>/mcp</code> to sign in.</li>
+  </ul>
+  <pre><code>claude mcp add --transport http filingbell https://CONNECTOR-ADDRESS/mcp</code></pre>
+
+  <h2 id="chatgpt">ChatGPT</h2>
+  <ul class="prose-list">
+    <li><strong>Business, Enterprise and Edu:</strong> an admin adds it under Plugins: choose "+", then "Add custom MCP server", and paste the connector address.</li>
+    <li><strong>Pro:</strong> custom servers can be connected with read permissions, which is all FilingBell needs except the watchlist.</li>
+  </ul>
+  <p class="note">Menu names and which plans allow custom connectors were checked on 2026-11-30 and may change; each assistant's help pages have the current steps and limits.</p>
+
+  <h2 id="tools">What the assistant can look up</h2>
+  <div class="data-frame">
+    <table class="data-table">
+      <caption>Connector tools</caption>
+      <thead><tr><th scope="col">Tool</th><th scope="col">What it answers</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Tool"><code>get_latest_alerts</code></td><td data-label="What it answers">The newest alerts, optionally by category or since a date.</td></tr>
+        <tr><td data-label="Tool"><code>search_filings</code></td><td data-label="What it answers">Alerts by company, ticker, category, form type or date.</td></tr>
+        <tr><td data-label="Tool"><code>get_filing_detail</code></td><td data-label="What it answers">One filing: what FilingBell found, the quoted sentence, deal terms stated in the filing and its SEC acceptance time.</td></tr>
+        <tr><td data-label="Tool"><code>get_company_history</code></td><td data-label="What it answers">Every alert for one ticker, with what later filings reported.</td></tr>
+        <tr><td data-label="Tool"><code>get_track_record</code></td><td data-label="What it answers">The live record: what later SEC filings reported after each published alert. Counts of filings, not a success rate.</td></tr>
+        <tr><td data-label="Tool"><code>list_categories</code></td><td data-label="What it answers">The kinds of filing events FilingBell detects.</td></tr>
+        <tr><td data-label="Tool"><code>manage_watchlist</code></td><td data-label="What it answers">Add, remove or list tickers you chose to follow (paid plans).</td></tr>
+        <tr><td data-label="Tool"><code>get_watchlist_alerts</code></td><td data-label="What it answers">Alerts for the tickers on your watchlist (paid plans).</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Every tool only reads, except the watchlist tool, which changes your own list of tickers. Each call counts against your plan's daily limit.</p>
+
+  <h2 id="prompts">Things to ask</h2>
+  <ul class="prose-list">
+    <li>&ldquo;What merger agreements did FilingBell flag this week? Link each filing.&rdquo;</li>
+    <li>&ldquo;Show me the filing behind the latest going-private alert and quote the deal terms it states.&rdquo;</li>
+    <li>&ldquo;Which companies had a cluster of insider purchases in the last 7 days, according to FilingBell?&rdquo;</li>
+    <li>&ldquo;List FilingBell&#39;s alerts for a ticker you follow and what later filings reported.&rdquo;</li>
+    <li>&ldquo;What new 13D stakes stating plans for the company were filed since Monday?&rdquo;</li>
+    <li>&ldquo;For FilingBell&#39;s tender-offer alerts, list what later SEC filings reported for each one.&rdquo;</li>
+  </ul>
+  <p>The assistant writes its own answers, which should quote and link the filings. Its wording and FilingBell's labels (which come from software rules) can both be wrong, so read the filing before relying on anything.</p>
+
+  <h2 id="more">More</h2>
+  <ul class="prose-list">
+    <li><a class="text-link" href="../api/index.html">REST API and webhooks</a> for developers</li>
+    <li><a class="text-link" href="../data-dictionary/index.html">Data dictionary</a></li>
+    <li><a class="text-link" href="../privacy/index.html">Privacy</a></li>
+  </ul>
+</article>
+</main>
+
+<footer class="wrap">
+  <h2>Join the waitlist for the daily digest.</h2>
+  <form class="signup" action="https://formspree.io/f/mbdnkwqj" method="POST">
+    <label for="footer-email" class="visually-hidden">Email address</label>
+    <input type="hidden" name="_subject" value="New FilingBell waitlist signup">
+    <input type="email" id="footer-email" name="email" placeholder="you@email.com" autocomplete="email" required>
+    <button class="cta" type="submit">Join the waitlist</button>
+  </form>
+  <div class="form-note">Join the waitlist &mdash; we'll email you when the daily digest opens. <a class="text-link" href="../privacy/index.html">Privacy</a></div>
+  <nav class="footer-nav" aria-label="About FilingBell">
+    <ul>
+      <li><a href="../methodology/index.html">Methodology</a></li>
+      <li><a href="../live-record/index.html">Live record</a></li>
+      <li><a href="../track-record/index.html">Track record</a></li>
+      <li><a href="../ledger/index.html">Alert ledger</a></li>
+      <li><a href="../metrics/index.html">Speed and volume</a></li>
+      <li><a href="../learn/index.html">Learn</a></li>
+      <li><a href="../glossary/index.html">Glossary</a></li>
+      <li><a href="../for-funds/index.html">For funds</a></li>
+      <li><a href="../api/index.html">API</a></li>
+      <li><a href="../connect/index.html" aria-current="page">Claude &amp; ChatGPT</a></li>
+      <li><a href="../status/index.html">Status</a></li>
+      <li><a href="../privacy/index.html">Privacy</a></li>
+    </ul>
+  </nav>
+  <div class="disclaimer">FilingBell surfaces public SEC filings for informational purposes only. It is not investment advice and does not recommend buying or selling any security. Always read the primary filing before making a decision. Data is drawn from SEC EDGAR and may be delayed, incomplete or contain parsing errors. FilingBell is not affiliated with or endorsed by the SEC.</div>
+</footer>
+
+</body>
+</html>

@@ -646,3 +646,30 @@ a.edgar { font-family: var(--mono); font-size: 12.5px; white-space: nowrap; }
 .terms .quote { font-size: 12.5px; margin-top: 2px; overflow-wrap: anywhere; }
 .prose .data-table .terms li, .prose .data-table .terms p { color: var(--card-fg); font-size: 13px; }
 .prose .data-table .terms .muted { color: var(--card-dim); }
+
+/* Alert permalink pages (Phase 5) */
+.sig-label a.alert-link { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.alert-box { padding: 18px 22px; margin: 0 0 16px; }
+.alert-box .facts { font-size: 15px; }
+.alert-box .facts li { margin: 6px 0; }
+.alert-box .sig-meta { margin: 12px 0 0; }
+.link-list { list-style: none; padding: 0; margin: 16px 0 0; }
+.link-list li { margin: 6px 0; }
+.alert-card { display: block; width: 100%; max-width: 600px; height: auto; border-radius: 6px; margin: 8px 0 16px; }
+
+/* Learn and glossary pages (Phase 5) */
+.prose-list { margin: 0 0 16px; padding-left: 22px; }
+.prose-list li { margin: 6px 0; }
+.guide-list { list-style: none; padding: 0; margin: 0 0 24px; }
+.guide-list li { margin: 0 0 20px; }
+.guide-list p { margin: 4px 0 0; color: var(--fg-dim); max-width: 70ch; }
+.guide-title { font-family: var(--display); font-size: 22px; font-weight: 600; color: var(--fg); }
+.glossary { margin: 0 0 24px; }
+.glossary div { padding: 12px 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 16px; }
+.glossary dt { font-weight: 600; }
+.glossary dd { margin: 4px 0 0; color: var(--fg-dim); }
+.glossary div:target { background: var(--surface); }
+
+/* Code blocks (API docs, Phase 6) */
+.prose pre { background: var(--surface); color: var(--surface-fg); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; overflow-x: auto; max-width: 100%; margin: 0 0 16px; }
+.prose pre code { font-family: var(--mono); font-size: 13px; white-space: pre; overflow-wrap: normal; }
