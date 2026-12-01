@@ -21,10 +21,7 @@
 <meta name="twitter:title" content="Speed and volume — FilingBell">
 <meta name="twitter:description" content="FilingBell speed and volume, from the public alert ledger.">
 <meta name="twitter:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=d627200f2f">
+<link rel="stylesheet" href="../site.css?v=4c917cdc09">
 <script>try{var t=localStorage.getItem('fb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <script src="../theme.js?v=34ea638ee7" defer></script>
 </head>
@@ -56,12 +53,13 @@
   </div>
 
   <h2 id="speed">Speed</h2>
-  <p>Alerts sent from 2026-11-24 to 2026-11-28 (the ledger's last 30 days): 223 of 223 with an SEC acceptance time. From SEC acceptance to the alert email: <strong>median 22.6 h</strong>, 90th percentile 31.9 h. From SEC acceptance to FilingBell first downloading the filing: median 22.6 h, 90th percentile 31.9 h.</p>
+  <p>Alerts sent from 2026-11-24 to 2026-12-01 (the ledger's last 30 days): 292 of 292 with an SEC acceptance time. From SEC acceptance to the alert email: <strong>median 22.0 h</strong>, 90th percentile 31.0 h. From SEC acceptance to FilingBell first downloading the filing: median 22.0 h, 90th percentile 30.9 h.</p>
   <div class="data-frame">
     <table class="data-table">
       <caption>SEC acceptance to alert email, by day the alerts were sent (last 30 days)</caption>
       <thead><tr><th scope="col">Sent</th><th scope="col">Alerts</th><th scope="col">Median</th><th scope="col">90th percentile</th></tr></thead>
       <tbody>
+        <tr><td data-label="Sent">2026-12-01</td><td data-label="Alerts">69</td><td data-label="Median">8.1 h</td><td data-label="90th percentile">17.0 h</td></tr>
         <tr><td data-label="Sent">2026-11-28</td><td data-label="Alerts">30</td><td data-label="Median">21.1 h</td><td data-label="90th percentile">24.7 h</td></tr>
         <tr><td data-label="Sent">2026-11-26</td><td data-label="Alerts">59</td><td data-label="Median">22.5 h</td><td data-label="90th percentile">31.0 h</td></tr>
         <tr><td data-label="Sent">2026-11-25</td><td data-label="Alerts">60</td><td data-label="Median">22.8 h</td><td data-label="90th percentile">32.5 h</td></tr>
@@ -74,37 +72,37 @@
       <caption>SEC acceptance to alert email, by kind of filing (last 30 days)</caption>
       <thead><tr><th scope="col">Filings</th><th scope="col">Alerts</th><th scope="col">Median</th><th scope="col">90th percentile</th></tr></thead>
       <tbody>
-        <tr><td data-label="Filings">Linked filings</td><td data-label="Alerts">4</td><td data-label="Median">23.7 h</td><td data-label="90th percentile">32.9 h</td></tr>
-        <tr><td data-label="Filings">Tender, proxy &amp; listing forms</td><td data-label="Alerts">14</td><td data-label="Median">29.4 h</td><td data-label="90th percentile">3.8 days</td></tr>
-        <tr><td data-label="Filings">Form 4</td><td data-label="Alerts">68</td><td data-label="Median">22.5 h</td><td data-label="90th percentile">30.5 h</td></tr>
-        <tr><td data-label="Filings">8-K</td><td data-label="Alerts">90</td><td data-label="Median">22.6 h</td><td data-label="90th percentile">33.0 h</td></tr>
-        <tr><td data-label="Filings">Schedule 13D/G</td><td data-label="Alerts">47</td><td data-label="Median">22.1 h</td><td data-label="90th percentile">30.3 h</td></tr>
+        <tr><td data-label="Filings">Linked filings</td><td data-label="Alerts">6</td><td data-label="Median">21.1 h</td><td data-label="90th percentile">32.9 h</td></tr>
+        <tr><td data-label="Filings">Tender, proxy &amp; listing forms</td><td data-label="Alerts">21</td><td data-label="Median">26.9 h</td><td data-label="90th percentile">33.7 h</td></tr>
+        <tr><td data-label="Filings">Form 4</td><td data-label="Alerts">88</td><td data-label="Median">21.8 h</td><td data-label="90th percentile">30.2 h</td></tr>
+        <tr><td data-label="Filings">8-K</td><td data-label="Alerts">121</td><td data-label="Median">22.1 h</td><td data-label="90th percentile">32.5 h</td></tr>
+        <tr><td data-label="Filings">Schedule 13D/G</td><td data-label="Alerts">56</td><td data-label="Median">21.3 h</td><td data-label="90th percentile">30.1 h</td></tr>
       </tbody>
     </table>
   </div>
   <p class="muted">Days with no alerts sent have a ledger record with no alerts, so they have no timing.</p>
 
   <h2 id="volume">Volume</h2>
-  <p>Last 30 days (filed 2026-11-01 to 2026-11-30): <strong>812</strong> alerts out of 9907 SEC filings FilingBell read. Last 7 days: 187.</p>
+  <p>Last 30 days (filed 2026-11-02 to 2026-12-01): <strong>893</strong> alerts out of 10734 SEC filings FilingBell read. Last 7 days: 194.</p>
   <div class="data-frame">
     <table class="data-table">
       <caption>Alerts by category, last 30 days</caption>
       <thead><tr><th scope="col">Category</th><th scope="col">Alerts</th></tr></thead>
       <tbody>
-        <tr><td data-label="Category">Insider Purchase</td><td data-label="Alerts">325</td></tr>
+        <tr><td data-label="Category">Insider Purchase</td><td data-label="Alerts">357</td></tr>
         <tr><td data-label="Category">Manager Holdings (13F)</td><td data-label="Alerts">110</td></tr>
-        <tr><td data-label="Category">Listing Status</td><td data-label="Alerts">83</td></tr>
-        <tr><td data-label="Category">Ownership Stake</td><td data-label="Alerts">76</td></tr>
-        <tr><td data-label="Category">13G Stake</td><td data-label="Alerts">48</td></tr>
-        <tr><td data-label="Category">Merger Agreement</td><td data-label="Alerts">36</td></tr>
-        <tr><td data-label="Category">Completed Transaction</td><td data-label="Alerts">25</td></tr>
-        <tr><td data-label="Category">Deal Update</td><td data-label="Alerts">21</td></tr>
-        <tr><td data-label="Category">Tender Offer</td><td data-label="Alerts">20</td></tr>
+        <tr><td data-label="Category">Listing Status</td><td data-label="Alerts">94</td></tr>
+        <tr><td data-label="Category">Ownership Stake</td><td data-label="Alerts">84</td></tr>
+        <tr><td data-label="Category">13G Stake</td><td data-label="Alerts">49</td></tr>
+        <tr><td data-label="Category">Merger Agreement</td><td data-label="Alerts">41</td></tr>
+        <tr><td data-label="Category">Completed Transaction</td><td data-label="Alerts">30</td></tr>
+        <tr><td data-label="Category">Deal Update</td><td data-label="Alerts">25</td></tr>
+        <tr><td data-label="Category">Tender Offer</td><td data-label="Alerts">21</td></tr>
+        <tr><td data-label="Category">Strategic Review</td><td data-label="Alerts">17</td></tr>
         <tr><td data-label="Category">Defensive Measure</td><td data-label="Alerts">16</td></tr>
-        <tr><td data-label="Category">Strategic Review</td><td data-label="Alerts">12</td></tr>
-        <tr><td data-label="Category">Merger Vote</td><td data-label="Alerts">11</td></tr>
-        <tr><td data-label="Category">Change in Control</td><td data-label="Alerts">9</td></tr>
-        <tr><td data-label="Category">Linked Filings</td><td data-label="Alerts">5</td></tr>
+        <tr><td data-label="Category">Merger Vote</td><td data-label="Alerts">14</td></tr>
+        <tr><td data-label="Category">Change in Control</td><td data-label="Alerts">13</td></tr>
+        <tr><td data-label="Category">Linked Filings</td><td data-label="Alerts">7</td></tr>
         <tr><td data-label="Category">Going-Private Proposal</td><td data-label="Alerts">4</td></tr>
         <tr><td data-label="Category">Distress</td><td data-label="Alerts">3</td></tr>
         <tr><td data-label="Category">Going-Private Transaction</td><td data-label="Alerts">3</td></tr>
@@ -118,20 +116,20 @@
       <caption>Alerts by kind of filing, last 30 days</caption>
       <thead><tr><th scope="col">Filings</th><th scope="col">Alerts</th></tr></thead>
       <tbody>
-        <tr><td data-label="Filings">Linked filings</td><td data-label="Alerts">5</td></tr>
-        <tr><td data-label="Filings">Tender, proxy &amp; listing forms</td><td data-label="Alerts">49</td></tr>
+        <tr><td data-label="Filings">Linked filings</td><td data-label="Alerts">7</td></tr>
+        <tr><td data-label="Filings">Tender, proxy &amp; listing forms</td><td data-label="Alerts">56</td></tr>
         <tr><td data-label="Filings">Form 13F</td><td data-label="Alerts">110</td></tr>
-        <tr><td data-label="Filings">Form 4</td><td data-label="Alerts">325</td></tr>
-        <tr><td data-label="Filings">8-K</td><td data-label="Alerts">199</td></tr>
-        <tr><td data-label="Filings">Schedule 13D/G</td><td data-label="Alerts">124</td></tr>
+        <tr><td data-label="Filings">Form 4</td><td data-label="Alerts">357</td></tr>
+        <tr><td data-label="Filings">8-K</td><td data-label="Alerts">230</td></tr>
+        <tr><td data-label="Filings">Schedule 13D/G</td><td data-label="Alerts">133</td></tr>
       </tbody>
     </table>
   </div>
   <p class="muted">Counted by the date the filing was dated, including filings from before the ledger began, so this can be larger than the number of alerts timed above.</p>
 
   <h2 id="uptime">Daily runs</h2>
-  <p>Daily runs in the last 30 days: Sent: 14.
- Newest ledger record: 2026-11-30. No day since the ledger began is missing a record.</p>
+  <p>Daily runs in the last 30 days: Sent: 15.
+ Newest ledger record: 2026-12-01. No day since the ledger began is missing a record.</p>
   <p class="muted">Every run that sends the email adds a ledger record, also on days with no alerts, so a missing day means no alert email went out that day. Run details: <a href="../status/index.html">status</a>.</p>
 
   <h2 id="method">How these are measured</h2>

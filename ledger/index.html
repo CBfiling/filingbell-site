@@ -21,10 +21,7 @@
 <meta name="twitter:title" content="Alert ledger — FilingBell">
 <meta name="twitter:description" content="Every FilingBell alert, timestamped and hash-chained.">
 <meta name="twitter:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../site.css?v=d627200f2f">
+<link rel="stylesheet" href="../site.css?v=4c917cdc09">
 <script>try{var t=localStorage.getItem('fb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <script src="../theme.js?v=34ea638ee7" defer></script>
 </head>
@@ -65,18 +62,25 @@
 
   <h2 id="verify">Check it yourself</h2>
   <ol>
-    <li>Download a record, for example <code>ledger/7.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
+    <li>Download a record, for example <code>ledger/8.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
     <li>Open the record: its <code>prev_sha256</code> must equal the fingerprint of the record before it.</li>
     <li>Or check the whole chain at once with <code>scripts/verify_ledger.py</code>, which reads <a href="../ledger/index.json"><code>ledger/index.json</code></a> and every record.</li>
   </ol>
 
   <h2 id="records">Records</h2>
-  <p>7 records since 2026-11-24, covering 223 alerts.</p>
+  <p>8 records since 2026-11-24, covering 292 alerts.</p>
   <div class="data-frame">
     <table class="data-table">
       <caption>Ledger records, newest first</caption>
       <thead><tr><th scope="col">#</th><th scope="col">Day</th><th scope="col">Alerts</th><th scope="col">SHA-256</th><th scope="col">Record</th></tr></thead>
       <tbody>
+        <tr>
+          <td data-label="#">8</td>
+          <td data-label="Day"><time datetime="2026-12-01">2026-12-01</time></td>
+          <td data-label="Alerts">69</td>
+          <td data-label="SHA-256"><code class="hash">d4377c385d11d0ebcf2b0dca161d9d6f6be580b194f4f01432da80d87a01b30d</code></td>
+          <td data-label="Record"><a class="edgar" href="../ledger/8.json">ledger/8.json</a></td>
+        </tr>
         <tr>
           <td data-label="#">7</td>
           <td data-label="Day"><time datetime="2026-11-30">2026-11-30</time></td>
