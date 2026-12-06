@@ -172,14 +172,14 @@
    }
   }
  },
- "today": "2026-12-05",
+ "today": "2026-12-06",
  "uptime": {
   "days": 30,
-  "last_send_day": "2026-12-05",
-  "ledger_days": 12,
+  "last_send_day": "2026-12-06",
+  "ledger_days": 13,
   "missing_days": [],
   "runs": {
-   "ok": 19
+   "ok": 20
   }
  },
  "volume": {
@@ -277,7 +277,7 @@
    "5": 66
   },
   "days": 30,
-  "since": "2026-11-06",
+  "since": "2026-11-07",
   "total": 1146,
   "with_ticker": 1125
  },
@@ -337,7 +337,7 @@
    "5": 14
   },
   "days": 7,
-  "since": "2026-11-29",
+  "since": "2026-11-30",
   "total": 334,
   "with_ticker": 325
  }
