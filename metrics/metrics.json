@@ -6,6 +6,16 @@
   "by_day": [
    {
     "alerts": 10,
+    "day": "2026-12-10",
+    "inconsistent": 0,
+    "seen_median_min": null,
+    "seen_p90_min": null,
+    "sent_median_min": null,
+    "sent_p90_min": null,
+    "timed": 0
+   },
+   {
+    "alerts": 10,
     "day": "2026-12-09",
     "inconsistent": 0,
     "seen_median_min": null,
@@ -153,7 +163,7 @@
     "timed": 216
    },
    "other": {
-    "alerts": 34,
+    "alerts": 44,
     "inconsistent": 0,
     "seen_median_min": null,
     "seen_p90_min": null,
@@ -173,7 +183,7 @@
   },
   "windows": {
    "30d": {
-    "alerts": 551,
+    "alerts": 561,
     "inconsistent": 0,
     "seen_median_min": 1271.1,
     "seen_p90_min": 1805.5,
@@ -182,16 +192,16 @@
     "timed": 517
    },
    "7d": {
-    "alerts": 209,
+    "alerts": 157,
     "inconsistent": 0,
-    "seen_median_min": 1265.2,
-    "seen_p90_min": 1730.9,
-    "sent_median_min": 1266.6,
-    "sent_p90_min": 1731.1,
-    "timed": 175
+    "seen_median_min": 1277.2,
+    "seen_p90_min": 1768.7,
+    "sent_median_min": 1278.7,
+    "sent_p90_min": 1770.5,
+    "timed": 113
    },
    "all": {
-    "alerts": 551,
+    "alerts": 561,
     "inconsistent": 0,
     "seen_median_min": 1271.1,
     "seen_p90_min": 1805.5,
@@ -201,14 +211,14 @@
    }
   }
  },
- "today": "2026-12-09",
+ "today": "2026-12-10",
  "uptime": {
   "days": 30,
-  "last_send_day": "2026-12-09",
-  "ledger_days": 16,
+  "last_send_day": "2026-12-10",
+  "ledger_days": 17,
   "missing_days": [],
   "runs": {
-   "ok": 23
+   "ok": 24
   }
  },
  "volume": {
@@ -306,53 +316,42 @@
    "5": 66
   },
   "days": 30,
-  "since": "2026-11-10",
+  "since": "2026-11-11",
   "total": 1146,
   "with_ticker": 1125
  },
  "volume_7d": {
   "by_category": {
    "13G Stake": 2,
-   "Completed Transaction": 8,
-   "Deal Update": 7,
-   "Distress": 4,
-   "Going-Private Transaction": 1,
-   "Insider Purchase": 37,
-   "Linked Filings": 5,
-   "Listing Status": 24,
-   "Merger Agreement": 1,
-   "Merger Vote": 4,
-   "Ownership Stake": 22,
-   "Process Ended": 1,
-   "Registration": 1,
-   "Strategic Review": 4
+   "Completed Transaction": 6,
+   "Deal Update": 3,
+   "Distress": 2,
+   "Insider Purchase": 14,
+   "Linked Filings": 2,
+   "Listing Status": 17,
+   "Ownership Stake": 13
   },
   "by_day": [
    {
     "alerts": 59,
     "day": "2026-12-04"
-   },
-   {
-    "alerts": 62,
-    "day": "2026-12-03"
    }
   ],
   "by_source": {
-   "crosslink": 5,
-   "events": 7,
-   "form4": 37,
-   "form8k": 48,
-   "sc13d": 24
+   "crosslink": 2,
+   "form4": 14,
+   "form8k": 28,
+   "sc13d": 15
   },
   "by_strength": {
-   "2": 28,
-   "3": 64,
-   "4": 27,
-   "5": 2
+   "2": 19,
+   "3": 31,
+   "4": 8,
+   "5": 1
   },
   "days": 7,
-  "since": "2026-12-03",
-  "total": 121,
-  "with_ticker": 117
+  "since": "2026-12-04",
+  "total": 59,
+  "with_ticker": 56
  }
 }
