@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>for(var fbOld=["https://cbfiling.github.io/filingbell-site/"],fbI=0;fbI<fbOld.length;fbI++){if(location.href.indexOf(fbOld[fbI])===0){location.replace("https://getfilingbell.com/"+location.href.slice(fbOld[fbI].length));break;}}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Speed and volume — FilingBell</title>
 <meta name="description" content="How long FilingBell takes from SEC acceptance to the alert email, how many alerts it sends and whether each daily run happened, measured from the public alert ledger.">
-<link rel="canonical" href="https://cbfiling.github.io/filingbell-site/metrics/">
+<link rel="canonical" href="https://getfilingbell.com/metrics/">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#14213D">
 <link rel="icon" type="image/png" href="../favicon.png?v=30dc208ea3">
@@ -13,14 +14,14 @@
 <meta property="og:site_name" content="FilingBell">
 <meta property="og:title" content="Speed and volume — FilingBell">
 <meta property="og:description" content="FilingBell speed and volume, from the public alert ledger.">
-<meta property="og:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
+<meta property="og:image" content="https://getfilingbell.com/profile_picture.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://cbfiling.github.io/filingbell-site/metrics/">
+<meta property="og:url" content="https://getfilingbell.com/metrics/">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Speed and volume — FilingBell">
 <meta name="twitter:description" content="FilingBell speed and volume, from the public alert ledger.">
-<meta name="twitter:image" content="https://cbfiling.github.io/filingbell-site/profile_picture.png">
+<meta name="twitter:image" content="https://getfilingbell.com/profile_picture.png">
 <link rel="stylesheet" href="../site.css?v=4c917cdc09">
 <script>try{var t=localStorage.getItem('fb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <script src="../theme.js?v=34ea638ee7" defer></script>
@@ -53,12 +54,13 @@
   </div>
 
   <h2 id="speed">Speed</h2>
-  <p>Alerts sent from 2026-11-24 to 2026-12-08 (the ledger's last 30 days): 517 of 541 with an SEC acceptance time. From SEC acceptance to the alert email: <strong>median 21.2 h</strong>, 90th percentile 30.1 h. From SEC acceptance to FilingBell first downloading the filing: median 21.2 h, 90th percentile 30.1 h.</p>
+  <p>Alerts sent from 2026-11-24 to 2026-12-09 (the ledger's last 30 days): 517 of 551 with an SEC acceptance time. From SEC acceptance to the alert email: <strong>median 21.2 h</strong>, 90th percentile 30.1 h. From SEC acceptance to FilingBell first downloading the filing: median 21.2 h, 90th percentile 30.1 h.</p>
   <div class="data-frame">
     <table class="data-table">
       <caption>SEC acceptance to alert email, by day the alerts were sent (last 30 days)</caption>
       <thead><tr><th scope="col">Sent</th><th scope="col">Alerts</th><th scope="col">Median</th><th scope="col">90th percentile</th></tr></thead>
       <tbody>
+        <tr><td data-label="Sent">2026-12-09</td><td data-label="Alerts">10</td><td data-label="Median"></td><td data-label="90th percentile"></td></tr>
         <tr><td data-label="Sent">2026-12-08</td><td data-label="Alerts">24</td><td data-label="Median"></td><td data-label="90th percentile"></td></tr>
         <tr><td data-label="Sent">2026-12-05</td><td data-label="Alerts">57</td><td data-label="Median">21.2 h</td><td data-label="90th percentile">27.1 h</td></tr>
         <tr><td data-label="Sent">2026-12-04</td><td data-label="Alerts">56</td><td data-label="Median">21.8 h</td><td data-label="90th percentile">30.6 h</td></tr>
@@ -81,7 +83,7 @@
         <tr><td data-label="Filings">Tender, proxy &amp; listing forms</td><td data-label="Alerts">38</td><td data-label="Median">21.7 h</td><td data-label="90th percentile">33.7 h</td></tr>
         <tr><td data-label="Filings">Form 4</td><td data-label="Alerts">135</td><td data-label="Median">20.9 h</td><td data-label="90th percentile">29.5 h</td></tr>
         <tr><td data-label="Filings">8-K</td><td data-label="Alerts">216</td><td data-label="Median">21.4 h</td><td data-label="90th percentile">31.0 h</td></tr>
-        <tr><td data-label="Filings">other</td><td data-label="Alerts">24</td><td data-label="Median"></td><td data-label="90th percentile"></td></tr>
+        <tr><td data-label="Filings">other</td><td data-label="Alerts">34</td><td data-label="Median"></td><td data-label="90th percentile"></td></tr>
         <tr><td data-label="Filings">Schedule 13D/G</td><td data-label="Alerts">115</td><td data-label="Median">19.7 h</td><td data-label="90th percentile">28.5 h</td></tr>
       </tbody>
     </table>
@@ -89,7 +91,7 @@
   <p class="muted">Days with no alerts sent have a ledger record with no alerts, so they have no timing.</p>
 
   <h2 id="volume">Volume</h2>
-  <p>Last 30 days (filed 2026-11-09 to 2026-12-08): <strong>1146</strong> alerts out of 14929 SEC filings FilingBell read. Last 7 days: 191.</p>
+  <p>Last 30 days (filed 2026-11-10 to 2026-12-09): <strong>1146</strong> alerts out of 14929 SEC filings FilingBell read. Last 7 days: 121.</p>
   <div class="data-frame">
     <table class="data-table">
       <caption>Alerts by category, last 30 days</caption>
@@ -134,8 +136,8 @@
   <p class="muted">Counted by the date the filing was dated, including filings from before the ledger began, so this can be larger than the number of alerts timed above.</p>
 
   <h2 id="uptime">Daily runs</h2>
-  <p>Daily runs in the last 30 days: Sent: 22.
- Newest ledger record: 2026-12-08. No day since the ledger began is missing a record.</p>
+  <p>Daily runs in the last 30 days: Sent: 23.
+ Newest ledger record: 2026-12-09. No day since the ledger began is missing a record.</p>
   <p class="muted">Every run that sends the email adds a ledger record, also on days with no alerts, so a missing day means no alert email went out that day. Run details: <a href="../status/index.html">status</a>.</p>
 
   <h2 id="method">How these are measured</h2>

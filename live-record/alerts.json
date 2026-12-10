@@ -2,9 +2,269 @@
  "notice": "FilingBell live record. Events from SEC filings; not prices or returns. Deal terms are read by software from filing text and can be missing or wrong. An outcome is what a later filing reported, not a prediction. FilingBell surfaces public SEC filings for informational purposes only; it is not investment advice and does not recommend buying or selling any security.",
  "rows": [
   {
+   "accession_no": "0001628280-26-078226",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "ADT Inc.  (ADT)  (CIK 0001703056)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "ADT",
+   "url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026078226/adt-20261208.htm"
+  },
+  {
+   "accession_no": "0001364250-26-000060",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "Douglas Emmett Inc  (DEI)  (CIK 0001364250)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "DEI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1364250/000136425026000060/ltipagreement.htm"
+  },
+  {
+   "accession_no": "0001213900-26-127869",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.  (FFAI)  (CIK 0001805521)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "FFAI",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026127869/ea031493701ex99-1.htm"
+  },
+  {
+   "accession_no": "0001104659-26-135799",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "MODEXUS SOLUTIONS, INC.  (MOD)  (CIK 0000067347)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "MOD",
+   "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm"
+  },
+  {
+   "accession_no": "0001140361-26-047532",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "NU SKIN ENTERPRISES, INC.  (NUS)  (CIK 0001021561)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "NUS",
+   "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_8k.htm"
+  },
+  {
+   "accession_no": "0001104659-26-135964",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "NextCure, Inc.  (NXTC)  (CIK 0001661059)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "NXTC",
+   "url": "https://www.sec.gov/Archives/edgar/data/1661059/000110465926135964/tm2631512d1_8k.htm"
+  },
+  {
+   "accession_no": "0000950142-26-003241",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "PTC INC.  (PTC)  (CIK 0000857005)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "PTC",
+   "url": "https://www.sec.gov/Archives/edgar/data/857005/000095014226003241/eh260865002_8k.htm"
+  },
+  {
+   "accession_no": "0001477932-26-007486",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "Piermont Valley Acquisition Corp  (CMCAF, CMCUF, CMCWF)  (CIK 0001865248)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "CMCAF",
+   "url": "https://www.sec.gov/Archives/edgar/data/1865248/000147793226007486/cmca_8k.htm"
+  },
+  {
+   "accession_no": "0001104659-26-135829",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "RAPID MICRO BIOSYSTEMS, INC.  (RPID)  (CIK 0001380106)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "RPID",
+   "url": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926135829/tm2629893d6_8k.htm"
+  },
+  {
+   "accession_no": "0001829126-26-013264",
+   "alert_day": "2026-12-09",
+   "checked_at": "2026-12-10T00:54:06+00:00",
+   "cik": null,
+   "company": "STARRY SEA ACQUISITION CORP  (SSEA, SSEAR, SSEAU)  (CIK 0002059165)",
+   "days_to_outcome": null,
+   "evidence_form": null,
+   "evidence_url": null,
+   "exclusion_reason": "alert has no company CIK",
+   "filed_date": "2026-12-09",
+   "form_type": "8-K",
+   "label": "legacy.8k_phrase",
+   "ledger_seq": 16,
+   "outcome": "excluded",
+   "outcome_date": null,
+   "provisional": false,
+   "section": null,
+   "sent_at": "2026-12-10T00:54:06+00:00",
+   "signal_type": "legacy.8k_phrase",
+   "supporting_form": null,
+   "supporting_url": null,
+   "terms": [],
+   "ticker": "SSEA",
+   "url": "https://www.sec.gov/Archives/edgar/data/2059165/000182912626013264/starryseaacq_8k.htm"
+  },
+  {
    "accession_no": "0001104659-26-134948",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Archrock, Inc.  (AROC)  (CIK 0001389050)",
    "days_to_outcome": null,
@@ -30,7 +290,7 @@
   {
    "accession_no": "0001104659-26-135015",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Bank First Corp  (BFC)  (CIK 0001746109)",
    "days_to_outcome": null,
@@ -56,7 +316,7 @@
   {
    "accession_no": "0001193125-26-488904",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Boundless Bio, Inc.  (BOLD)  (CIK 0001782303)",
    "days_to_outcome": null,
@@ -82,7 +342,7 @@
   {
    "accession_no": "0001628280-26-077530",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Brighthouse Financial, Inc.  (BHF, BHFAL, BHFAM, BHFAN, BHFAO, BHFAP)  (CIK 0001685040)",
    "days_to_outcome": null,
@@ -108,7 +368,7 @@
   {
    "accession_no": "0001140361-26-047206",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "C. H. ROBINSON WORLDWIDE, INC.  (CHRW)  (CIK 0001043277)",
    "days_to_outcome": null,
@@ -134,7 +394,7 @@
   {
    "accession_no": "0001104659-26-135409",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "COLLEGIUM PHARMACEUTICAL, INC  (COLL)  (CIK 0001267565)",
    "days_to_outcome": null,
@@ -160,7 +420,7 @@
   {
    "accession_no": "0001213900-26-127033",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Chicago Atlantic BDC, Inc.  (LIEN)  (CIK 0001843162)",
    "days_to_outcome": null,
@@ -186,7 +446,7 @@
   {
    "accession_no": "0001193125-26-489709",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "DANA Inc  (DAN)  (CIK 0000026780)",
    "days_to_outcome": null,
@@ -212,7 +472,7 @@
   {
    "accession_no": "0001493152-26-055874",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "DSS, INC.  (DSS)  (CIK 0000771999)",
    "days_to_outcome": null,
@@ -238,7 +498,7 @@
   {
    "accession_no": "0001104659-26-135248",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Football Manager SPAC Inc.  (FBLL, FBLLU)  (CIK 0002133939)",
    "days_to_outcome": null,
@@ -264,7 +524,7 @@
   {
    "accession_no": "0001193125-26-491016",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Gloo Holdings, Inc.  (GLOO)  (CIK 0002069785)",
    "days_to_outcome": null,
@@ -290,7 +550,7 @@
   {
    "accession_no": "0001193805-26-001583",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "IMMUNIC, INC.  (IMUX)  (CIK 0001280776)",
    "days_to_outcome": null,
@@ -316,7 +576,7 @@
   {
    "accession_no": "0001140361-26-047213",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "International Money Express, Inc.  (IMXI)  (CIK 0001683695)",
    "days_to_outcome": null,
@@ -342,7 +602,7 @@
   {
    "accession_no": "0001104659-26-135582",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "National Capital Bancorp, Inc.  (NACB)  (CIK 0001947463)",
    "days_to_outcome": null,
@@ -368,7 +628,7 @@
   {
    "accession_no": "0001185185-26-005852",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Newbury Street II Acquisition Corp  (NTWO, NTWOU, NTWOW)  (CIK 0002028027)",
    "days_to_outcome": null,
@@ -394,7 +654,7 @@
   {
    "accession_no": "0001104659-26-135252",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Option Care Health, Inc.  (OPCH)  (CIK 0001014739)",
    "days_to_outcome": null,
@@ -420,7 +680,7 @@
   {
    "accession_no": "0001493152-26-055518",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Pineapple Financial Inc.  (PTIV)  (CIK 0001938109)",
    "days_to_outcome": null,
@@ -446,7 +706,7 @@
   {
    "accession_no": "0001628280-26-077534",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "SPACE EXPLORATION TECHNOLOGIES CORP  (SPCX)  (CIK 0001181412)",
    "days_to_outcome": null,
@@ -472,7 +732,7 @@
   {
    "accession_no": "0001193125-26-490415",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "TREELINE BIOSCIENCES, INC.  (LAB)  (CIK 0001162194)",
    "days_to_outcome": null,
@@ -498,7 +758,7 @@
   {
    "accession_no": "0001628280-26-077532",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Tesla, Inc.  (TSLA)  (CIK 0001318605)",
    "days_to_outcome": null,
@@ -524,7 +784,7 @@
   {
    "accession_no": "0000896264-26-000080",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "USANA HEALTH SCIENCES INC  (USNA)  (CIK 0000896264)",
    "days_to_outcome": null,
@@ -550,7 +810,7 @@
   {
    "accession_no": "0001104659-26-135592",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "VEECO INSTRUMENTS INC  (VECO)  (CIK 0000103145)",
    "days_to_outcome": null,
@@ -576,7 +836,7 @@
   {
    "accession_no": "0001628280-26-077552",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Vistagen Therapeutics, Inc.  (VTGN)  (CIK 0001411685)",
    "days_to_outcome": null,
@@ -602,7 +862,7 @@
   {
    "accession_no": "0001193125-26-491004",
    "alert_day": "2026-12-08",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": null,
    "company": "Zeta Global Holdings Corp.  (ZETA)  (CIK 0001851003)",
    "days_to_outcome": null,
@@ -628,7 +888,7 @@
   {
    "accession_no": "0001628280-26-077505",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 1703056,
    "company": "ADT Inc.",
    "days_to_outcome": null,
@@ -654,7 +914,7 @@
   {
    "accession_no": "0001213900-26-126874",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:43+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1890361,
    "company": "ASPAC III Acquisition Corp.",
    "days_to_outcome": null,
@@ -680,7 +940,7 @@
   {
    "accession_no": "0001666120-26-000048",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1650372,
    "company": "Atlassian Corp",
    "days_to_outcome": null,
@@ -706,7 +966,7 @@
   {
    "accession_no": "0001437749-26-038937",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 925741,
    "company": "BioCardia, Inc.",
    "days_to_outcome": null,
@@ -732,7 +992,7 @@
   {
    "accession_no": "0001062993-26-006409",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:08+00:00",
    "cik": 1370755,
    "company": "BlackRock TCP Capital Corp.",
    "days_to_outcome": null,
@@ -758,7 +1018,7 @@
   {
    "accession_no": "0000911147-26-000061",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 911147,
    "company": "CENTURY CASINOS INC /CO/",
    "days_to_outcome": null,
@@ -784,7 +1044,7 @@
   {
    "accession_no": "0000911147-26-000063",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 911147,
    "company": "CENTURY CASINOS INC /CO/",
    "days_to_outcome": null,
@@ -810,7 +1070,7 @@
   {
    "accession_no": "0000919574-26-008372",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 1854587,
    "company": "Cellebrite DI Ltd.",
    "days_to_outcome": null,
@@ -836,7 +1096,7 @@
   {
    "accession_no": "0001628280-26-077486",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 1533615,
    "company": "Chiron Real Estate Inc.",
    "days_to_outcome": null,
@@ -862,7 +1122,7 @@
   {
    "accession_no": "0001628280-26-077496",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 1533615,
    "company": "Chiron Real Estate Inc.",
    "days_to_outcome": null,
@@ -888,7 +1148,7 @@
   {
    "accession_no": "0001104659-26-134821",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:42+00:00",
+   "checked_at": "2026-12-10T00:54:08+00:00",
    "cik": 1793229,
    "company": "Claritev Corp",
    "days_to_outcome": null,
@@ -914,7 +1174,7 @@
   {
    "accession_no": "0001104659-26-134824",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:42+00:00",
+   "checked_at": "2026-12-10T00:54:08+00:00",
    "cik": 1793229,
    "company": "Claritev Corp",
    "days_to_outcome": null,
@@ -940,7 +1200,7 @@
   {
    "accession_no": "0001104659-26-134830",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:42+00:00",
+   "checked_at": "2026-12-10T00:54:08+00:00",
    "cik": 1682149,
    "company": "Datavault AI Inc.",
    "days_to_outcome": null,
@@ -966,7 +1226,7 @@
   {
    "accession_no": "0001062993-26-006410",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1843974,
    "company": "Destiny Tech100 Inc.",
    "days_to_outcome": null,
@@ -992,7 +1252,7 @@
   {
    "accession_no": "0001510281-26-000511",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1843974,
    "company": "Destiny Tech100 Inc.",
    "days_to_outcome": null,
@@ -1018,7 +1278,7 @@
   {
    "accession_no": "0001628280-26-077445",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1822359,
    "company": "DocGo Inc.",
    "days_to_outcome": null,
@@ -1044,7 +1304,7 @@
   {
    "accession_no": "0001213900-26-126662",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:43+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 2058349,
    "company": "ETOILES CAPITAL GROUP CO., LTD",
    "days_to_outcome": null,
@@ -1070,7 +1330,7 @@
   {
    "accession_no": "0001708035-26-000118",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 1708035,
    "company": "Ecovyst Inc.",
    "days_to_outcome": null,
@@ -1096,7 +1356,7 @@
   {
    "accession_no": "0001213900-26-126904",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:43+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1805521,
    "company": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
    "days_to_outcome": null,
@@ -1122,7 +1382,7 @@
   {
    "accession_no": "0001193125-26-488409",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:42+00:00",
+   "checked_at": "2026-12-10T00:54:08+00:00",
    "cik": 1572616,
    "company": "FRACTYL HEALTH, INC.",
    "days_to_outcome": null,
@@ -1148,7 +1408,7 @@
   {
    "accession_no": "0001214659-26-015101",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 1031316,
    "company": "FRANKLIN STREET PROPERTIES CORP /MA/",
    "days_to_outcome": null,
@@ -1174,7 +1434,7 @@
   {
    "accession_no": "0001193125-26-488410",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:42+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1828161,
    "company": "FTC Solar, Inc.",
    "days_to_outcome": null,
@@ -1200,7 +1460,7 @@
   {
    "accession_no": "0000891482-26-000053",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 891482,
    "company": "FULL HOUSE RESORTS INC",
    "days_to_outcome": null,
@@ -1226,7 +1486,7 @@
   {
    "accession_no": "0001104659-26-134888",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:42+00:00",
+   "checked_at": "2026-12-10T00:54:08+00:00",
    "cik": 1294404,
    "company": "Fang Holdings Ltd",
    "days_to_outcome": null,
@@ -1252,7 +1512,7 @@
   {
    "accession_no": "0001437749-26-038929",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 1753162,
    "company": "Fathom Holdings Inc.",
    "days_to_outcome": null,
@@ -1278,7 +1538,7 @@
   {
    "accession_no": "0000810972-26-000054",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 1849998,
    "company": "Federated Hermes ETF Trust",
    "days_to_outcome": null,
@@ -1304,7 +1564,7 @@
   {
    "accession_no": "0001477932-26-007410",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 55234,
    "company": "Global Asset Management Group, Inc.",
    "days_to_outcome": null,
@@ -1330,7 +1590,7 @@
   {
    "accession_no": "0001841761-26-000131",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 1841761,
    "company": "Grove Collaborative Holdings, Inc.",
    "days_to_outcome": null,
@@ -1356,7 +1616,7 @@
   {
    "accession_no": "0002001557-26-000211",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 2001557,
    "company": "Innventure, Inc.",
    "days_to_outcome": null,
@@ -1382,7 +1642,7 @@
   {
    "accession_no": "0001536588-26-000054",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 885307,
    "company": "JEWETT CAMERON TRADING CO LTD",
    "days_to_outcome": null,
@@ -1408,7 +1668,7 @@
   {
    "accession_no": "0002022936-26-000021",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:49+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 1711375,
    "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
    "days_to_outcome": null,
@@ -1434,7 +1694,7 @@
   {
    "accession_no": "0001784254-26-000059",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 1784254,
    "company": "Mediaco Holding Inc.",
    "days_to_outcome": null,
@@ -1460,7 +1720,7 @@
   {
    "accession_no": "0001213900-26-126922",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 1500198,
    "company": "NEUROONE MEDICAL TECHNOLOGIES Corp",
    "days_to_outcome": null,
@@ -1486,7 +1746,7 @@
   {
    "accession_no": "0001079973-26-001586",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:42+00:00",
+   "checked_at": "2026-12-10T00:54:08+00:00",
    "cik": 888981,
    "company": "NOCOPI TECHNOLOGIES INC/MD/",
    "days_to_outcome": null,
@@ -1512,7 +1772,7 @@
   {
    "accession_no": "0001834600-26-000049",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 1849396,
    "company": "Nexxen International Ltd.",
    "days_to_outcome": null,
@@ -1538,7 +1798,7 @@
   {
    "accession_no": "0001628280-26-077489",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 2085428,
    "company": "Nuveen Farmland REIT",
    "days_to_outcome": null,
@@ -1564,7 +1824,7 @@
   {
    "accession_no": "0001193125-26-487641",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 798528,
    "company": "ODYSSEY MARINE EXPLORATION INC",
    "days_to_outcome": null,
@@ -1590,7 +1850,7 @@
   {
    "accession_no": "0001493152-26-055367",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 1846416,
    "company": "ONE Nuclear Energy Inc.",
    "days_to_outcome": null,
@@ -1616,7 +1876,7 @@
   {
    "accession_no": "0001899399-26-000008",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:48+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 1516912,
    "company": "Origin Bancorp, Inc.",
    "days_to_outcome": null,
@@ -1642,7 +1902,7 @@
   {
    "accession_no": "0001012975-26-001142",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 1803914,
    "company": "Playboy, Inc.",
    "days_to_outcome": null,
@@ -1668,7 +1928,7 @@
   {
    "accession_no": "0002044274-26-000006",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 1803914,
    "company": "Playboy, Inc.",
    "days_to_outcome": null,
@@ -1694,7 +1954,7 @@
   {
    "accession_no": "0002005138-26-000014",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:48+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 1532619,
    "company": "Power REIT",
    "days_to_outcome": null,
@@ -1720,7 +1980,7 @@
   {
    "accession_no": "0001193125-26-488716",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:43+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1720116,
    "company": "Red Violet, Inc.",
    "days_to_outcome": null,
@@ -1746,7 +2006,7 @@
   {
    "accession_no": "0000950142-26-003210",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 1805284,
    "company": "Rocket Companies, Inc.",
    "days_to_outcome": null,
@@ -1772,7 +2032,7 @@
   {
    "accession_no": "0000950142-26-003210",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 1805284,
    "company": "Rocket Companies, Inc.",
    "days_to_outcome": null,
@@ -1798,7 +2058,7 @@
   {
    "accession_no": "0001493152-26-055451",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1598981,
    "company": "SKYX Platforms Corp.",
    "days_to_outcome": null,
@@ -1824,7 +2084,7 @@
   {
    "accession_no": "0001493152-26-055421",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 1757499,
    "company": "Shuttle Pharmaceuticals Holdings, Inc.",
    "days_to_outcome": null,
@@ -1850,7 +2110,7 @@
   {
    "accession_no": "0000919574-26-008370",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1999001,
    "company": "Six Flags Entertainment Corporation/NEW",
    "days_to_outcome": null,
@@ -1876,7 +2136,7 @@
   {
    "accession_no": "0001999001-26-000129",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1999001,
    "company": "Six Flags Entertainment Corporation/NEW",
    "days_to_outcome": null,
@@ -1902,7 +2162,7 @@
   {
    "accession_no": "0001140361-26-047052",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:42+00:00",
+   "checked_at": "2026-12-10T00:54:08+00:00",
    "cik": 936528,
    "company": "WAFD INC",
    "days_to_outcome": null,
@@ -1928,7 +2188,7 @@
   {
    "accession_no": "0001213900-26-126901",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:43+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1826660,
    "company": "Wetouch Technology Inc.",
    "days_to_outcome": null,
@@ -1954,7 +2214,7 @@
   {
    "accession_no": "0001856879-26-000004",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 2145089,
    "company": "Windward Bio Group AG",
    "days_to_outcome": null,
@@ -1980,7 +2240,7 @@
   {
    "accession_no": "0001856879-26-000004",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 2145089,
    "company": "Windward Bio Group AG",
    "days_to_outcome": null,
@@ -2006,7 +2266,7 @@
   {
    "accession_no": "0001437749-26-038945",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:43+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1096275,
    "company": "Worksport Ltd",
    "days_to_outcome": null,
@@ -2032,7 +2292,7 @@
   {
    "accession_no": "0000092230-26-000131",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 1760588,
    "company": "Zacks Trust",
    "days_to_outcome": null,
@@ -2058,7 +2318,7 @@
   {
    "accession_no": "0001062993-26-006395",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:41+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 1790169,
    "company": "ZeroStack Corp.",
    "days_to_outcome": null,
@@ -2084,7 +2344,7 @@
   {
    "accession_no": "0001213900-26-126938",
    "alert_day": "2026-12-05",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 1859199,
    "company": "reAlpha Tech Corp.",
    "days_to_outcome": null,
@@ -2110,7 +2370,7 @@
   {
    "accession_no": "0001193125-26-487033",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 1759824,
    "company": "ALTA EQUIPMENT GROUP INC.",
    "days_to_outcome": null,
@@ -2147,7 +2407,7 @@
   {
    "accession_no": "0001171843-26-007890",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 799850,
    "company": "AMERICAS CARMART INC",
    "days_to_outcome": null,
@@ -2173,7 +2433,7 @@
   {
    "accession_no": "0002015957-26-000001",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:53+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 1132651,
    "company": "AMES NATIONAL CORP",
    "days_to_outcome": null,
@@ -2199,7 +2459,7 @@
   {
    "accession_no": "0001104659-26-134386",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:49+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 2006986,
    "company": "Adagio Medical Holdings, Inc.",
    "days_to_outcome": null,
@@ -2225,7 +2485,7 @@
   {
    "accession_no": "0001493152-26-055253",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 1979005,
    "company": "Aimei Health Technology Co., Ltd.",
    "days_to_outcome": null,
@@ -2251,7 +2511,7 @@
   {
    "accession_no": "0001193125-26-485881",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:49+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 1755953,
    "company": "American Bitcoin Corp.",
    "days_to_outcome": null,
@@ -2277,7 +2537,7 @@
   {
    "accession_no": "0001193125-26-487358",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:49+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 1755953,
    "company": "American Bitcoin Corp.",
    "days_to_outcome": null,
@@ -2303,7 +2563,7 @@
   {
    "accession_no": "0001493152-26-055110",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 1498148,
    "company": "Artificial Intelligence Technology Solutions Inc.",
    "days_to_outcome": null,
@@ -2329,7 +2589,7 @@
   {
    "accession_no": "0001666120-26-000047",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1650372,
    "company": "Atlassian Corp",
    "days_to_outcome": null,
@@ -2355,7 +2615,7 @@
   {
    "accession_no": "0001493152-26-055288",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 1602409,
    "company": "BLUEFLARE, INC.",
    "days_to_outcome": null,
@@ -2381,7 +2641,7 @@
   {
    "accession_no": "0001140361-26-046688",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:48+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 78890,
    "company": "BRINKS CO",
    "days_to_outcome": null,
@@ -2407,7 +2667,7 @@
   {
    "accession_no": "0001193125-26-486680",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 1840439,
    "company": "Biomea Fusion, Inc.",
    "days_to_outcome": null,
@@ -2433,7 +2693,7 @@
   {
    "accession_no": "0002147380-26-000008",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:56+00:00",
+   "checked_at": "2026-12-10T00:54:24+00:00",
    "cik": 1411690,
    "company": "Bionano Genomics, Inc.",
    "days_to_outcome": null,
@@ -2459,7 +2719,7 @@
   {
    "accession_no": "0001104659-26-134466",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:48+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 1574085,
    "company": "Braemar Hotels & Resorts Inc.",
    "days_to_outcome": null,
@@ -2485,7 +2745,7 @@
   {
    "accession_no": "0000921895-26-003299",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 1717547,
    "company": "BrightSpire Capital, Inc.",
    "days_to_outcome": null,
@@ -2511,7 +2771,7 @@
   {
    "accession_no": "0001193125-26-486989",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 1991792,
    "company": "CG Oncology, Inc.",
    "days_to_outcome": null,
@@ -2537,7 +2797,7 @@
   {
    "accession_no": "0000950103-26-018828",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:48+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 723254,
    "company": "CINTAS CORP",
    "days_to_outcome": null,
@@ -2563,7 +2823,7 @@
   {
    "accession_no": "0001493152-26-055182",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 1965473,
    "company": "Cheche Group Inc.",
    "days_to_outcome": null,
@@ -2589,7 +2849,7 @@
   {
    "accession_no": "0001104659-26-134507",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1677703,
    "company": "Conduent Incorporated",
    "days_to_outcome": null,
@@ -2615,7 +2875,7 @@
   {
    "accession_no": "0001510281-26-000505",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1843974,
    "company": "Destiny Tech100 Inc.",
    "days_to_outcome": null,
@@ -2641,7 +2901,7 @@
   {
    "accession_no": "0001213900-26-126572",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:49+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 1842556,
    "company": "EON Resources Inc.",
    "days_to_outcome": null,
@@ -2667,7 +2927,7 @@
   {
    "accession_no": "0001104659-26-134022",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:49+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 2086771,
    "company": "Elemental Royalty Corporation",
    "days_to_outcome": null,
@@ -2693,7 +2953,7 @@
   {
    "accession_no": "0001213900-26-126467",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 2028935,
    "company": "FACT II Acquisition Corp.",
    "days_to_outcome": null,
@@ -2719,7 +2979,7 @@
   {
    "accession_no": "0001171843-26-007883",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 700565,
    "company": "FIRST MID BANCSHARES, INC.",
    "days_to_outcome": null,
@@ -2745,7 +3005,7 @@
   {
    "accession_no": "0001104659-26-134391",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:49+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 1591670,
    "company": "Farmland Partners Inc.",
    "days_to_outcome": null,
@@ -2771,7 +3031,7 @@
   {
    "accession_no": "0001213900-26-126592",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 1892704,
    "company": "First Breach, Inc.",
    "days_to_outcome": null,
@@ -2797,7 +3057,7 @@
   {
    "accession_no": "0001213900-26-126486",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 1066923,
    "company": "Future FinTech Group Inc.",
    "days_to_outcome": null,
@@ -2823,7 +3083,7 @@
   {
    "accession_no": "0001628280-26-077117",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:53+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 1500435,
    "company": "GoPro, Inc.",
    "days_to_outcome": null,
@@ -2870,7 +3130,7 @@
   {
    "accession_no": "0001703644-26-000046",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:21+00:00",
    "cik": 1703644,
    "company": "Granite Point Mortgage Trust Inc.",
    "days_to_outcome": null,
@@ -2896,7 +3156,7 @@
   {
    "accession_no": "0001104659-26-134355",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:48+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 1928446,
    "company": "Granite Ridge Resources, Inc.",
    "days_to_outcome": null,
@@ -2922,7 +3182,7 @@
   {
    "accession_no": "0001628280-26-076934",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 1309402,
    "company": "Green Plains Inc.",
    "days_to_outcome": null,
@@ -2948,7 +3208,7 @@
   {
    "accession_no": "0001628280-26-076934",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 1309402,
    "company": "Green Plains Inc.",
    "days_to_outcome": null,
@@ -2974,7 +3234,7 @@
   {
    "accession_no": "0001104659-26-134151",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1604191,
    "company": "GridAI Power Corp.",
    "days_to_outcome": null,
@@ -3000,7 +3260,7 @@
   {
    "accession_no": "0001628280-26-077017",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:53+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 45919,
    "company": "HARTE HANKS INC",
    "days_to_outcome": null,
@@ -3026,7 +3286,7 @@
   {
    "accession_no": "0001628280-26-076897",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 47111,
    "company": "HERSHEY CO",
    "days_to_outcome": null,
@@ -3063,7 +3323,7 @@
   {
    "accession_no": "0002001557-26-000209",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 2001557,
    "company": "Innventure, Inc.",
    "days_to_outcome": null,
@@ -3089,7 +3349,7 @@
   {
    "accession_no": "0001213900-26-126612",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 1791942,
    "company": "JBS N.V.",
    "days_to_outcome": null,
@@ -3115,7 +3375,7 @@
   {
    "accession_no": "0001213900-26-126614",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 1791942,
    "company": "JBS N.V.",
    "days_to_outcome": null,
@@ -3141,7 +3401,7 @@
   {
    "accession_no": "0001213900-26-126457",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 1758021,
    "company": "Karat Packaging Inc.",
    "days_to_outcome": null,
@@ -3167,7 +3427,7 @@
   {
    "accession_no": "0001628280-26-076908",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:53+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 2148536,
    "company": "Motion Holding Company, Inc.",
    "days_to_outcome": null,
@@ -3193,7 +3453,7 @@
   {
    "accession_no": "0001193125-26-486834",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 900391,
    "company": "NATUZZI S P A",
    "days_to_outcome": null,
@@ -3219,7 +3479,7 @@
   {
    "accession_no": "0000876661-26-000991",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 1581804,
    "company": "Navigator Holdings Ltd.",
    "days_to_outcome": null,
@@ -3245,7 +3505,7 @@
   {
    "accession_no": "0001493152-26-055246",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 788611,
    "company": "NextTrip, Inc.",
    "days_to_outcome": null,
@@ -3271,7 +3531,7 @@
   {
    "accession_no": "0001493152-26-055310",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 1846416,
    "company": "ONE Nuclear Energy Inc.",
    "days_to_outcome": null,
@@ -3297,7 +3557,7 @@
   {
    "accession_no": "0001493152-26-055311",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 1846416,
    "company": "ONE Nuclear Energy Inc.",
    "days_to_outcome": null,
@@ -3323,7 +3583,7 @@
   {
    "accession_no": "0001654954-26-010351",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 1141197,
    "company": "PEDEVCO CORP",
    "days_to_outcome": null,
@@ -3349,7 +3609,7 @@
   {
    "accession_no": "0001079973-26-001584",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 1801834,
    "company": "PRF Technologies Ltd.",
    "days_to_outcome": null,
@@ -3375,7 +3635,7 @@
   {
    "accession_no": "0001079973-26-001584",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 1801834,
    "company": "PRF Technologies Ltd.",
    "days_to_outcome": null,
@@ -3401,7 +3661,7 @@
   {
    "accession_no": "0001213900-26-126534",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 2085659,
    "company": "Silicon Valley Acquisition Corp.",
    "days_to_outcome": null,
@@ -3427,7 +3687,7 @@
   {
    "accession_no": "0001999001-26-000127",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1999001,
    "company": "Six Flags Entertainment Corporation/NEW",
    "days_to_outcome": null,
@@ -3453,7 +3713,7 @@
   {
    "accession_no": "0001104659-26-134329",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1638833,
    "company": "Surgery Partners, Inc.",
    "days_to_outcome": null,
@@ -3495,7 +3755,7 @@
   {
    "accession_no": "0001104659-26-134396",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1638833,
    "company": "Surgery Partners, Inc.",
    "days_to_outcome": null,
@@ -3527,7 +3787,7 @@
   {
    "accession_no": "0001628280-26-077125",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:54+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 733590,
    "company": "TRANSCONTINENTAL REALTY INVESTORS INC",
    "days_to_outcome": null,
@@ -3553,7 +3813,7 @@
   {
    "accession_no": "0001193125-26-486962",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 717954,
    "company": "UNIFIRST CORP",
    "days_to_outcome": null,
@@ -3579,7 +3839,7 @@
   {
    "accession_no": "0001213900-26-126506",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 1972234,
    "company": "VenHub Global, Inc.",
    "days_to_outcome": null,
@@ -3605,7 +3865,7 @@
   {
    "accession_no": "0001856437-26-000029",
    "alert_day": "2026-12-04",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:21+00:00",
    "cik": 1856437,
    "company": "Victoria's Secret & Co.",
    "days_to_outcome": null,
@@ -3631,7 +3891,7 @@
   {
    "accession_no": "0001628280-26-076564",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:10+00:00",
    "cik": 1703056,
    "company": "ADT Inc.",
    "days_to_outcome": null,
@@ -3673,7 +3933,7 @@
   {
    "accession_no": "0000876661-26-000979",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:54+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 874761,
    "company": "AES CORP",
    "days_to_outcome": null,
@@ -3699,7 +3959,7 @@
   {
    "accession_no": "0001140361-26-046489",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:54+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 874761,
    "company": "AES CORP",
    "days_to_outcome": null,
@@ -3725,7 +3985,7 @@
   {
    "accession_no": "0001213900-26-125992",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:58+00:00",
+   "checked_at": "2026-12-10T00:54:25+00:00",
    "cik": 2110119,
    "company": "AMR Resources Acquisition Corp.",
    "days_to_outcome": null,
@@ -3751,7 +4011,7 @@
   {
    "accession_no": "0001104659-26-133615",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:56+00:00",
+   "checked_at": "2026-12-10T00:54:23+00:00",
    "cik": 1824502,
    "company": "Archer Aviation Inc.",
    "days_to_outcome": null,
@@ -3777,7 +4037,7 @@
   {
    "accession_no": "0001666120-26-000046",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1650372,
    "company": "Atlassian Corp",
    "days_to_outcome": null,
@@ -3803,7 +4063,7 @@
   {
    "accession_no": "0001140361-26-046493",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:56+00:00",
+   "checked_at": "2026-12-10T00:54:23+00:00",
    "cik": 842023,
    "company": "BIO-TECHNE Corp",
    "days_to_outcome": null,
@@ -3829,7 +4089,7 @@
   {
    "accession_no": "0001354457-26-001128",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:56+00:00",
+   "checked_at": "2026-12-10T00:54:23+00:00",
    "cik": 842023,
    "company": "BIO-TECHNE Corp",
    "days_to_outcome": null,
@@ -3855,7 +4115,7 @@
   {
    "accession_no": "0001104659-26-133814",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:56+00:00",
+   "checked_at": "2026-12-10T00:54:23+00:00",
    "cik": 744452,
    "company": "BNB PLUS CORP.",
    "days_to_outcome": null,
@@ -3887,7 +4147,7 @@
   {
    "accession_no": "0000950103-26-018732",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:54+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1471055,
    "company": "Banco Santander (Brasil) S.A.",
    "days_to_outcome": null,
@@ -3913,7 +4173,7 @@
   {
    "accession_no": "0001213900-26-126026",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:58+00:00",
+   "checked_at": "2026-12-10T00:54:25+00:00",
    "cik": 1710350,
    "company": "Bit Digital, Inc",
    "days_to_outcome": null,
@@ -3939,7 +4199,7 @@
   {
    "accession_no": "0001493152-26-055082",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 2068577,
    "company": "Black Rock Coffee Bar, Inc.",
    "days_to_outcome": null,
@@ -3965,7 +4225,7 @@
   {
    "accession_no": "0001871638-26-000095",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1871638,
    "company": "Blaize Holdings, Inc.",
    "days_to_outcome": null,
@@ -3991,7 +4251,7 @@
   {
    "accession_no": "0001493152-26-054951",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1986694,
    "company": "Bradbury Capital Inc.",
    "days_to_outcome": null,
@@ -4017,7 +4277,7 @@
   {
    "accession_no": "0001140361-26-046624",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1043277,
    "company": "C. H. ROBINSON WORLDWIDE, INC.",
    "days_to_outcome": null,
@@ -4043,7 +4303,7 @@
   {
    "accession_no": "0001104659-26-133530",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:56+00:00",
+   "checked_at": "2026-12-10T00:54:23+00:00",
    "cik": 1221029,
    "company": "CEMENTOS PACASMAYO SAA",
    "days_to_outcome": null,
@@ -4069,7 +4329,7 @@
   {
    "accession_no": "0001193125-26-485507",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:57+00:00",
+   "checked_at": "2026-12-10T00:54:24+00:00",
    "cik": 2130102,
    "company": "CLEARLAKE PRIVATE MARKETS FUND",
    "days_to_outcome": null,
@@ -4095,7 +4355,7 @@
   {
    "accession_no": "0002140691-26-000008",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:30+00:00",
    "cik": 1627282,
    "company": "CaliberCos Inc.",
    "days_to_outcome": null,
@@ -4121,7 +4381,7 @@
   {
    "accession_no": "0001539497-26-003146",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1981599,
    "company": "Centuri Holdings, Inc.",
    "days_to_outcome": null,
@@ -4147,7 +4407,7 @@
   {
    "accession_no": "0001539497-26-003146",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1981599,
    "company": "Centuri Holdings, Inc.",
    "days_to_outcome": null,
@@ -4173,7 +4433,7 @@
   {
    "accession_no": "0001493152-26-054872",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1329606,
    "company": "Clean Energy Technologies, Inc.",
    "days_to_outcome": null,
@@ -4199,7 +4459,7 @@
   {
    "accession_no": "0001193125-26-485500",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:57+00:00",
+   "checked_at": "2026-12-10T00:54:24+00:00",
    "cik": 2130102,
    "company": "Clearlake Private Markets Fund",
    "days_to_outcome": null,
@@ -4225,7 +4485,7 @@
   {
    "accession_no": "0001510281-26-000498",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1843974,
    "company": "Destiny Tech100 Inc.",
    "days_to_outcome": null,
@@ -4251,7 +4511,7 @@
   {
    "accession_no": "0001437749-26-038614",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:49+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 1842556,
    "company": "EON Resources Inc.",
    "days_to_outcome": null,
@@ -4277,7 +4537,7 @@
   {
    "accession_no": "0001193125-26-484116",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1698530,
    "company": "EXICURE, INC.",
    "days_to_outcome": null,
@@ -4303,7 +4563,7 @@
   {
    "accession_no": "0000928785-26-000010",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:54+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 1161863,
    "company": "EXXARO RESOURCES LTD",
    "days_to_outcome": null,
@@ -4329,7 +4589,7 @@
   {
    "accession_no": "0001193125-26-485186",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:57+00:00",
+   "checked_at": "2026-12-10T00:54:24+00:00",
    "cik": 1314102,
    "company": "EyePoint, Inc.",
    "days_to_outcome": null,
@@ -4355,7 +4615,7 @@
   {
    "accession_no": "0001193125-26-485189",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:57+00:00",
+   "checked_at": "2026-12-10T00:54:24+00:00",
    "cik": 2080019,
    "company": "GigCapital8 Corp.",
    "days_to_outcome": null,
@@ -4381,7 +4641,7 @@
   {
    "accession_no": "0001753926-26-002294",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1563922,
    "company": "Greenbacker Renewable Energy Co LLC",
    "days_to_outcome": null,
@@ -4407,7 +4667,7 @@
   {
    "accession_no": "0001048268-26-000202",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:54+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1048268,
    "company": "IES Holdings, Inc.",
    "days_to_outcome": null,
@@ -4433,7 +4693,7 @@
   {
    "accession_no": "0000876661-26-000981",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 2029118,
    "company": "INFINITY NATURAL RESOURCES, INC.",
    "days_to_outcome": null,
@@ -4459,7 +4719,7 @@
   {
    "accession_no": "0001104659-26-133531",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1806524,
    "company": "Lion Group Holding Ltd",
    "days_to_outcome": null,
@@ -4485,7 +4745,7 @@
   {
    "accession_no": "0001213900-26-125666",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:57+00:00",
+   "checked_at": "2026-12-10T00:54:25+00:00",
    "cik": 2087361,
    "company": "M Evo Global Acquisition Corp II",
    "days_to_outcome": null,
@@ -4511,7 +4771,7 @@
   {
    "accession_no": "0001104659-26-133820",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:56+00:00",
+   "checked_at": "2026-12-10T00:54:23+00:00",
    "cik": 1845437,
    "company": "Net Power Inc.",
    "days_to_outcome": null,
@@ -4537,7 +4797,7 @@
   {
    "accession_no": "0001062993-26-006374",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:21+00:00",
    "cik": 1843181,
    "company": "Neuberger Berman Next Generation Connectivity Fund Inc.",
    "days_to_outcome": null,
@@ -4563,7 +4823,7 @@
   {
    "accession_no": "0001013594-26-001244",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:53+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 1173420,
    "company": "NovaGold Corporation, a Delaware corporation (the \"Issuer\")",
    "days_to_outcome": null,
@@ -4589,7 +4849,7 @@
   {
    "accession_no": "0001193125-26-485080",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 798528,
    "company": "ODYSSEY MARINE EXPLORATION INC",
    "days_to_outcome": null,
@@ -4615,7 +4875,7 @@
   {
    "accession_no": "0001193125-26-484423",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:56+00:00",
+   "checked_at": "2026-12-10T00:54:24+00:00",
    "cik": 319654,
    "company": "PERMIAN BASIN ROYALTY TRUST",
    "days_to_outcome": null,
@@ -4641,7 +4901,7 @@
   {
    "accession_no": "0000921895-26-003289",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:54+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 2012096,
    "company": "Powell Max Ltd",
    "days_to_outcome": null,
@@ -4667,7 +4927,7 @@
   {
    "accession_no": "0001213900-26-126063",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:58+00:00",
+   "checked_at": "2026-12-10T00:54:25+00:00",
    "cik": 1707910,
    "company": "Reborn Coffee, Inc.",
    "days_to_outcome": null,
@@ -4693,7 +4953,7 @@
   {
    "accession_no": "0001104659-26-133857",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1787297,
    "company": "Remix Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -4719,7 +4979,7 @@
   {
    "accession_no": "0002012383-26-003998",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1650729,
    "company": "SITEONE LANDSCAPE SUPPLY, INC",
    "days_to_outcome": null,
@@ -4745,7 +5005,7 @@
   {
    "accession_no": "0000919574-26-008336",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 1162194,
    "company": "STANDARD BIOTOOLS INC.",
    "days_to_outcome": null,
@@ -4771,7 +5031,7 @@
   {
    "accession_no": "0001072613-26-000942",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:56+00:00",
+   "checked_at": "2026-12-10T00:54:22+00:00",
    "cik": 1854270,
    "company": "Senti Biosciences Holdings, Inc.",
    "days_to_outcome": null,
@@ -4797,7 +5057,7 @@
   {
    "accession_no": "0001210708-26-000116",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:57+00:00",
+   "checked_at": "2026-12-10T00:54:25+00:00",
    "cik": 1210708,
    "company": "Star Equity Holdings, Inc.",
    "days_to_outcome": null,
@@ -4823,7 +5083,7 @@
   {
    "accession_no": "0001493152-26-054896",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1289340,
    "company": "Stereotaxis, Inc.",
    "days_to_outcome": null,
@@ -4849,7 +5109,7 @@
   {
    "accession_no": "0001213900-26-125742",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:58+00:00",
+   "checked_at": "2026-12-10T00:54:25+00:00",
    "cik": 1872525,
    "company": "Stran & Company, Inc.",
    "days_to_outcome": null,
@@ -4896,7 +5156,7 @@
   {
    "accession_no": "0001213900-26-126134",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:58+00:00",
+   "checked_at": "2026-12-10T00:54:25+00:00",
    "cik": 1157408,
    "company": "Stride, Inc.",
    "days_to_outcome": null,
@@ -4922,7 +5182,7 @@
   {
    "accession_no": "0001437749-26-038615",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:58+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1621672,
    "company": "Superplanet, Inc.",
    "days_to_outcome": null,
@@ -4948,7 +5208,7 @@
   {
    "accession_no": "0001805833-26-000066",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:58+00:00",
+   "checked_at": "2026-12-10T00:54:25+00:00",
    "cik": 1805833,
    "company": "System1, Inc.",
    "days_to_outcome": null,
@@ -4974,7 +5234,7 @@
   {
    "accession_no": "0002167403-26-000002",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:03+00:00",
+   "checked_at": "2026-12-10T00:54:30+00:00",
    "cik": 1537435,
    "company": "TECOGEN INC.",
    "days_to_outcome": null,
@@ -5000,7 +5260,7 @@
   {
    "accession_no": "0002052113-26-001193",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 1561540,
    "company": "TOREX RESOURCES",
    "days_to_outcome": null,
@@ -5026,7 +5286,7 @@
   {
    "accession_no": "0001477932-26-007375",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:58+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1775194,
    "company": "UPEXI, INC.",
    "days_to_outcome": null,
@@ -5052,7 +5312,7 @@
   {
    "accession_no": "0001683168-26-009228",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1439264,
    "company": "United KSK Corp",
    "days_to_outcome": null,
@@ -5078,7 +5338,7 @@
   {
    "accession_no": "0001683168-26-009229",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1439264,
    "company": "United KSK Corp",
    "days_to_outcome": null,
@@ -5104,7 +5364,7 @@
   {
    "accession_no": "0001683168-26-009230",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1439264,
    "company": "United KSK Corp",
    "days_to_outcome": null,
@@ -5130,7 +5390,7 @@
   {
    "accession_no": "0002012383-26-004000",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1603923,
    "company": "WEATHERFORD INTERNATIONAL CORP",
    "days_to_outcome": null,
@@ -5156,7 +5416,7 @@
   {
    "accession_no": "0001199835-26-000424",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 838875,
    "company": "WILLAMETTE VALLEY VINEYARDS INC",
    "days_to_outcome": null,
@@ -5182,7 +5442,7 @@
   {
    "accession_no": "0002097390-26-000010",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1425287,
    "company": "Workhorse Group Inc.",
    "days_to_outcome": null,
@@ -5208,7 +5468,7 @@
   {
    "accession_no": "0002097390-26-000010",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1425287,
    "company": "Workhorse Group Inc.",
    "days_to_outcome": null,
@@ -5234,7 +5494,7 @@
   {
    "accession_no": "0001193125-26-485185",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:56:57+00:00",
+   "checked_at": "2026-12-10T00:54:24+00:00",
    "cik": 1851003,
    "company": "Zeta Global Holdings Corp.",
    "days_to_outcome": null,
@@ -5266,7 +5526,7 @@
   {
    "accession_no": "0002052113-26-001194",
    "alert_day": "2026-12-03",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 1761055,
    "company": "iShares Macro AlphaBeta Active ETF",
    "days_to_outcome": null,
@@ -5292,7 +5552,7 @@
   {
    "accession_no": "0001213900-26-125178",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 1009891,
    "company": "AIR INDUSTRIES GROUP",
    "days_to_outcome": null,
@@ -5318,7 +5578,7 @@
   {
    "accession_no": "0001213900-26-125269",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 1009891,
    "company": "AIR INDUSTRIES GROUP",
    "days_to_outcome": null,
@@ -5344,7 +5604,7 @@
   {
    "accession_no": "0001915673-26-000038",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 1009891,
    "company": "AIR INDUSTRIES GROUP",
    "days_to_outcome": null,
@@ -5370,7 +5630,7 @@
   {
    "accession_no": "0001948289-26-000001",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:56:53+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 1132651,
    "company": "AMES NATIONAL CORP",
    "days_to_outcome": null,
@@ -5396,7 +5656,7 @@
   {
    "accession_no": "0001493152-26-054769",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:33+00:00",
    "cik": 2094712,
    "company": "ARC Group Securities Acquisition I",
    "days_to_outcome": null,
@@ -5422,7 +5682,7 @@
   {
    "accession_no": "0001493152-26-054771",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:33+00:00",
    "cik": 2094712,
    "company": "ARC Group Securities Acquisition I",
    "days_to_outcome": null,
@@ -5448,7 +5708,7 @@
   {
    "accession_no": "0001104659-26-133447",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:03+00:00",
+   "checked_at": "2026-12-10T00:54:30+00:00",
    "cik": 1997350,
    "company": "Accelerant Holdings",
    "days_to_outcome": null,
@@ -5490,7 +5750,7 @@
   {
    "accession_no": "0001193125-26-482829",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:56:49+00:00",
+   "checked_at": "2026-12-10T00:54:15+00:00",
    "cik": 1755953,
    "company": "American Bitcoin Corp.",
    "days_to_outcome": null,
@@ -5516,7 +5776,7 @@
   {
    "accession_no": "0001666120-26-000045",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1650372,
    "company": "Atlassian Corp",
    "days_to_outcome": null,
@@ -5542,7 +5802,7 @@
   {
    "accession_no": "0000905148-26-005195",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1280058,
    "company": "BLACKBAUD INC",
    "days_to_outcome": null,
@@ -5568,7 +5828,7 @@
   {
    "accession_no": "0000885725-26-000079",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 885725,
    "company": "BOSTON SCIENTIFIC CORP",
    "days_to_outcome": null,
@@ -5594,7 +5854,7 @@
   {
    "accession_no": "0001437749-26-038587",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1398805,
    "company": "Beam Global",
    "days_to_outcome": null,
@@ -5620,7 +5880,7 @@
   {
    "accession_no": "0001193125-26-482926",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:03+00:00",
+   "checked_at": "2026-12-10T00:54:30+00:00",
    "cik": 1782303,
    "company": "Boundless Bio, Inc.",
    "days_to_outcome": null,
@@ -5646,7 +5906,7 @@
   {
    "accession_no": "0001104659-26-133485",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:56:48+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 1574085,
    "company": "Braemar Hotels & Resorts Inc.",
    "days_to_outcome": null,
@@ -5672,7 +5932,7 @@
   {
    "accession_no": "0001213900-26-125564",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 2095443,
    "company": "Breeze Acquisition Corp. II",
    "days_to_outcome": null,
@@ -5698,7 +5958,7 @@
   {
    "accession_no": "0001493152-26-054742",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:33+00:00",
    "cik": 1690511,
    "company": "Canada Goose Holdings Inc.",
    "days_to_outcome": null,
@@ -5724,7 +5984,7 @@
   {
    "accession_no": "0001213900-26-125518",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 2010930,
    "company": "Centurion Acquisition Corp.",
    "days_to_outcome": null,
@@ -5750,7 +6010,7 @@
   {
    "accession_no": "0001140361-26-046404",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:03+00:00",
+   "checked_at": "2026-12-10T00:54:30+00:00",
    "cik": 1571776,
    "company": "Cherry Hill Mortgage Investment Corp",
    "days_to_outcome": null,
@@ -5776,7 +6036,7 @@
   {
    "accession_no": "0001628280-26-076572",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:07+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 1127371,
    "company": "Community West Bancshares",
    "days_to_outcome": null,
@@ -5802,7 +6062,7 @@
   {
    "accession_no": "0001193125-26-483088",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 703604,
    "company": "Distribution Solutions Group, Inc.",
    "days_to_outcome": null,
@@ -5834,7 +6094,7 @@
   {
    "accession_no": "0001354457-26-001120",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 703604,
    "company": "Distribution Solutions Group, Inc.",
    "days_to_outcome": null,
@@ -5860,7 +6120,7 @@
   {
    "accession_no": "0001193125-26-483748",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 880641,
    "company": "EAGLE FINANCIAL SERVICES INC",
    "days_to_outcome": null,
@@ -5886,7 +6146,7 @@
   {
    "accession_no": "0001193125-26-482888",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:03+00:00",
+   "checked_at": "2026-12-10T00:54:30+00:00",
    "cik": 1227500,
    "company": "EQUITY BANCSHARES INC",
    "days_to_outcome": null,
@@ -5912,7 +6172,7 @@
   {
    "accession_no": "0002148111-26-000005",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 1828536,
    "company": "Energy Vault Holdings, Inc.",
    "days_to_outcome": null,
@@ -5938,7 +6198,7 @@
   {
    "accession_no": "0001104659-26-133352",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 1710482,
    "company": "John Marshall Bancorp, Inc.",
    "days_to_outcome": null,
@@ -5964,7 +6224,7 @@
   {
    "accession_no": "0001193125-26-483977",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 1692787,
    "company": "KINETIK HOLDINGS INC.",
    "days_to_outcome": null,
@@ -5990,7 +6250,7 @@
   {
    "accession_no": "0001104659-26-132975",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 2030277,
    "company": "LEIFRAS Co., Ltd.",
    "days_to_outcome": null,
@@ -6016,7 +6276,7 @@
   {
    "accession_no": "0001104659-26-133107",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1512499,
    "company": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
    "days_to_outcome": null,
@@ -6042,7 +6302,7 @@
   {
    "accession_no": "0002163488-26-000002",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1806524,
    "company": "Lion Group Holding Ltd",
    "days_to_outcome": null,
@@ -6068,7 +6328,7 @@
   {
    "accession_no": "0000876661-26-000972",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1057060,
    "company": "MARINEMAX INC",
    "days_to_outcome": null,
@@ -6094,7 +6354,7 @@
   {
    "accession_no": "0001193125-26-483675",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1057060,
    "company": "MARINEMAX INC",
    "days_to_outcome": null,
@@ -6120,7 +6380,7 @@
   {
    "accession_no": "0002136853-26-000005",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:08+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 2136853,
    "company": "MN8 Energy Holdings LLC",
    "days_to_outcome": null,
@@ -6146,7 +6406,7 @@
   {
    "accession_no": "0000919574-26-008314",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:00+00:00",
+   "checked_at": "2026-12-10T00:54:27+00:00",
    "cik": 1000177,
    "company": "NORDIC AMERICAN TANKERS Ltd",
    "days_to_outcome": null,
@@ -6172,7 +6432,7 @@
   {
    "accession_no": "0001104659-26-132969",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:56:53+00:00",
+   "checked_at": "2026-12-10T00:54:19+00:00",
    "cik": 1173420,
    "company": "NOVAGOLD RESOURCES INC",
    "days_to_outcome": null,
@@ -6198,7 +6458,7 @@
   {
    "accession_no": "0001213900-26-125441",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 1784970,
    "company": "Next Technology Holding Inc.",
    "days_to_outcome": null,
@@ -6224,7 +6484,7 @@
   {
    "accession_no": "0001702780-26-000080",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:08+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 1702780,
    "company": "Optimum Communications, Inc.",
    "days_to_outcome": null,
@@ -6250,7 +6510,7 @@
   {
    "accession_no": "0001104659-26-133083",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1821825,
    "company": "Organon & Co.",
    "days_to_outcome": null,
@@ -6276,7 +6536,7 @@
   {
    "accession_no": "0001062993-26-006364",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1495222,
    "company": "Oxford Lane Capital Corp.",
    "days_to_outcome": 1,
@@ -6302,7 +6562,7 @@
   {
    "accession_no": "0001213900-26-125254",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 2142855,
    "company": "PBT Land & Minerals",
    "days_to_outcome": null,
@@ -6328,7 +6588,7 @@
   {
    "accession_no": "0001193125-26-483844",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1527753,
    "company": "Personalis, Inc.",
    "days_to_outcome": null,
@@ -6354,7 +6614,7 @@
   {
    "accession_no": "0001354457-26-001119",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1527753,
    "company": "Personalis, Inc.",
    "days_to_outcome": null,
@@ -6380,7 +6640,7 @@
   {
    "accession_no": "0001213900-26-125659",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 2145371,
    "company": "Quantum Space, Inc.",
    "days_to_outcome": null,
@@ -6406,7 +6666,7 @@
   {
    "accession_no": "0001628280-26-076349",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:33+00:00",
    "cik": 1779128,
    "company": "Strata Critical Medical, Inc.",
    "days_to_outcome": null,
@@ -6432,7 +6692,7 @@
   {
    "accession_no": "0001104659-26-133426",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 1328792,
    "company": "TECHPRECISION CORP",
    "days_to_outcome": null,
@@ -6458,7 +6718,7 @@
   {
    "accession_no": "0001628280-26-076517",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 2048951,
    "company": "Teamshares Inc",
    "days_to_outcome": null,
@@ -6484,7 +6744,7 @@
   {
    "accession_no": "0001193125-26-483808",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1717115,
    "company": "Tempus AI, Inc.",
    "days_to_outcome": null,
@@ -6510,7 +6770,7 @@
   {
    "accession_no": "0001062993-26-006365",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 65433,
    "company": "The Mexico Fund, Inc.",
    "days_to_outcome": null,
@@ -6536,7 +6796,7 @@
   {
    "accession_no": "0001104659-26-133435",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 1451505,
    "company": "Transocean Ltd.",
    "days_to_outcome": null,
@@ -6562,7 +6822,7 @@
   {
    "accession_no": "0001140361-26-046401",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:03+00:00",
+   "checked_at": "2026-12-10T00:54:30+00:00",
    "cik": 314808,
    "company": "Valaris Ltd",
    "days_to_outcome": null,
@@ -6588,7 +6848,7 @@
   {
    "accession_no": "0001628280-26-076490",
    "alert_day": "2026-12-02",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:33+00:00",
    "cik": 1841425,
    "company": "Verde Clean Fuels, Inc.",
    "days_to_outcome": null,
@@ -6614,7 +6874,7 @@
   {
    "accession_no": "0001603978-26-000119",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:13+00:00",
+   "checked_at": "2026-12-10T00:54:39+00:00",
    "cik": 1603978,
    "company": "AQUABOUNTY TECHNOLOGIES INC",
    "days_to_outcome": null,
@@ -6640,7 +6900,7 @@
   {
    "accession_no": "0001193125-26-481015",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 1674862,
    "company": "ASHLAND INC.",
    "days_to_outcome": null,
@@ -6677,7 +6937,7 @@
   {
    "accession_no": "0001140361-26-046110",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 8177,
    "company": "ATLANTIC AMERICAN CORP",
    "days_to_outcome": null,
@@ -6703,7 +6963,7 @@
   {
    "accession_no": "0001628280-26-076124",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:13+00:00",
+   "checked_at": "2026-12-10T00:54:39+00:00",
    "cik": 1814287,
    "company": "Abacus Global Management, Inc.",
    "days_to_outcome": null,
@@ -6729,7 +6989,7 @@
   {
    "accession_no": "0001683168-26-009170",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:14+00:00",
+   "checked_at": "2026-12-10T00:54:40+00:00",
    "cik": 1635077,
    "company": "Aclarion, Inc.",
    "days_to_outcome": null,
@@ -6755,7 +7015,7 @@
   {
    "accession_no": "0000921895-26-003263",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:33+00:00",
    "cik": 1870940,
    "company": "Airsculpt Technologies, Inc.",
    "days_to_outcome": null,
@@ -6781,7 +7041,7 @@
   {
    "accession_no": "0001193125-26-482346",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:12+00:00",
+   "checked_at": "2026-12-10T00:54:38+00:00",
    "cik": 1341235,
    "company": "Aldeyra Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -6807,7 +7067,7 @@
   {
    "accession_no": "0001104659-26-132551",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:07+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 1477845,
    "company": "Annovis Bio, Inc.",
    "days_to_outcome": null,
@@ -6833,7 +7093,7 @@
   {
    "accession_no": "0001666120-26-000044",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1650372,
    "company": "Atlassian Corp",
    "days_to_outcome": null,
@@ -6859,7 +7119,7 @@
   {
    "accession_no": "0000947871-26-001068",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1739410,
    "company": "Avenzo Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -6885,7 +7145,7 @@
   {
    "accession_no": "0001072613-26-000934",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1739410,
    "company": "Avenzo Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -6911,7 +7171,7 @@
   {
    "accession_no": "0001571469-26-000008",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1739410,
    "company": "Avenzo Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -6937,7 +7197,7 @@
   {
    "accession_no": "0001140361-26-046095",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:08+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 9326,
    "company": "BALCHEM CORP",
    "days_to_outcome": null,
@@ -6969,7 +7229,7 @@
   {
    "accession_no": "0001140361-26-045956",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:48+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 78890,
    "company": "BRINKS CO",
    "days_to_outcome": null,
@@ -6995,7 +7255,7 @@
   {
    "accession_no": "0000921895-26-003269",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 1726173,
    "company": "Biglari Holdings Inc.",
    "days_to_outcome": null,
@@ -7021,7 +7281,7 @@
   {
    "accession_no": "0001193125-26-482058",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:11+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 1747777,
    "company": "Blue Owl Technology Finance Corp.",
    "days_to_outcome": null,
@@ -7047,7 +7307,7 @@
   {
    "accession_no": "0001628280-26-076150",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:08+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 1715497,
    "company": "Borr Drilling Ltd",
    "days_to_outcome": null,
@@ -7073,7 +7333,7 @@
   {
    "accession_no": "0000876661-26-000969",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 2002473,
    "company": "Bowhead Specialty Holdings Inc.",
    "days_to_outcome": null,
@@ -7099,7 +7359,7 @@
   {
    "accession_no": "0001628280-26-076185",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 2002473,
    "company": "Bowhead Specialty Holdings Inc.",
    "days_to_outcome": null,
@@ -7125,7 +7385,7 @@
   {
    "accession_no": "0001140361-26-045933",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:07+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 1676238,
    "company": "Braze, Inc.",
    "days_to_outcome": null,
@@ -7172,7 +7432,7 @@
   {
    "accession_no": "0001140361-26-045989",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1043277,
    "company": "C. H. ROBINSON WORLDWIDE, INC.",
    "days_to_outcome": null,
@@ -7198,7 +7458,7 @@
   {
    "accession_no": "0001140361-26-045928",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:07+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 1818201,
    "company": "CCC Intelligent Solutions Holdings Inc.",
    "days_to_outcome": null,
@@ -7240,7 +7500,7 @@
   {
    "accession_no": "0001213900-26-125029",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:12+00:00",
+   "checked_at": "2026-12-10T00:54:38+00:00",
    "cik": 2033770,
    "company": "CID Holdco, Inc.",
    "days_to_outcome": null,
@@ -7266,7 +7526,7 @@
   {
    "accession_no": "0001213900-26-124626",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:12+00:00",
+   "checked_at": "2026-12-10T00:54:38+00:00",
    "cik": 1605888,
    "company": "CIRCLE8 GROUP INC",
    "days_to_outcome": null,
@@ -7292,7 +7552,7 @@
   {
    "accession_no": "0001683168-26-009186",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:14+00:00",
+   "checked_at": "2026-12-10T00:54:40+00:00",
    "cik": 1709628,
    "company": "CLOUDASTRUCTURE, INC.",
    "days_to_outcome": null,
@@ -7318,7 +7578,7 @@
   {
    "accession_no": "0000899140-26-001416",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 820318,
    "company": "COHERENT CORP.",
    "days_to_outcome": null,
@@ -7344,7 +7604,7 @@
   {
    "accession_no": "0000921895-26-003268",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:33+00:00",
    "cik": 908311,
    "company": "Creative Media & Community Trust Corp",
    "days_to_outcome": null,
@@ -7370,7 +7630,7 @@
   {
    "accession_no": "0001193125-26-482014",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 26780,
    "company": "DANA Inc",
    "days_to_outcome": null,
@@ -7396,7 +7656,7 @@
   {
    "accession_no": "0001193125-26-482025",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 26780,
    "company": "DANA Inc",
    "days_to_outcome": null,
@@ -7422,7 +7682,7 @@
   {
    "accession_no": "0001104659-26-132811",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:07+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 1533998,
    "company": "DarioHealth Corp.",
    "days_to_outcome": null,
@@ -7448,7 +7708,7 @@
   {
    "accession_no": "0000876661-26-000967",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1819928,
    "company": "DoubleVerify Holdings, Inc.",
    "days_to_outcome": null,
@@ -7474,7 +7734,7 @@
   {
    "accession_no": "0001104659-26-132642",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1819928,
    "company": "DoubleVerify Holdings, Inc.",
    "days_to_outcome": null,
@@ -7500,7 +7760,7 @@
   {
    "accession_no": "0001193125-26-482000",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 1884516,
    "company": "Drilling Tools International Corp",
    "days_to_outcome": null,
@@ -7526,7 +7786,7 @@
   {
    "accession_no": "0001193125-26-481733",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1698530,
    "company": "EXICURE, INC.",
    "days_to_outcome": null,
@@ -7552,7 +7812,7 @@
   {
    "accession_no": "0001104659-26-132815",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1551182,
    "company": "Eaton Corp plc",
    "days_to_outcome": null,
@@ -7578,7 +7838,7 @@
   {
    "accession_no": "0001193125-26-482256",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:11+00:00",
+   "checked_at": "2026-12-10T00:54:38+00:00",
    "cik": 1276187,
    "company": "Energy Transfer LP",
    "days_to_outcome": null,
@@ -7604,7 +7864,7 @@
   {
    "accession_no": "0001213900-26-124667",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:12+00:00",
+   "checked_at": "2026-12-10T00:54:38+00:00",
    "cik": 2016221,
    "company": "Everli Global Holdings Inc.",
    "days_to_outcome": null,
@@ -7630,7 +7890,7 @@
   {
    "accession_no": "0001140361-26-045960",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:08+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 1899883,
    "company": "FTAI Infrastructure Inc.",
    "days_to_outcome": null,
@@ -7656,7 +7916,7 @@
   {
    "accession_no": "0001193125-26-482057",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:11+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 1958777,
    "company": "FibroBiologics, Inc.",
    "days_to_outcome": null,
@@ -7682,7 +7942,7 @@
   {
    "accession_no": "0001770686-26-000012",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 1288847,
    "company": "Five9, Inc.",
    "days_to_outcome": null,
@@ -7708,7 +7968,7 @@
   {
    "accession_no": "0001185185-26-005675",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 832489,
    "company": "GeoVax Labs, Inc.",
    "days_to_outcome": null,
@@ -7734,7 +7994,7 @@
   {
    "accession_no": "0001140361-26-046114",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 2043766,
    "company": "Globa Terra Acquisition Corp",
    "days_to_outcome": null,
@@ -7760,7 +8020,7 @@
   {
    "accession_no": "0001104659-26-132575",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1526113,
    "company": "Global Net Lease, Inc.",
    "days_to_outcome": null,
@@ -7786,7 +8046,7 @@
   {
    "accession_no": "0001628280-26-076129",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 1309402,
    "company": "Green Plains Inc.",
    "days_to_outcome": null,
@@ -7812,7 +8072,7 @@
   {
    "accession_no": "0002029118-26-000138",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 2029118,
    "company": "INFINITY NATURAL RESOURCES, INC.",
    "days_to_outcome": 1,
@@ -7838,7 +8098,7 @@
   {
    "accession_no": "0001085146-26-000958",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:07+00:00",
+   "checked_at": "2026-12-10T00:54:33+00:00",
    "cik": 1564180,
    "company": "KNOT Offshore Partners LP",
    "days_to_outcome": null,
@@ -7864,7 +8124,7 @@
   {
    "accession_no": "0001193125-26-481020",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 1692787,
    "company": "Kinetik Holdings Inc.",
    "days_to_outcome": null,
@@ -7901,7 +8161,7 @@
   {
    "accession_no": "0001193125-26-482201",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:11+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 1815442,
    "company": "Kymera Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -7927,7 +8187,7 @@
   {
    "accession_no": "0001104659-26-132610",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1512499,
    "company": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
    "days_to_outcome": null,
@@ -7969,7 +8229,7 @@
   {
    "accession_no": "0002167617-26-000001",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1806524,
    "company": "Lion Group Holding Ltd",
    "days_to_outcome": null,
@@ -7995,7 +8255,7 @@
   {
    "accession_no": "0001898795-26-000130",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:15+00:00",
+   "checked_at": "2026-12-10T00:54:41+00:00",
    "cik": 1898795,
    "company": "LiveWire Group, Inc.",
    "days_to_outcome": null,
@@ -8021,7 +8281,7 @@
   {
    "accession_no": "0001733547-26-000004",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:14+00:00",
+   "checked_at": "2026-12-10T00:54:40+00:00",
    "cik": 1504678,
    "company": "Loop Industries, Inc.",
    "days_to_outcome": null,
@@ -8047,7 +8307,7 @@
   {
    "accession_no": "0001213900-26-124917",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:11+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 1980088,
    "company": "MACH NATURAL RESOURCES LP",
    "days_to_outcome": null,
@@ -8073,7 +8333,7 @@
   {
    "accession_no": "0000950142-26-003169",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:06+00:00",
+   "checked_at": "2026-12-10T00:54:33+00:00",
    "cik": 1507605,
    "company": "MARA Holdings, Inc.",
    "days_to_outcome": null,
@@ -8099,7 +8359,7 @@
   {
    "accession_no": "0000789933-26-000191",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 789933,
    "company": "NACCO INDUSTRIES INC",
    "days_to_outcome": null,
@@ -8125,7 +8385,7 @@
   {
    "accession_no": "0001143313-26-000064",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 1923780,
    "company": "Northann Corp.",
    "days_to_outcome": null,
@@ -8151,7 +8411,7 @@
   {
    "accession_no": "0001178913-26-005429",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 1801834,
    "company": "PRF Technologies Ltd.",
    "days_to_outcome": null,
@@ -8177,7 +8437,7 @@
   {
    "accession_no": "0001213900-26-124660",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 2145371,
    "company": "Quantum Space, Inc.",
    "days_to_outcome": null,
@@ -8203,7 +8463,7 @@
   {
    "accession_no": "0001392259-26-000009",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:13+00:00",
+   "checked_at": "2026-12-10T00:54:39+00:00",
    "cik": 1782170,
    "company": "Remitly Global, Inc.",
    "days_to_outcome": null,
@@ -8229,7 +8489,7 @@
   {
    "accession_no": "0001193125-26-482130",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 1787297,
    "company": "Remix Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -8255,7 +8515,7 @@
   {
    "accession_no": "0001104659-26-132872",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:07+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 1783879,
    "company": "Robinhood Markets, Inc.",
    "days_to_outcome": null,
@@ -8281,7 +8541,7 @@
   {
    "accession_no": "0001193125-26-482319",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:12+00:00",
+   "checked_at": "2026-12-10T00:54:38+00:00",
    "cik": 1527599,
    "company": "SYNLOGIC, INC.",
    "days_to_outcome": null,
@@ -8313,7 +8573,7 @@
   {
    "accession_no": "0001193125-26-480850",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 1726445,
    "company": "Seer, Inc.",
    "days_to_outcome": null,
@@ -8339,7 +8599,7 @@
   {
    "accession_no": "0001628280-26-076231",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:13+00:00",
+   "checked_at": "2026-12-10T00:54:39+00:00",
    "cik": 1697500,
    "company": "Solaris Energy Infrastructure, Inc.",
    "days_to_outcome": null,
@@ -8365,7 +8625,7 @@
   {
    "accession_no": "0001193125-26-481017",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 1389170,
    "company": "Targa Resources Corp.",
    "days_to_outcome": null,
@@ -8402,7 +8662,7 @@
   {
    "accession_no": "0001193125-26-482239",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 1526520,
    "company": "TripAdvisor, Inc.",
    "days_to_outcome": null,
@@ -8428,7 +8688,7 @@
   {
    "accession_no": "0001193125-26-482239",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 1526520,
    "company": "TripAdvisor, Inc.",
    "days_to_outcome": null,
@@ -8454,7 +8714,7 @@
   {
    "accession_no": "0001493152-26-054657",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:57:08+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 2033264,
    "company": "Vertical Data Inc.",
    "days_to_outcome": null,
@@ -8480,7 +8740,7 @@
   {
    "accession_no": "0002099292-26-000004",
    "alert_day": "2026-12-01",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 1425287,
    "company": "Workhorse Group Inc.",
    "days_to_outcome": null,
@@ -8506,7 +8766,7 @@
   {
    "accession_no": "0001213900-26-124592",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:33+00:00",
+   "checked_at": "2026-12-10T00:54:58+00:00",
    "cik": 1946563,
    "company": "60 DEGREES PHARMACEUTICALS, INC.",
    "days_to_outcome": null,
@@ -8532,7 +8792,7 @@
   {
    "accession_no": "0000919574-26-008281",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:31+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 1745648,
    "company": "Apnimed, Inc.",
    "days_to_outcome": null,
@@ -8558,7 +8818,7 @@
   {
    "accession_no": "0001193125-26-480448",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:32+00:00",
+   "checked_at": "2026-12-10T00:54:58+00:00",
    "cik": 1784570,
    "company": "BETA Technologies, Inc.",
    "days_to_outcome": null,
@@ -8584,7 +8844,7 @@
   {
    "accession_no": "0001493152-26-054461",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:33+00:00",
+   "checked_at": "2026-12-10T00:54:58+00:00",
    "cik": 1213037,
    "company": "Cardiff Oncology, Inc.",
    "days_to_outcome": null,
@@ -8610,7 +8870,7 @@
   {
    "accession_no": "0001213900-26-124589",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:33+00:00",
+   "checked_at": "2026-12-10T00:54:58+00:00",
    "cik": 1630212,
    "company": "Change Agents Corporation.",
    "days_to_outcome": null,
@@ -8636,7 +8896,7 @@
   {
    "accession_no": "0001493152-26-054493",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 1965473,
    "company": "Cheche Group Inc.",
    "days_to_outcome": null,
@@ -8662,7 +8922,7 @@
   {
    "accession_no": "0001510281-26-000487",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1843974,
    "company": "Destiny Tech100 Inc.",
    "days_to_outcome": null,
@@ -8688,7 +8948,7 @@
   {
    "accession_no": "0001493152-26-054465",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:33+00:00",
+   "checked_at": "2026-12-10T00:54:59+00:00",
    "cik": 1892492,
    "company": "Eightco Holdings Inc.",
    "days_to_outcome": null,
@@ -8714,7 +8974,7 @@
   {
    "accession_no": "0001193125-26-479975",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:32+00:00",
+   "checked_at": "2026-12-10T00:54:57+00:00",
    "cik": 1680581,
    "company": "Fulcrum Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -8740,7 +9000,7 @@
   {
    "accession_no": "0001213900-26-124612",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:33+00:00",
+   "checked_at": "2026-12-10T00:54:58+00:00",
    "cik": 1468492,
    "company": "HeartSciences Inc.",
    "days_to_outcome": null,
@@ -8766,7 +9026,7 @@
   {
    "accession_no": "0001788230-26-000098",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:34+00:00",
+   "checked_at": "2026-12-10T00:54:59+00:00",
    "cik": 1788230,
    "company": "IP STRATEGY HOLDINGS, INC.",
    "days_to_outcome": null,
@@ -8792,7 +9052,7 @@
   {
    "accession_no": "0001193125-26-480235",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:32+00:00",
+   "checked_at": "2026-12-10T00:54:57+00:00",
    "cik": 1785056,
    "company": "Interactive Strength, Inc.",
    "days_to_outcome": null,
@@ -8818,7 +9078,7 @@
   {
    "accession_no": "0001193125-26-479783",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:32+00:00",
+   "checked_at": "2026-12-10T00:54:57+00:00",
    "cik": 1585608,
    "company": "Jaguar Health, Inc.",
    "days_to_outcome": null,
@@ -8844,7 +9104,7 @@
   {
    "accession_no": "0001510281-26-000488",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:56:59+00:00",
+   "checked_at": "2026-12-10T00:54:26+00:00",
    "cik": 65433,
    "company": "MEXICO FUND INC",
    "days_to_outcome": null,
@@ -8870,7 +9130,7 @@
   {
    "accession_no": "0001104659-26-132489",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:32+00:00",
+   "checked_at": "2026-12-10T00:54:57+00:00",
    "cik": 924822,
    "company": "MILLER INDUSTRIES INC /TN/",
    "days_to_outcome": null,
@@ -8896,7 +9156,7 @@
   {
    "accession_no": "0001213900-26-124552",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 1892292,
    "company": "Maison Solutions Inc.",
    "days_to_outcome": null,
@@ -8922,7 +9182,7 @@
   {
    "accession_no": "0001193125-26-479830",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:32+00:00",
+   "checked_at": "2026-12-10T00:54:57+00:00",
    "cik": 1785279,
    "company": "Metagenomi Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -8948,7 +9208,7 @@
   {
    "accession_no": "0001561032-26-000077",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:33+00:00",
+   "checked_at": "2026-12-10T00:54:59+00:00",
    "cik": 1561032,
    "company": "National Healthcare Properties, Inc.",
    "days_to_outcome": null,
@@ -8974,7 +9234,7 @@
   {
    "accession_no": "0001040130-26-000079",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:31+00:00",
+   "checked_at": "2026-12-10T00:54:57+00:00",
    "cik": 1040130,
    "company": "PETMED EXPRESS INC",
    "days_to_outcome": null,
@@ -9000,7 +9260,7 @@
   {
    "accession_no": "0002155883-26-000006",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:34+00:00",
+   "checked_at": "2026-12-10T00:54:59+00:00",
    "cik": 276720,
    "company": "PURE CYCLE CORP",
    "days_to_outcome": null,
@@ -9026,7 +9286,7 @@
   {
    "accession_no": "0001493152-26-054496",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1812727,
    "company": "Reliance Global Group, Inc.",
    "days_to_outcome": null,
@@ -9052,7 +9312,7 @@
   {
    "accession_no": "0001493152-26-054496",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1812727,
    "company": "Reliance Global Group, Inc.",
    "days_to_outcome": null,
@@ -9078,7 +9338,7 @@
   {
    "accession_no": "0001213900-26-124560",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:32+00:00",
+   "checked_at": "2026-12-10T00:54:58+00:00",
    "cik": 1616262,
    "company": "Rocky Mountain Chocolate Factory, Inc.",
    "days_to_outcome": null,
@@ -9104,7 +9364,7 @@
   {
    "accession_no": "0000919574-26-008286",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 1162194,
    "company": "STANDARD BIOTOOLS INC.",
    "days_to_outcome": null,
@@ -9130,7 +9390,7 @@
   {
    "accession_no": "0001104659-26-132332",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:31+00:00",
+   "checked_at": "2026-12-10T00:54:57+00:00",
    "cik": 2041610,
    "company": "Skydance Corp",
    "days_to_outcome": null,
@@ -9156,7 +9416,7 @@
   {
    "accession_no": "0001213900-26-124574",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:33+00:00",
+   "checked_at": "2026-12-10T00:54:58+00:00",
    "cik": 1838987,
    "company": "SunPower Inc.",
    "days_to_outcome": null,
@@ -9182,7 +9442,7 @@
   {
    "accession_no": "0001193805-26-001529",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 1526520,
    "company": "TripAdvisor, Inc.",
    "days_to_outcome": null,
@@ -9208,7 +9468,7 @@
   {
    "accession_no": "0001493152-26-054507",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:33+00:00",
+   "checked_at": "2026-12-10T00:54:59+00:00",
    "cik": 1716166,
    "company": "Vivos Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -9234,7 +9494,7 @@
   {
    "accession_no": "0001193125-26-480288",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:32+00:00",
+   "checked_at": "2026-12-10T00:54:57+00:00",
    "cik": 1500881,
    "company": "enCore Energy Corp.",
    "days_to_outcome": null,
@@ -9260,7 +9520,7 @@
   {
    "accession_no": "0001663577-26-000368",
    "alert_day": "2026-11-28",
-   "checked_at": "2026-12-08T21:57:34+00:00",
+   "checked_at": "2026-12-10T00:54:59+00:00",
    "cik": 1527702,
    "company": "iQSTEL Inc",
    "days_to_outcome": null,
@@ -9286,7 +9546,7 @@
   {
    "accession_no": "0001171843-26-007728",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 799850,
    "company": "AMERICAS CARMART INC",
    "days_to_outcome": null,
@@ -9312,7 +9572,7 @@
   {
    "accession_no": "0001104659-26-131889",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:26+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 1385818,
    "company": "AYTU BIOPHARMA, INC",
    "days_to_outcome": 7,
@@ -9338,7 +9598,7 @@
   {
    "accession_no": "0001437749-26-038257",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:26+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 1385818,
    "company": "AYTU BIOPHARMA, INC",
    "days_to_outcome": 7,
@@ -9364,7 +9624,7 @@
   {
    "accession_no": "0001666120-26-000042",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1650372,
    "company": "Atlassian Corp",
    "days_to_outcome": null,
@@ -9390,7 +9650,7 @@
   {
    "accession_no": "0001666120-26-000043",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1650372,
    "company": "Atlassian Corp",
    "days_to_outcome": null,
@@ -9416,7 +9676,7 @@
   {
    "accession_no": "0001193125-26-478423",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1739410,
    "company": "Avenzo Therapeutics, Inc.",
    "days_to_outcome": null,
@@ -9442,7 +9702,7 @@
   {
    "accession_no": "0001520138-26-000526",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:29+00:00",
+   "checked_at": "2026-12-10T00:54:55+00:00",
    "cik": 1737523,
    "company": "BioNexus Gene Lab Corp",
    "days_to_outcome": null,
@@ -9468,7 +9728,7 @@
   {
    "accession_no": "0001628280-26-075874",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:08+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 1715497,
    "company": "Borr Drilling Ltd",
    "days_to_outcome": null,
@@ -9494,7 +9754,7 @@
   {
    "accession_no": "0001964493-26-000012",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 1964333,
    "company": "Burke & Herbert Financial Services Corp.",
    "days_to_outcome": null,
@@ -9520,7 +9780,7 @@
   {
    "accession_no": "0000899140-26-001413",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 820318,
    "company": "COHERENT CORP.",
    "days_to_outcome": null,
@@ -9546,7 +9806,7 @@
   {
    "accession_no": "0001619856-26-000065",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:29+00:00",
+   "checked_at": "2026-12-10T00:54:55+00:00",
    "cik": 1619856,
    "company": "Caribou Biosciences, Inc.",
    "days_to_outcome": null,
@@ -9572,7 +9832,7 @@
   {
    "accession_no": "0002167105-26-000001",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:31+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 2007702,
    "company": "Cellyan Biotechnology Co., Ltd",
    "days_to_outcome": null,
@@ -9598,7 +9858,7 @@
   {
    "accession_no": "0000947871-26-001052",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:47+00:00",
    "cik": 2094256,
    "company": "Clywedog Therapeutics Holdings, Inc.",
    "days_to_outcome": null,
@@ -9624,7 +9884,7 @@
   {
    "accession_no": "0001493152-26-054322",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:29+00:00",
+   "checked_at": "2026-12-10T00:54:55+00:00",
    "cik": 1688126,
    "company": "Crypto Co",
    "days_to_outcome": null,
@@ -9650,7 +9910,7 @@
   {
    "accession_no": "0001401914-26-000059",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:28+00:00",
+   "checked_at": "2026-12-10T00:54:53+00:00",
    "cik": 1401914,
    "company": "Dare Bioscience, Inc.",
    "days_to_outcome": null,
@@ -9702,7 +9962,7 @@
   {
    "accession_no": "0001510281-26-000482",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1843974,
    "company": "Destiny Tech100 Inc.",
    "days_to_outcome": null,
@@ -9728,7 +9988,7 @@
   {
    "accession_no": "0001193125-26-476850",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:27+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 1031296,
    "company": "FIRSTENERGY CORP",
    "days_to_outcome": null,
@@ -9754,7 +10014,7 @@
   {
    "accession_no": "0001493152-26-054281",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:50+00:00",
+   "checked_at": "2026-12-10T00:54:16+00:00",
    "cik": 1892704,
    "company": "First Breach, Inc.",
    "days_to_outcome": null,
@@ -9780,7 +10040,7 @@
   {
    "accession_no": "0002052994-26-000005",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 1859392,
    "company": "Galaxy Digital Inc.",
    "days_to_outcome": null,
@@ -9806,7 +10066,7 @@
   {
    "accession_no": "0001104659-26-131976",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:27+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 1591588,
    "company": "Gold.com, Inc.",
    "days_to_outcome": null,
@@ -9832,7 +10092,7 @@
   {
    "accession_no": "0001726978-26-000079",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:55+00:00",
    "cik": 1726978,
    "company": "Goosehead Insurance, Inc.",
    "days_to_outcome": null,
@@ -9858,7 +10118,7 @@
   {
    "accession_no": "0001104659-26-131997",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:48+00:00",
+   "checked_at": "2026-12-10T00:54:14+00:00",
    "cik": 1928446,
    "company": "Granite Ridge Resources, Inc.",
    "days_to_outcome": null,
@@ -9884,7 +10144,7 @@
   {
    "accession_no": "0001193125-26-478632",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:28+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 2023730,
    "company": "Hadron Energy, Inc.",
    "days_to_outcome": null,
@@ -9910,7 +10170,7 @@
   {
    "accession_no": "0001213900-26-123975",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:28+00:00",
+   "checked_at": "2026-12-10T00:54:53+00:00",
    "cik": 1839285,
    "company": "Healthcare Triangle, Inc.",
    "days_to_outcome": null,
@@ -9936,7 +10196,7 @@
   {
    "accession_no": "0002080471-26-000003",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:31+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 1853138,
    "company": "Kodiak AI, Inc.",
    "days_to_outcome": null,
@@ -9962,7 +10222,7 @@
   {
    "accession_no": "0001140361-26-045751",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 1781162,
    "company": "Momentus Inc.",
    "days_to_outcome": null,
@@ -9988,7 +10248,7 @@
   {
    "accession_no": "0001493152-26-054185",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:28+00:00",
+   "checked_at": "2026-12-10T00:54:54+00:00",
    "cik": 720762,
    "company": "NON INVASIVE MONITORING SYSTEMS INC /FL/",
    "days_to_outcome": null,
@@ -10014,7 +10274,7 @@
   {
    "accession_no": "0001104659-26-132204",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:14+00:00",
+   "checked_at": "2026-12-10T00:54:40+00:00",
    "cik": 1843586,
    "company": "Oatly Group AB",
    "days_to_outcome": null,
@@ -10040,7 +10300,7 @@
   {
    "accession_no": "0001628280-26-075968",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:55+00:00",
    "cik": 1372299,
    "company": "Ocugen, Inc.",
    "days_to_outcome": null,
@@ -10066,7 +10326,7 @@
   {
    "accession_no": "0001683168-26-009121",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:55+00:00",
    "cik": 1854183,
    "company": "Orion Bliss Corp.",
    "days_to_outcome": null,
@@ -10092,7 +10352,7 @@
   {
    "accession_no": "0001683168-26-009127",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:55+00:00",
    "cik": 1854183,
    "company": "Orion Bliss Corp.",
    "days_to_outcome": null,
@@ -10118,7 +10378,7 @@
   {
    "accession_no": "0001493152-26-054237",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:28+00:00",
+   "checked_at": "2026-12-10T00:54:54+00:00",
    "cik": 911216,
    "company": "PALATIN TECHNOLOGIES INC",
    "days_to_outcome": null,
@@ -10144,7 +10404,7 @@
   {
    "accession_no": "0001746473-26-000130",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:55+00:00",
    "cik": 1746473,
    "company": "PLIANT THERAPEUTICS, INC.",
    "days_to_outcome": null,
@@ -10170,7 +10430,7 @@
   {
    "accession_no": "0001193125-26-478631",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:27+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 1640384,
    "company": "POWERCOMPUTE, INC.",
    "days_to_outcome": null,
@@ -10196,7 +10456,7 @@
   {
    "accession_no": "0001193125-26-478697",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1527753,
    "company": "Personalis, Inc.",
    "days_to_outcome": 5,
@@ -10222,7 +10482,7 @@
   {
    "accession_no": "0001012975-26-001116",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:07+00:00",
    "cik": 1803914,
    "company": "Playboy, Inc.",
    "days_to_outcome": null,
@@ -10248,7 +10508,7 @@
   {
    "accession_no": "0001628280-26-075888",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:29+00:00",
+   "checked_at": "2026-12-10T00:54:55+00:00",
    "cik": 1876431,
    "company": "Prenetics Global Ltd",
    "days_to_outcome": null,
@@ -10274,7 +10534,7 @@
   {
    "accession_no": "0001140361-26-045720",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:27+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 1533743,
    "company": "Processa Pharmaceuticals, Inc.",
    "days_to_outcome": null,
@@ -10300,7 +10560,7 @@
   {
    "accession_no": "0002125667-26-000005",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:31+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 1987240,
    "company": "SCHMID Group N.V.",
    "days_to_outcome": null,
@@ -10326,7 +10586,7 @@
   {
    "accession_no": "0001140361-26-045589",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 1162194,
    "company": "STANDARD BIOTOOLS INC.",
    "days_to_outcome": null,
@@ -10352,7 +10612,7 @@
   {
    "accession_no": "0001193125-26-478695",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:28+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 1820190,
    "company": "Scilex Holding Co",
    "days_to_outcome": null,
@@ -10378,7 +10638,7 @@
   {
    "accession_no": "0001437749-26-038239",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:28+00:00",
+   "checked_at": "2026-12-10T00:54:53+00:00",
    "cik": 1831868,
    "company": "SeaStar Medical Holding Corp",
    "days_to_outcome": null,
@@ -10404,7 +10664,7 @@
   {
    "accession_no": "0001493152-26-054296",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:29+00:00",
+   "checked_at": "2026-12-10T00:54:54+00:00",
    "cik": 64463,
    "company": "Soluna Holdings, Inc",
    "days_to_outcome": null,
@@ -10430,7 +10690,7 @@
   {
    "accession_no": "0001493152-26-054278",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:29+00:00",
+   "checked_at": "2026-12-10T00:54:54+00:00",
    "cik": 1831979,
    "company": "Stardust Power Inc.",
    "days_to_outcome": 12,
@@ -10456,7 +10716,7 @@
   {
    "accession_no": "0001193125-26-476713",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 2094433,
    "company": "Suncrete, Inc.",
    "days_to_outcome": null,
@@ -10482,7 +10742,7 @@
   {
    "accession_no": "0001193125-26-476713",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 2094433,
    "company": "Suncrete, Inc.",
    "days_to_outcome": null,
@@ -10508,7 +10768,7 @@
   {
    "accession_no": "0001104659-26-131732",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1638833,
    "company": "Surgery Partners, Inc.",
    "days_to_outcome": 7,
@@ -10534,7 +10794,7 @@
   {
    "accession_no": "0001193125-26-478564",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1717115,
    "company": "Tempus AI, Inc.",
    "days_to_outcome": null,
@@ -10560,7 +10820,7 @@
   {
    "accession_no": "0001140361-26-045601",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:27+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 1530804,
    "company": "Tronox Holdings plc",
    "days_to_outcome": null,
@@ -10586,7 +10846,7 @@
   {
    "accession_no": "0000752642-26-000141",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:26+00:00",
+   "checked_at": "2026-12-10T00:54:51+00:00",
    "cik": 752642,
    "company": "UMH PROPERTIES, INC.",
    "days_to_outcome": null,
@@ -10612,7 +10872,7 @@
   {
    "accession_no": "0001829126-26-012884",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 2000775,
    "company": "Vesicor Therapeutics Holdings, Inc",
    "days_to_outcome": null,
@@ -10638,7 +10898,7 @@
   {
    "accession_no": "0001829126-26-012883",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 2000775,
    "company": "Vesicor Therapeutics Holdings, Inc.",
    "days_to_outcome": null,
@@ -10664,7 +10924,7 @@
   {
    "accession_no": "0001829126-26-012887",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 2000775,
    "company": "Vesicor Therapeutics Holdings, Inc.",
    "days_to_outcome": null,
@@ -10690,7 +10950,7 @@
   {
    "accession_no": "0001829126-26-012888",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 2000775,
    "company": "Vesicor Therapeutics Holdings, Inc.",
    "days_to_outcome": null,
@@ -10716,7 +10976,7 @@
   {
    "accession_no": "0001213900-26-124221",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:28+00:00",
+   "checked_at": "2026-12-10T00:54:53+00:00",
    "cik": 1606242,
    "company": "Virtuix Holdings Inc.",
    "days_to_outcome": null,
@@ -10742,7 +11002,7 @@
   {
    "accession_no": "0001829126-26-012896",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:30+00:00",
+   "checked_at": "2026-12-10T00:54:56+00:00",
    "cik": 1813783,
    "company": "Vision Marine Technologies Inc.",
    "days_to_outcome": null,
@@ -10768,7 +11028,7 @@
   {
    "accession_no": "0001193125-26-478422",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:57:27+00:00",
+   "checked_at": "2026-12-10T00:54:52+00:00",
    "cik": 1844971,
    "company": "Vulcan Infrastructure and Power Inc.",
    "days_to_outcome": null,
@@ -10794,7 +11054,7 @@
   {
    "accession_no": "0001437749-26-038308",
    "alert_day": "2026-11-26",
-   "checked_at": "2026-12-08T21:56:43+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1096275,
    "company": "Worksport Ltd",
    "days_to_outcome": null,
@@ -10820,7 +11080,7 @@
   {
    "accession_no": "0001171843-26-007671",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 799850,
    "company": "AMERICAS CARMART INC",
    "days_to_outcome": null,
@@ -10846,7 +11106,7 @@
   {
    "accession_no": "0001104659-26-131559",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:47+00:00",
    "cik": 1780312,
    "company": "AST SpaceMobile, Inc.",
    "days_to_outcome": null,
@@ -10872,7 +11132,7 @@
   {
    "accession_no": "0002088488-26-000036",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:26+00:00",
+   "checked_at": "2026-12-10T00:54:51+00:00",
    "cik": 1853044,
    "company": "Aeries Technology, Inc.",
    "days_to_outcome": null,
@@ -10898,7 +11158,7 @@
   {
    "accession_no": "0001654954-26-010103",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:25+00:00",
+   "checked_at": "2026-12-10T00:54:50+00:00",
    "cik": 1590715,
    "company": "American Resources Corp",
    "days_to_outcome": null,
@@ -10924,7 +11184,7 @@
   {
    "accession_no": "0001104659-26-131675",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:48+00:00",
    "cik": 2147245,
    "company": "Angel Oak Residential Evergreen Trust",
    "days_to_outcome": null,
@@ -10950,7 +11210,7 @@
   {
    "accession_no": "0001666120-26-000041",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1650372,
    "company": "Atlassian Corp",
    "days_to_outcome": null,
@@ -10976,7 +11236,7 @@
   {
    "accession_no": "0000720515-26-000034",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:21+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 720515,
    "company": "BASIN ELECTRIC POWER COOPERATIVE",
    "days_to_outcome": null,
@@ -11002,7 +11262,7 @@
   {
    "accession_no": "0001062993-26-006271",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:21+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1057861,
    "company": "BNY Mellon High Yield Strategies Fund",
    "days_to_outcome": null,
@@ -11028,7 +11288,7 @@
   {
    "accession_no": "0000899140-26-001411",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 820318,
    "company": "COHERENT CORP.",
    "days_to_outcome": null,
@@ -11054,7 +11314,7 @@
   {
    "accession_no": "0001193125-26-473352",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:23+00:00",
+   "checked_at": "2026-12-10T00:54:48+00:00",
    "cik": 1345126,
    "company": "COMPASS DIVERSIFIED HOLDINGS",
    "days_to_outcome": null,
@@ -11080,7 +11340,7 @@
   {
    "accession_no": "0001104659-26-131592",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:47+00:00",
    "cik": 2094256,
    "company": "Clywedog Therapeutics Holdings, Inc.",
    "days_to_outcome": null,
@@ -11106,7 +11366,7 @@
   {
    "accession_no": "0001104659-26-131555",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1677703,
    "company": "Conduent Incorporated",
    "days_to_outcome": null,
@@ -11132,7 +11392,7 @@
   {
    "accession_no": "0000950142-26-003149",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:21+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 2105398,
    "company": "Csquare, Inc.",
    "days_to_outcome": null,
@@ -11158,7 +11418,7 @@
   {
    "accession_no": "0001104659-26-131714",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:23+00:00",
+   "checked_at": "2026-12-10T00:54:48+00:00",
    "cik": 1175151,
    "company": "Cytosorbents Corp",
    "days_to_outcome": null,
@@ -11184,7 +11444,7 @@
   {
    "accession_no": "0000935703-26-000136",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:21+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 935703,
    "company": "DOLLAR TREE, INC.",
    "days_to_outcome": null,
@@ -11210,7 +11470,7 @@
   {
    "accession_no": "0001062993-26-006269",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1843974,
    "company": "Destiny Tech100 Inc.",
    "days_to_outcome": null,
@@ -11236,7 +11496,7 @@
   {
    "accession_no": "0001628280-26-075574",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:25+00:00",
+   "checked_at": "2026-12-10T00:54:50+00:00",
    "cik": 1804745,
    "company": "Driven Brands Holdings Inc.",
    "days_to_outcome": null,
@@ -11262,7 +11522,7 @@
   {
    "accession_no": "0001062993-26-006243",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:21+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1258623,
    "company": "Eaton Vance Senior Floating-Rate Trust",
    "days_to_outcome": null,
@@ -11288,7 +11548,7 @@
   {
    "accession_no": "0001213900-26-123746",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:24+00:00",
+   "checked_at": "2026-12-10T00:54:49+00:00",
    "cik": 2101698,
    "company": "Elmet Group Co.",
    "days_to_outcome": null,
@@ -11314,7 +11574,7 @@
   {
    "accession_no": "0001193125-26-475778",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:09+00:00",
+   "checked_at": "2026-12-10T00:54:35+00:00",
    "cik": 1288847,
    "company": "Five9, Inc.",
    "days_to_outcome": null,
@@ -11340,7 +11600,7 @@
   {
    "accession_no": "0001493152-26-053995",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:25+00:00",
+   "checked_at": "2026-12-10T00:54:50+00:00",
    "cik": 2033383,
    "company": "Fusemachines Inc.",
    "days_to_outcome": null,
@@ -11366,7 +11626,7 @@
   {
    "accession_no": "0001213900-26-123393",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:24+00:00",
+   "checked_at": "2026-12-10T00:54:49+00:00",
    "cik": 1966287,
    "company": "Greenfire Resources Ltd.",
    "days_to_outcome": 6,
@@ -11398,7 +11658,7 @@
   {
    "accession_no": "0001104659-26-131673",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1604191,
    "company": "GridAI Power Corp.",
    "days_to_outcome": null,
@@ -11424,7 +11684,7 @@
   {
    "accession_no": "0001062993-26-006272",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1710680,
    "company": "Highland Opportunities and Income Fund",
    "days_to_outcome": null,
@@ -11450,7 +11710,7 @@
   {
    "accession_no": "0001140361-26-045364",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:23+00:00",
+   "checked_at": "2026-12-10T00:54:48+00:00",
    "cik": 1104506,
    "company": "INSMED Inc",
    "days_to_outcome": null,
@@ -11497,7 +11757,7 @@
   {
    "accession_no": "0002088488-26-000035",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:26+00:00",
+   "checked_at": "2026-12-10T00:54:51+00:00",
    "cik": 1948436,
    "company": "J-Long Group Ltd",
    "days_to_outcome": null,
@@ -11523,7 +11783,7 @@
   {
    "accession_no": "0001437749-26-038192",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:24+00:00",
+   "checked_at": "2026-12-10T00:54:49+00:00",
    "cik": 889971,
    "company": "LIGHTPATH TECHNOLOGIES INC",
    "days_to_outcome": null,
@@ -11549,7 +11809,7 @@
   {
    "accession_no": "0001628280-26-075757",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:25+00:00",
+   "checked_at": "2026-12-10T00:54:50+00:00",
    "cik": 1840780,
    "company": "Local Bounti Corporation/DE",
    "days_to_outcome": null,
@@ -11575,7 +11835,7 @@
   {
    "accession_no": "0001727207-26-000008",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:25+00:00",
+   "checked_at": "2026-12-10T00:54:50+00:00",
    "cik": 1547546,
    "company": "Lument Finance Trust, Inc.",
    "days_to_outcome": null,
@@ -11601,7 +11861,7 @@
   {
    "accession_no": "0001213900-26-123676",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:11+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 1980088,
    "company": "MACH NATURAL RESOURCES LP",
    "days_to_outcome": null,
@@ -11627,7 +11887,7 @@
   {
    "accession_no": "0001140361-26-045518",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:23+00:00",
+   "checked_at": "2026-12-10T00:54:48+00:00",
    "cik": 1436126,
    "company": "Mistras Group, Inc.",
    "days_to_outcome": null,
@@ -11664,7 +11924,7 @@
   {
    "accession_no": "0000905148-26-005172",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 1781162,
    "company": "Momentus Inc.",
    "days_to_outcome": null,
@@ -11690,7 +11950,7 @@
   {
    "accession_no": "0001493152-26-053928",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:25+00:00",
+   "checked_at": "2026-12-10T00:54:50+00:00",
    "cik": 1335105,
    "company": "NOMAD POWER SOLUTIONS, INC.",
    "days_to_outcome": null,
@@ -11716,7 +11976,7 @@
   {
    "accession_no": "0001856296-26-000009",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:26+00:00",
+   "checked_at": "2026-12-10T00:54:51+00:00",
    "cik": 1528287,
    "company": "NeuroPace Inc",
    "days_to_outcome": null,
@@ -11742,7 +12002,7 @@
   {
    "accession_no": "0001834600-26-000047",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 1849396,
    "company": "Nexxen International Ltd.",
    "days_to_outcome": null,
@@ -11768,7 +12028,7 @@
   {
    "accession_no": "0001193125-26-472931",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 798528,
    "company": "ODYSSEY MARINE EXPLORATION INC",
    "days_to_outcome": null,
@@ -11794,7 +12054,7 @@
   {
    "accession_no": "0001493152-26-054056",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:25+00:00",
+   "checked_at": "2026-12-10T00:54:50+00:00",
    "cik": 1378140,
    "company": "Ocean Power Technologies, Inc.",
    "days_to_outcome": null,
@@ -11820,7 +12080,7 @@
   {
    "accession_no": "0001213900-26-123738",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:56:51+00:00",
+   "checked_at": "2026-12-10T00:54:17+00:00",
    "cik": 1141197,
    "company": "PEDEVCO CORP",
    "days_to_outcome": null,
@@ -11846,7 +12106,7 @@
   {
    "accession_no": "0001140361-26-045385",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:23+00:00",
+   "checked_at": "2026-12-10T00:54:48+00:00",
    "cik": 1019849,
    "company": "PENSKE AUTOMOTIVE GROUP, INC.",
    "days_to_outcome": null,
@@ -11888,7 +12148,7 @@
   {
    "accession_no": "0001140361-26-045394",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:23+00:00",
+   "checked_at": "2026-12-10T00:54:48+00:00",
    "cik": 1019849,
    "company": "PENSKE AUTOMOTIVE GROUP, INC.",
    "days_to_outcome": null,
@@ -11920,7 +12180,7 @@
   {
    "accession_no": "0001211060-26-000012",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:24+00:00",
+   "checked_at": "2026-12-10T00:54:49+00:00",
    "cik": 1321655,
    "company": "Palantir Technologies Inc.",
    "days_to_outcome": null,
@@ -11946,7 +12206,7 @@
   {
    "accession_no": "0001493152-26-054011",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:25+00:00",
+   "checked_at": "2026-12-10T00:54:50+00:00",
    "cik": 1574235,
    "company": "Pulmatrix, Inc.",
    "days_to_outcome": null,
@@ -11972,25 +12232,25 @@
   {
    "accession_no": "0001104659-26-131378",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:47+00:00",
    "cik": 1380106,
    "company": "RAPID MICRO BIOSYSTEMS, INC.",
-   "days_to_outcome": 9,
-   "evidence_form": "SC 14D9/A",
-   "evidence_url": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926134616/",
+   "days_to_outcome": 14,
+   "evidence_form": "25-NSE",
+   "evidence_url": "https://www.sec.gov/Archives/edgar/data/1380106/000135445726001155/",
    "exclusion_reason": null,
    "filed_date": "2026-11-24",
    "form_type": "SC 14D9",
    "label": "Board Response to Tender Offer (Schedule 14D-9)",
    "ledger_seq": 2,
-   "outcome": "deal_pending",
-   "outcome_date": "2026-12-04",
+   "outcome": "acquired_or_merged",
+   "outcome_date": "2026-12-09",
    "provisional": true,
    "section": "special-situations",
    "sent_at": "2026-11-25T19:58:54+00:00",
    "signal_type": "events.tender_response",
-   "supporting_form": null,
-   "supporting_url": null,
+   "supporting_form": "8-K",
+   "supporting_url": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926135829/",
    "terms": [],
    "ticker": "RPID",
    "url": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926131378/tm2629893d4_sc14d9.htm"
@@ -11998,25 +12258,25 @@
   {
    "accession_no": "0001193125-26-473415",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:47+00:00",
    "cik": 1380106,
    "company": "RAPID MICRO BIOSYSTEMS, INC.",
-   "days_to_outcome": 9,
-   "evidence_form": "SC 14D9/A",
-   "evidence_url": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926134616/",
+   "days_to_outcome": 14,
+   "evidence_form": "25-NSE",
+   "evidence_url": "https://www.sec.gov/Archives/edgar/data/1380106/000135445726001155/",
    "exclusion_reason": null,
    "filed_date": "2026-11-24",
    "form_type": "SC TO-T",
    "label": "Third-Party Tender Offer Launched",
    "ledger_seq": 2,
-   "outcome": "deal_pending",
-   "outcome_date": "2026-12-04",
+   "outcome": "acquired_or_merged",
+   "outcome_date": "2026-12-09",
    "provisional": true,
    "section": "special-situations",
    "sent_at": "2026-11-25T19:58:54+00:00",
    "signal_type": "events.third_party_tender",
-   "supporting_form": null,
-   "supporting_url": null,
+   "supporting_form": "8-K",
+   "supporting_url": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926135829/",
    "terms": [],
    "ticker": "RPID",
    "url": "https://www.sec.gov/Archives/edgar/data/1380106/000119312526473415/d193896dsctot.htm"
@@ -12024,7 +12284,7 @@
   {
    "accession_no": "0001096906-26-001891",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1812727,
    "company": "Reliance Global Group, Inc.",
    "days_to_outcome": null,
@@ -12050,7 +12310,7 @@
   {
    "accession_no": "0001493152-26-053882",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1812727,
    "company": "Reliance Global Group, Inc.",
    "days_to_outcome": null,
@@ -12076,7 +12336,7 @@
   {
    "accession_no": "0001493152-26-053882",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1812727,
    "company": "Reliance Global Group, Inc.",
    "days_to_outcome": null,
@@ -12102,7 +12362,7 @@
   {
    "accession_no": "0001104659-26-131619",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:12+00:00",
+   "checked_at": "2026-12-10T00:54:38+00:00",
    "cik": 1386301,
    "company": "Research Solutions, Inc.",
    "days_to_outcome": null,
@@ -12139,7 +12399,7 @@
   {
    "accession_no": "0001477932-26-007280",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:25+00:00",
+   "checked_at": "2026-12-10T00:54:49+00:00",
    "cik": 1425627,
    "company": "SOBR Safe, Inc.",
    "days_to_outcome": null,
@@ -12165,7 +12425,7 @@
   {
    "accession_no": "0000895345-26-000505",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:21+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1043000,
    "company": "SONIDA SENIOR LIVING, INC.",
    "days_to_outcome": null,
@@ -12191,7 +12451,7 @@
   {
    "accession_no": "0001104659-26-131293",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:47+00:00",
    "cik": 97216,
    "company": "TEREX CORP",
    "days_to_outcome": null,
@@ -12217,7 +12477,7 @@
   {
    "accession_no": "0002162767-26-000002",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:26+00:00",
+   "checked_at": "2026-12-10T00:54:51+00:00",
    "cik": 1857086,
    "company": "TruGolf Holdings, Inc.",
    "days_to_outcome": null,
@@ -12243,7 +12503,7 @@
   {
    "accession_no": "0002088488-26-000034",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:26+00:00",
+   "checked_at": "2026-12-10T00:54:51+00:00",
    "cik": 1787740,
    "company": "Valion Bio, Inc.",
    "days_to_outcome": null,
@@ -12269,7 +12529,7 @@
   {
    "accession_no": "0001193125-26-475804",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:23+00:00",
+   "checked_at": "2026-12-10T00:54:48+00:00",
    "cik": 1347178,
    "company": "Vanda Pharmaceuticals Inc.",
    "days_to_outcome": null,
@@ -12295,7 +12555,7 @@
   {
    "accession_no": "0001753926-26-002241",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:26+00:00",
+   "checked_at": "2026-12-10T00:54:51+00:00",
    "cik": 1266806,
    "company": "Vivani Medical, Inc.",
    "days_to_outcome": null,
@@ -12321,7 +12581,7 @@
   {
    "accession_no": "0001213900-26-123699",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:24+00:00",
+   "checked_at": "2026-12-10T00:54:49+00:00",
    "cik": 1427570,
    "company": "Vyome Holdings, Inc",
    "days_to_outcome": null,
@@ -12347,7 +12607,7 @@
   {
    "accession_no": "0001199835-26-000416",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:56:55+00:00",
+   "checked_at": "2026-12-10T00:54:20+00:00",
    "cik": 838875,
    "company": "WILLAMETTE VALLEY VINEYARDS INC",
    "days_to_outcome": null,
@@ -12373,7 +12633,7 @@
   {
    "accession_no": "0001104659-26-131709",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:22+00:00",
+   "checked_at": "2026-12-10T00:54:48+00:00",
    "cik": 1529113,
    "company": "XTI Aerospace, Inc.",
    "days_to_outcome": null,
@@ -12399,7 +12659,7 @@
   {
    "accession_no": "0001213900-26-123820",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:24+00:00",
+   "checked_at": "2026-12-10T00:54:49+00:00",
    "cik": 1956741,
    "company": "Zone Frontier Inc.",
    "days_to_outcome": null,
@@ -12425,7 +12685,7 @@
   {
    "accession_no": "0001213900-26-123652",
    "alert_day": "2026-11-25",
-   "checked_at": "2026-12-08T21:57:24+00:00",
+   "checked_at": "2026-12-10T00:54:49+00:00",
    "cik": 1997637,
    "company": "iOThree Limited",
    "days_to_outcome": null,
@@ -12451,7 +12711,7 @@
   {
    "accession_no": "0001193125-26-472630",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:47+00:00",
+   "checked_at": "2026-12-10T00:54:13+00:00",
    "cik": 1759824,
    "company": "ALTA EQUIPMENT GROUP INC.",
    "days_to_outcome": 9,
@@ -12488,7 +12748,7 @@
   {
    "accession_no": "0000935836-26-000658",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 1370053,
    "company": "ANAPTYSBIO, INC",
    "days_to_outcome": null,
@@ -12514,7 +12774,7 @@
   {
    "accession_no": "0001193125-26-472324",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:15+00:00",
+   "checked_at": "2026-12-10T00:54:41+00:00",
    "cik": 2080921,
    "company": "ARKO Petroleum Corp.",
    "days_to_outcome": null,
@@ -12540,7 +12800,7 @@
   {
    "accession_no": "0001437749-26-038087",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:18+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 8504,
    "company": "AgEagle Aerial Systems Inc.",
    "days_to_outcome": null,
@@ -12566,7 +12826,7 @@
   {
    "accession_no": "0001221820-26-000005",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 2130357,
    "company": "Anthropic, PBC",
    "days_to_outcome": null,
@@ -12592,7 +12852,7 @@
   {
    "accession_no": "0001666120-26-000040",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:44+00:00",
+   "checked_at": "2026-12-10T00:54:09+00:00",
    "cik": 1650372,
    "company": "Atlassian Corp",
    "days_to_outcome": null,
@@ -12618,7 +12878,7 @@
   {
    "accession_no": "0001104659-26-131058",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:13+00:00",
+   "checked_at": "2026-12-10T00:54:38+00:00",
    "cik": 915840,
    "company": "BEAZER HOMES USA INC",
    "days_to_outcome": null,
@@ -12644,7 +12904,7 @@
   {
    "accession_no": "0001474903-26-000104",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:18+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 1474903,
    "company": "BGSF, INC.",
    "days_to_outcome": null,
@@ -12670,7 +12930,7 @@
   {
    "accession_no": "0001193805-26-001521",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 1786352,
    "company": "BILL Holdings, Inc.",
    "days_to_outcome": null,
@@ -12696,7 +12956,7 @@
   {
    "accession_no": "0001062993-26-006219",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:11+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 855887,
    "company": "BNY Mellon Strategic Municipal Bond Fund, Inc.",
    "days_to_outcome": null,
@@ -12722,7 +12982,7 @@
   {
    "accession_no": "0001493152-26-053747",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:18+00:00",
+   "checked_at": "2026-12-10T00:54:44+00:00",
    "cik": 1534708,
    "company": "Beeline Holdings, Inc.",
    "days_to_outcome": null,
@@ -12748,7 +13008,7 @@
   {
    "accession_no": "0000921895-26-003247",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:04+00:00",
+   "checked_at": "2026-12-10T00:54:31+00:00",
    "cik": 1726173,
    "company": "Biglari Holdings Inc.",
    "days_to_outcome": null,
@@ -12774,7 +13034,7 @@
   {
    "accession_no": "0001398344-26-020522",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 1551047,
    "company": "Bluerock Private Real Estate Fund",
    "days_to_outcome": null,
@@ -12800,7 +13060,7 @@
   {
    "accession_no": "0001628280-26-075382",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:08+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 1715497,
    "company": "Borr Drilling Ltd",
    "days_to_outcome": null,
@@ -12826,7 +13086,7 @@
   {
    "accession_no": "0001104659-26-131062",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:13+00:00",
+   "checked_at": "2026-12-10T00:54:39+00:00",
    "cik": 2155396,
    "company": "Brookfield Infrastructure Partners Inc.",
    "days_to_outcome": null,
@@ -12852,7 +13112,7 @@
   {
    "accession_no": "0001628280-26-075421",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:19+00:00",
+   "checked_at": "2026-12-10T00:54:44+00:00",
    "cik": 1996862,
    "company": "Bunge Global SA",
    "days_to_outcome": null,
@@ -12878,7 +13138,7 @@
   {
    "accession_no": "0001193125-26-472353",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:41+00:00",
    "cik": 1755672,
    "company": "Corteva, Inc.",
    "days_to_outcome": null,
@@ -12904,7 +13164,7 @@
   {
    "accession_no": "0001692951-26-000222",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:20+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 1692951,
    "company": "Cottonwood Communities, Inc.",
    "days_to_outcome": null,
@@ -12930,7 +13190,7 @@
   {
    "accession_no": "0001193125-26-472364",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:41+00:00",
    "cik": 1633336,
    "company": "Crescent Capital BDC, Inc.",
    "days_to_outcome": null,
@@ -12956,7 +13216,7 @@
   {
    "accession_no": "0001104659-26-130785",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:11+00:00",
+   "checked_at": "2026-12-10T00:54:37+00:00",
    "cik": 1535527,
    "company": "CrowdStrike Holdings, Inc.",
    "days_to_outcome": null,
@@ -13003,7 +13263,7 @@
   {
    "accession_no": "0001635136-26-000007",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:19+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 1635136,
    "company": "DUO WORLD INC",
    "days_to_outcome": null,
@@ -13029,7 +13289,7 @@
   {
    "accession_no": "0001140361-26-045152",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:14+00:00",
+   "checked_at": "2026-12-10T00:54:39+00:00",
    "cik": 1792789,
    "company": "DoorDash, Inc.",
    "days_to_outcome": null,
@@ -13055,7 +13315,7 @@
   {
    "accession_no": "0001628280-26-075482",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:19+00:00",
+   "checked_at": "2026-12-10T00:54:44+00:00",
    "cik": 1825088,
    "company": "Dream Finders Homes, Inc.",
    "days_to_outcome": null,
@@ -13081,7 +13341,7 @@
   {
    "accession_no": "0001193125-26-472614",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:41+00:00",
    "cik": 2104882,
    "company": "EagleRock Land, LLC",
    "days_to_outcome": null,
@@ -13113,7 +13373,7 @@
   {
    "accession_no": "0001104659-26-131076",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1551182,
    "company": "Eaton Corp plc",
    "days_to_outcome": null,
@@ -13139,7 +13399,7 @@
   {
    "accession_no": "0001491981-26-000006",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:18+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 740806,
    "company": "F&M BANK CORP",
    "days_to_outcome": null,
@@ -13165,7 +13425,7 @@
   {
    "accession_no": "0001213900-26-123347",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 2071778,
    "company": "Fermi Inc.",
    "days_to_outcome": null,
@@ -13191,7 +13451,7 @@
   {
    "accession_no": "0002080126-26-000048",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:20+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 2080126,
    "company": "Forgent Power Solutions, Inc.",
    "days_to_outcome": null,
@@ -13217,7 +13477,7 @@
   {
    "accession_no": "0001104659-26-130800",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:05+00:00",
+   "checked_at": "2026-12-10T00:54:32+00:00",
    "cik": 1526113,
    "company": "Global Net Lease, Inc.",
    "days_to_outcome": null,
@@ -13243,7 +13503,7 @@
   {
    "accession_no": "0001809519-26-000212",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:20+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 1809519,
    "company": "GoodRx Holdings, Inc.",
    "days_to_outcome": null,
@@ -13269,7 +13529,7 @@
   {
    "accession_no": "0001284591-26-000004",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 866829,
    "company": "HORNBECK OFFSHORE SERVICES, INC.",
    "days_to_outcome": null,
@@ -13295,7 +13555,7 @@
   {
    "accession_no": "0001398344-26-020527",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 880406,
    "company": "Herzfeld Credit Income Fund, Inc.",
    "days_to_outcome": null,
@@ -13321,7 +13581,7 @@
   {
    "accession_no": "0001437749-26-037963",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 1792849,
    "company": "HighPeak Energy, Inc.",
    "days_to_outcome": null,
@@ -13347,7 +13607,7 @@
   {
    "accession_no": "0001437749-26-038124",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 1792849,
    "company": "HighPeak Energy, Inc.",
    "days_to_outcome": null,
@@ -13373,7 +13633,7 @@
   {
    "accession_no": "0001437749-26-038125",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 1792849,
    "company": "HighPeak Energy, Inc.",
    "days_to_outcome": null,
@@ -13399,7 +13659,7 @@
   {
    "accession_no": "0002141359-26-000002",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:20+00:00",
+   "checked_at": "2026-12-10T00:54:46+00:00",
    "cik": 1903595,
    "company": "House of Doge Inc.",
    "days_to_outcome": null,
@@ -13425,7 +13685,7 @@
   {
    "accession_no": "0001193125-26-471010",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:15+00:00",
+   "checked_at": "2026-12-10T00:54:40+00:00",
    "cik": 876427,
    "company": "MONRO, INC.",
    "days_to_outcome": null,
@@ -13451,7 +13711,7 @@
   {
    "accession_no": "0001213900-26-122834",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 1892292,
    "company": "Maison Solutions Inc.",
    "days_to_outcome": null,
@@ -13477,7 +13737,7 @@
   {
    "accession_no": "0001493152-26-053689",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:18+00:00",
+   "checked_at": "2026-12-10T00:54:44+00:00",
    "cik": 1005101,
    "company": "Marygold Companies, Inc.",
    "days_to_outcome": null,
@@ -13503,7 +13763,7 @@
   {
    "accession_no": "0000905148-26-005136",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:10+00:00",
+   "checked_at": "2026-12-10T00:54:36+00:00",
    "cik": 1781162,
    "company": "Momentus Inc.",
    "days_to_outcome": null,
@@ -13529,7 +13789,7 @@
   {
    "accession_no": "0001166152-26-000015",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:14+00:00",
+   "checked_at": "2026-12-10T00:54:40+00:00",
    "cik": 275053,
    "company": "NATURES SUNSHINE PRODUCTS INC",
    "days_to_outcome": null,
@@ -13555,7 +13815,7 @@
   {
    "accession_no": "0001193125-26-470867",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:14+00:00",
+   "checked_at": "2026-12-10T00:54:40+00:00",
    "cik": 1843586,
    "company": "Oatly Group AB",
    "days_to_outcome": null,
@@ -13581,7 +13841,7 @@
   {
    "accession_no": "0002022936-26-000020",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:20+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 1469395,
    "company": "Pampa Energy Inc.",
    "days_to_outcome": null,
@@ -13607,7 +13867,7 @@
   {
    "accession_no": "0002028916-26-000017",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:20+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 1469395,
    "company": "Pampa Energy Inc.",
    "days_to_outcome": null,
@@ -13633,7 +13893,7 @@
   {
    "accession_no": "0002028917-26-000006",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:20+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 1469395,
    "company": "Pampa Energy Inc.",
    "days_to_outcome": null,
@@ -13659,7 +13919,7 @@
   {
    "accession_no": "0001193125-26-470996",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:01+00:00",
+   "checked_at": "2026-12-10T00:54:28+00:00",
    "cik": 1527753,
    "company": "Personalis, Inc.",
    "days_to_outcome": 7,
@@ -13685,7 +13945,7 @@
   {
    "accession_no": "0001213900-26-123289",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 1998768,
    "company": "Proficient Auto Logistics, Inc",
    "days_to_outcome": null,
@@ -13711,7 +13971,7 @@
   {
    "accession_no": "0001642974-26-000005",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:19+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 1830033,
    "company": "PureCycle Technologies, Inc.",
    "days_to_outcome": null,
@@ -13737,7 +13997,7 @@
   {
    "accession_no": "0001104659-26-130870",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:12+00:00",
+   "checked_at": "2026-12-10T00:54:38+00:00",
    "cik": 1386301,
    "company": "Research Solutions, Inc.",
    "days_to_outcome": null,
@@ -13779,7 +14039,7 @@
   {
    "accession_no": "0001193125-26-471555",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:15+00:00",
+   "checked_at": "2026-12-10T00:54:40+00:00",
    "cik": 894315,
    "company": "SITE Centers Corp.",
    "days_to_outcome": null,
@@ -13805,7 +14065,7 @@
   {
    "accession_no": "0001493152-26-053685",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:18+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 1853070,
    "company": "SOAR AI, Inc.",
    "days_to_outcome": null,
@@ -13831,7 +14091,7 @@
   {
    "accession_no": "0000919574-26-008232",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:52+00:00",
+   "checked_at": "2026-12-10T00:54:18+00:00",
    "cik": 1162194,
    "company": "STANDARD BIOTOOLS INC.",
    "days_to_outcome": null,
@@ -13857,7 +14117,7 @@
   {
    "accession_no": "0001193125-26-472683",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 1479615,
    "company": "Silence Therapeutics plc",
    "days_to_outcome": 14,
@@ -13894,7 +14154,7 @@
   {
    "accession_no": "0001999001-26-000124",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:40+00:00",
+   "checked_at": "2026-12-10T00:54:06+00:00",
    "cik": 1999001,
    "company": "Six Flags Entertainment Corporation/NEW",
    "days_to_outcome": null,
@@ -13920,7 +14180,7 @@
   {
    "accession_no": "0001628280-26-075581",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:19+00:00",
+   "checked_at": "2026-12-10T00:54:44+00:00",
    "cik": 2028174,
    "company": "Sound Point Alternative Income Fund",
    "days_to_outcome": null,
@@ -13946,7 +14206,7 @@
   {
    "accession_no": "0001193125-26-472865",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:42+00:00",
    "cik": 2094433,
    "company": "Suncrete, Inc.",
    "days_to_outcome": null,
@@ -13972,7 +14232,7 @@
   {
    "accession_no": "0001104659-26-130710",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:46+00:00",
+   "checked_at": "2026-12-10T00:54:12+00:00",
    "cik": 1638833,
    "company": "Surgery Partners, Inc.",
    "days_to_outcome": 9,
@@ -13998,7 +14258,7 @@
   {
    "accession_no": "0001805833-26-000064",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:58+00:00",
+   "checked_at": "2026-12-10T00:54:25+00:00",
    "cik": 1805833,
    "company": "System1, Inc.",
    "days_to_outcome": null,
@@ -14024,7 +14284,7 @@
   {
    "accession_no": "0001628280-26-075564",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:02+00:00",
+   "checked_at": "2026-12-10T00:54:29+00:00",
    "cik": 2048951,
    "company": "Teamshares Inc",
    "days_to_outcome": null,
@@ -14050,7 +14310,7 @@
   {
    "accession_no": "0001193125-26-472518",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:16+00:00",
+   "checked_at": "2026-12-10T00:54:41+00:00",
    "cik": 1811074,
    "company": "Texas Pacific Land Corp",
    "days_to_outcome": null,
@@ -14087,7 +14347,7 @@
   {
    "accession_no": "0001193125-26-472306",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:15+00:00",
+   "checked_at": "2026-12-10T00:54:41+00:00",
    "cik": 1515673,
    "company": "Ultragenyx Pharmaceutical Inc.",
    "days_to_outcome": null,
@@ -14113,7 +14373,7 @@
   {
    "accession_no": "0001104659-26-131254",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:13+00:00",
+   "checked_at": "2026-12-10T00:54:39+00:00",
    "cik": 1739566,
    "company": "Utz Brands, Inc.",
    "days_to_outcome": 6,
@@ -14139,7 +14399,7 @@
   {
    "accession_no": "0001493152-26-053832",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:08+00:00",
+   "checked_at": "2026-12-10T00:54:34+00:00",
    "cik": 2033264,
    "company": "Vertical Data Inc.",
    "days_to_outcome": null,
@@ -14165,7 +14425,7 @@
   {
    "accession_no": "0000947871-26-001045",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 2145089,
    "company": "WINDWARD BIO GROUP AG",
    "days_to_outcome": null,
@@ -14191,7 +14451,7 @@
   {
    "accession_no": "0001072613-26-000927",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 2145089,
    "company": "WINDWARD BIO GROUP AG",
    "days_to_outcome": null,
@@ -14217,7 +14477,7 @@
   {
    "accession_no": "0001072613-26-000927",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 2145089,
    "company": "WINDWARD BIO GROUP AG",
    "days_to_outcome": null,
@@ -14243,7 +14503,7 @@
   {
    "accession_no": "0002093135-26-000006",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:20+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 1866364,
    "company": "Webull Corp",
    "days_to_outcome": null,
@@ -14269,7 +14529,7 @@
   {
    "accession_no": "0001388325-26-000055",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:56:45+00:00",
+   "checked_at": "2026-12-10T00:54:11+00:00",
    "cik": 2145089,
    "company": "Windward Bio Group AG",
    "days_to_outcome": null,
@@ -14295,7 +14555,7 @@
   {
    "accession_no": "0001418812-26-000003",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:17+00:00",
+   "checked_at": "2026-12-10T00:54:43+00:00",
    "cik": 1576789,
    "company": "Wix.com Ltd.",
    "days_to_outcome": null,
@@ -14321,7 +14581,7 @@
   {
    "accession_no": "0001493152-26-053814",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:18+00:00",
+   "checked_at": "2026-12-10T00:54:44+00:00",
    "cik": 2019793,
    "company": "XCF Global, Inc.",
    "days_to_outcome": null,
@@ -14347,7 +14607,7 @@
   {
    "accession_no": "0001654954-26-010062",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:19+00:00",
+   "checked_at": "2026-12-10T00:54:45+00:00",
    "cik": 1684144,
    "company": "Zomedica Corp.",
    "days_to_outcome": null,
@@ -14373,7 +14633,7 @@
   {
    "accession_no": "0001193125-26-471211",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:15+00:00",
+   "checked_at": "2026-12-10T00:54:40+00:00",
    "cik": 1713683,
    "company": "Zscaler, Inc.",
    "days_to_outcome": null,
@@ -14420,7 +14680,7 @@
   {
    "accession_no": "0001140361-26-045329",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:14+00:00",
+   "checked_at": "2026-12-10T00:54:39+00:00",
    "cik": 1907709,
    "company": "vVARDIS Holding AG",
    "days_to_outcome": null,
@@ -14446,7 +14706,7 @@
   {
    "accession_no": "0001104659-26-131280",
    "alert_day": "2026-11-24",
-   "checked_at": "2026-12-08T21:57:14+00:00",
+   "checked_at": "2026-12-10T00:54:39+00:00",
    "cik": 1907709,
    "company": "vVardis Holding AG",
    "days_to_outcome": null,
