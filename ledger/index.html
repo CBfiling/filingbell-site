@@ -22,9 +22,10 @@
 <meta name="twitter:title" content="Alert ledger — FilingBell">
 <meta name="twitter:description" content="Every FilingBell alert, timestamped and hash-chained.">
 <meta name="twitter:image" content="https://getfilingbell.com/profile_picture.png">
-<link rel="stylesheet" href="../site.css?v=4c917cdc09">
+<link rel="stylesheet" href="../site.css?v=a1a82ca168">
 <script>try{var t=localStorage.getItem('fb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <script src="../theme.js?v=34ea638ee7" defer></script>
+<script src="../ref.js?v=a311e700b9" defer></script>
 </head>
 <body>
 
@@ -63,18 +64,25 @@
 
   <h2 id="verify">Check it yourself</h2>
   <ol>
-    <li>Download a record, for example <code>ledger/17.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
+    <li>Download a record, for example <code>ledger/18.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
     <li>Open the record: its <code>prev_sha256</code> must equal the fingerprint of the record before it.</li>
     <li>Or check the whole chain at once with <code>scripts/verify_ledger.py</code>, which reads <a href="../ledger/index.json"><code>ledger/index.json</code></a> and every record.</li>
   </ol>
 
   <h2 id="records">Records</h2>
-  <p>17 records since 2026-11-24, covering 561 alerts.</p>
+  <p>18 records since 2026-11-24, covering 746 alerts.</p>
   <div class="data-frame">
     <table class="data-table">
       <caption>Ledger records, newest first</caption>
       <thead><tr><th scope="col">#</th><th scope="col">Day</th><th scope="col">Alerts</th><th scope="col">SHA-256</th><th scope="col">Record</th></tr></thead>
       <tbody>
+        <tr>
+          <td data-label="#">18</td>
+          <td data-label="Day"><time datetime="2026-12-11">2026-12-11</time></td>
+          <td data-label="Alerts">185</td>
+          <td data-label="SHA-256"><code class="hash">92de69d92ab026c068553d7090630c503702ef36a51f21a571af23ef8b79f784</code></td>
+          <td data-label="Record"><a class="edgar" href="../ledger/18.json">ledger/18.json</a></td>
+        </tr>
         <tr>
           <td data-label="#">17</td>
           <td data-label="Day"><time datetime="2026-12-10">2026-12-10</time></td>
@@ -211,10 +219,11 @@
   <form class="signup" action="https://formspree.io/f/mbdnkwqj" method="POST">
     <label for="footer-email" class="visually-hidden">Email address</label>
     <input type="hidden" name="_subject" value="New FilingBell waitlist signup">
+    <input type="hidden" name="source" value="">
     <input type="email" id="footer-email" name="email" placeholder="you@email.com" autocomplete="email" required>
     <button class="cta" type="submit">Join the waitlist</button>
   </form>
-  <div class="form-note">Join the waitlist &mdash; we'll email you when the daily digest opens. <a class="text-link" href="../privacy/index.html">Privacy</a></div>
+  <div class="form-note">Join the waitlist and we'll email you when the daily digest opens. <a class="text-link" href="../privacy/index.html">Privacy</a></div>
   <nav class="footer-nav" aria-label="About FilingBell">
     <ul>
       <li><a href="../methodology/index.html">Methodology</a></li>

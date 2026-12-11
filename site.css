@@ -315,7 +315,7 @@ nav.wrap { flex-wrap: wrap; }
 
 /* ---------- HERO ---------- */
 header.hero {
-  padding: 40px 0 90px;
+  padding: 40px 24px 90px;   /* keeps .wrap's side padding */
   position: relative;
   overflow: visible;
 }
@@ -346,50 +346,14 @@ h1 {
   font-size: clamp(38px, 6vw, 64px);
   line-height: 1.05;
   margin: 0 0 26px;
-  max-width: 11ch;
+  max-width: 15ch;
 }
 
 .hero-sub {
   font-size: 19px;
   color: var(--fg-dim);
-  max-width: 46ch;
+  max-width: 52ch;
   margin: 0 0 40px;
-}
-
-.hero-sub em { color: var(--fg); font-style: normal; border-bottom: 1px solid var(--red); }
-
-/* Stamp element -- the signature piece (decorative, aria-hidden) */
-.stamp {
-  position: absolute;
-  top: 30px;
-  right: 24px;
-  width: 138px;
-  height: 138px;
-  border: 3px solid var(--red);
-  border-radius: 50%;
-  color: var(--red);
-  font-family: var(--mono);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  transform: rotate(9deg);
-  opacity: 0.9;
-  animation: stampIn 0.5s cubic-bezier(.2,1.4,.4,1) 0.15s both;
-}
-.stamp-inner {
-  font-size: 12px;
-  letter-spacing: 0.06em;
-  line-height: 1.5;
-}
-.stamp-inner .big { font-size: 20px; font-weight: 700; display: block; letter-spacing: 0.08em; }
-
-@keyframes stampIn {
-  from { transform: rotate(9deg) scale(2.4); opacity: 0; }
-  to   { transform: rotate(9deg) scale(1); opacity: 0.9; }
-}
-@media (max-width: 640px) {
-  .stamp { position: static; margin-bottom: 28px; transform: rotate(-3deg); }
 }
 
 /* ---------- SIGNUP FORM ---------- */
@@ -440,8 +404,26 @@ button.cta:hover, a.cta:hover { background: var(--red-hover); }
   margin-top: 12px;
 }
 
+header.hero form.signup { max-width: 560px; }
+.hero-links { font-size: 15px; color: var(--fg-dim); margin: -24px 0 32px; }
+.hero-links a { margin-right: 6px; }
+fieldset.pay-question {
+  flex-basis: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  margin: 8px 0 0;
+  padding: 12px 16px 10px;
+  font-size: 14.5px;
+  color: var(--fg-dim);
+}
+.pay-question legend { padding: 0 6px; color: var(--fg); font-size: 14.5px; }
+.pay-question label { display: block; margin: 6px 0; cursor: pointer; }
+.pay-question input[type="radio"] { accent-color: var(--red); margin-right: 6px; }
+.pay-note { font-family: var(--mono); font-size: 12px; margin: 8px 0 0; }
+
 /* ---------- SECTION SCAFFOLDING ---------- */
 section { padding: 64px 0; border-top: 1px solid var(--rule); }
+section.wrap { padding-top: 64px; padding-bottom: 64px; }  /* .wrap sets padding: 0 24px */
 .section-label {
   font-family: var(--mono);
   font-size: 12px;
@@ -463,13 +445,6 @@ h2 {
 .text-link { color: var(--accent); border-bottom: 1px solid var(--border); text-decoration: none; }
 
 /* ---------- SAMPLE DIGEST TABLE ---------- */
-.digest-frame {
-  background: var(--card-bg);
-  color: var(--card-fg);
-  border-radius: 6px;
-  padding: 4px;
-  box-shadow: var(--card-shadow);
-}
 table { width: 100%; border-collapse: collapse; font-size: 14px; }
 caption {
   caption-side: bottom;
@@ -494,64 +469,6 @@ tbody td { padding: 14px 16px; border-bottom: 1px solid var(--card-rule); vertic
 tbody tr:last-child td { border-bottom: none; }
 .company { font-weight: 600; font-family: var(--body); }
 .ticker { font-family: var(--mono); font-size: 12px; color: var(--card-dim); }
-.badge {
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  padding: 3px 8px;
-  border-radius: 10px;
-  color: #FFFFFF;
-  white-space: nowrap;
-}
-.badge-amber { background: #9A6700; }   /* white 4.87:1 */
-.badge-slate { background: #57606A; }   /* white 6.39:1 */
-
-/* ---------- MOBILE-ONLY: stack the digest table as cards instead of
-   a wide table, since the longer signal labels no longer fit in a row
-   on narrow screens. Desktop table styles above are untouched. ---------- */
-@media (max-width: 640px) {
-  .digest-frame table,
-  .digest-frame caption,
-  .digest-frame thead,
-  .digest-frame tbody,
-  .digest-frame th,
-  .digest-frame td,
-  .digest-frame tr {
-    display: block;
-  }
-  .digest-frame thead { display: none; }
-  .digest-frame tr {
-    border-bottom: 2px solid var(--card-rule);
-    padding: 12px 0;
-  }
-  .digest-frame tbody tr:last-child { border-bottom: none; }
-  .digest-frame td {
-    border-bottom: none;
-    padding: 4px 16px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-  }
-  .digest-frame td[data-label]::before {
-    content: attr(data-label);
-    font-family: var(--mono);
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--card-dim);
-    flex-shrink: 0;
-  }
-  .digest-frame td[data-label="Company"] {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 2px;
-    padding-top: 8px;
-  }
-  .digest-frame td[data-label="Company"]::before { display: none; }
-}
-
 /* ---------- HOW IT WORKS ---------- */
 .steps { display: grid; gap: 28px; }
 .step { display: grid; grid-template-columns: 56px 1fr; gap: 20px; align-items: start; }
@@ -571,12 +488,13 @@ tbody tr:last-child td { border-bottom: none; }
 /* ---------- WHO IT'S FOR ---------- */
 .audience-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
   background: var(--rule);
   border: 1px solid var(--rule);
 }
 .audience-card { background: var(--bg); padding: 24px; }
+@media (max-width: 640px) { .audience-grid { grid-template-columns: 1fr; } }
 .audience-card .tag {
   font-family: var(--mono);
   font-size: 11px;
@@ -589,20 +507,8 @@ tbody tr:last-child td { border-bottom: none; }
 .audience-card p { margin: 0; font-size: 14.5px; color: var(--fg-dim); }
 
 /* ---------- TRACK RECORD ---------- */
-.track-record-box {
-  border: 1px dashed var(--border);
-  border-radius: 6px;
-  padding: 32px;
-  text-align: center;
-}
-.track-record-box .big-label {
-  font-family: var(--mono);
-  font-size: 13px;
-  color: var(--fg-dim);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-.track-record-box p { color: var(--fg-dim); margin: 14px 0 24px; }
+.note { color: var(--fg-dim); font-size: 15px; margin: 0; }
+.more-link { margin: 18px 0 0; font-size: 15px; }
 
 /* ---------- FAQ ---------- */
 .faq { display: grid; gap: 24px; }
