@@ -1,5 +1,5 @@
 {
- "filings_read_30d": 19360,
+ "filings_read_30d": 19359,
  "method": "filingbell.metrics.compute",
  "notice": "FilingBell speed and volume. Operational measures of the software (time from SEC acceptance to the alert email, alert counts, daily-run results), computed from the public alert ledger and stored SEC filing data. They are not investment performance and say nothing about how any security did. Times in minutes; percentiles are nearest-rank. FilingBell surfaces public SEC filings for informational purposes only; it is not investment advice.",
  "speed": {
@@ -231,14 +231,14 @@
    }
   }
  },
- "today": "2026-12-12",
+ "today": "2026-12-13",
  "uptime": {
   "days": 30,
-  "last_send_day": "2026-12-12",
-  "ledger_days": 19,
+  "last_send_day": "2026-12-13",
+  "ledger_days": 20,
   "missing_days": [],
   "runs": {
-   "ok": 26
+   "ok": 27
   }
  },
  "volume": {
@@ -356,7 +356,7 @@
    "5": 83
   },
   "days": 30,
-  "since": "2026-11-13",
+  "since": "2026-11-14",
   "total": 1457,
   "with_ticker": 1426
  },
@@ -415,7 +415,7 @@
    "5": 17
   },
   "days": 7,
-  "since": "2026-12-06",
+  "since": "2026-12-07",
   "total": 311,
   "with_ticker": 301
  }
