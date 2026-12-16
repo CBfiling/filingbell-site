@@ -742,3 +742,10 @@ a.edgar { font-family: var(--mono); font-size: 12.5px; white-space: nowrap; }
 /* Code blocks (API docs, Phase 6) */
 .prose pre { background: var(--surface); color: var(--surface-fg); border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; overflow-x: auto; max-width: 100%; margin: 0 0 16px; }
 .prose pre code { font-family: var(--mono); font-size: 13px; white-space: pre; overflow-wrap: normal; }
+
+/* Sample email page */
+.hero-links a + a { margin-left: 10px; }
+.sample-email { padding-top: 0; }
+.email-frame { display: block; width: 100%; max-width: 680px; height: 860px; margin: 0 auto 12px; border: 1px solid var(--border); border-radius: 4px; background: #fff; }
+.sample-email .note { max-width: 680px; margin: 0 auto; }
+@media (max-width: 640px) { .email-frame { height: 980px; } }
