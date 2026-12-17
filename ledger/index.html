@@ -22,7 +22,7 @@
 <meta name="twitter:title" content="Alert ledger — FilingBell">
 <meta name="twitter:description" content="Every FilingBell alert, timestamped and hash-chained.">
 <meta name="twitter:image" content="https://getfilingbell.com/profile_picture.png">
-<link rel="stylesheet" href="../site.css?v=fb37048888">
+<link rel="stylesheet" href="../site.css?v=f960537a95">
 <script>try{var t=localStorage.getItem('fb-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <script src="../theme.js?v=34ea638ee7" defer></script>
 <script src="../ref.js?v=a311e700b9" defer></script>
@@ -64,18 +64,25 @@
 
   <h2 id="verify">Check it yourself</h2>
   <ol>
-    <li>Download a record, for example <code>ledger/23.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
+    <li>Download a record, for example <code>ledger/24.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
     <li>Open the record: its <code>prev_sha256</code> must equal the fingerprint of the record before it.</li>
     <li>Or check the whole chain at once with <code>scripts/verify_ledger.py</code>, which reads <a href="../ledger/index.json"><code>ledger/index.json</code></a> and every record.</li>
   </ol>
 
   <h2 id="records">Records</h2>
-  <p>23 records since 2026-11-24, covering 912 alerts.</p>
+  <p>24 records since 2026-11-24, covering 980 alerts.</p>
   <div class="data-frame">
     <table class="data-table">
       <caption>Ledger records, newest first</caption>
       <thead><tr><th scope="col">#</th><th scope="col">Day</th><th scope="col">Alerts</th><th scope="col">SHA-256</th><th scope="col">Record</th></tr></thead>
       <tbody>
+        <tr>
+          <td data-label="#">24</td>
+          <td data-label="Day"><time datetime="2026-12-17">2026-12-17</time></td>
+          <td data-label="Alerts">68</td>
+          <td data-label="SHA-256"><code class="hash">5d338eac6b7626c34db838ec72958feaaddba576d194a670f7f104a8e2d0e673</code></td>
+          <td data-label="Record"><a class="edgar" href="../ledger/24.json">ledger/24.json</a></td>
+        </tr>
         <tr>
           <td data-label="#">23</td>
           <td data-label="Day"><time datetime="2026-12-16">2026-12-16</time></td>
@@ -255,6 +262,7 @@
     <label for="footer-email" class="visually-hidden">Email address</label>
     <input type="hidden" name="_subject" value="New FilingBell waitlist signup">
     <input type="hidden" name="source" value="">
+    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <input type="email" id="footer-email" name="email" placeholder="you@email.com" autocomplete="email" required>
     <button class="cta" type="submit">Join the waitlist</button>
   </form>

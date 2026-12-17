@@ -749,3 +749,6 @@ a.edgar { font-family: var(--mono); font-size: 12.5px; white-space: nowrap; }
 .email-frame { display: block; width: 100%; max-width: 680px; height: 860px; margin: 0 auto 12px; border: 1px solid var(--border); border-radius: 4px; background: #fff; }
 .sample-email .note { max-width: 680px; margin: 0 auto; }
 @media (max-width: 640px) { .email-frame { height: 980px; } }
+
+/* Spam honeypot on the waitlist forms (Formspree drops submissions that fill it) */
+.hp { display: none !important; }
