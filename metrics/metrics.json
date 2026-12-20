@@ -1,5 +1,5 @@
 {
- "filings_read_30d": 19001,
+ "filings_read_30d": 18094,
  "method": "filingbell.metrics.compute",
  "notice": "FilingBell speed and volume. Operational measures of the software (time from SEC acceptance to the alert email, alert counts, daily-run results), computed from the public alert ledger and stored SEC filing data. They are not investment performance and say nothing about how any security did. Times in minutes; percentiles are nearest-rank. FilingBell surfaces public SEC filings for informational purposes only; it is not investment advice.",
  "speed": {
@@ -281,11 +281,11 @@
    }
   }
  },
- "today": "2026-12-19",
+ "today": "2026-12-20",
  "uptime": {
   "days": 30,
-  "last_send_day": "2026-12-19",
-  "ledger_days": 26,
+  "last_send_day": "2026-12-20",
+  "ledger_days": 27,
   "missing_days": [],
   "runs": {
    "ok": 31
@@ -294,23 +294,23 @@
  "volume": {
   "by_category": {
    "13G Stake": 53,
-   "Change in Control": 36,
-   "Completed Transaction": 63,
+   "Change in Control": 34,
+   "Completed Transaction": 60,
    "Deal Update": 60,
    "Defensive Measure": 12,
    "Distress": 18,
-   "Going-Private Proposal": 7,
-   "Going-Private Transaction": 4,
-   "Insider Purchase": 565,
+   "Going-Private Proposal": 6,
+   "Going-Private Transaction": 3,
+   "Insider Purchase": 526,
    "Linked Filings": 35,
-   "Listing Status": 199,
-   "Merger Agreement": 59,
-   "Merger Vote": 31,
-   "Ownership Stake": 203,
-   "Process Ended": 5,
-   "Registration": 5,
-   "Strategic Review": 35,
-   "Tender Offer": 21
+   "Listing Status": 182,
+   "Merger Agreement": 54,
+   "Merger Vote": 27,
+   "Ownership Stake": 188,
+   "Process Ended": 4,
+   "Registration": 4,
+   "Strategic Review": 34,
+   "Tender Offer": 17
   },
   "by_day": [
    {
@@ -388,29 +388,25 @@
    {
     "alerts": 93,
     "day": "2026-11-23"
-   },
-   {
-    "alerts": 94,
-    "day": "2026-11-20"
    }
   ],
   "by_source": {
    "crosslink": 35,
-   "events": 95,
-   "form4": 565,
-   "form8k": 460,
-   "sc13d": 256
+   "events": 83,
+   "form4": 526,
+   "form8k": 432,
+   "sc13d": 241
   },
   "by_strength": {
-   "2": 282,
-   "3": 682,
-   "4": 352,
-   "5": 95
+   "2": 262,
+   "3": 640,
+   "4": 331,
+   "5": 84
   },
   "days": 30,
-  "since": "2026-11-20",
-  "total": 1411,
-  "with_ticker": 1371
+  "since": "2026-11-21",
+  "total": 1317,
+  "with_ticker": 1278
  },
  "volume_7d": {
   "by_category": {
@@ -467,7 +463,7 @@
    "5": 29
   },
   "days": 7,
-  "since": "2026-12-13",
+  "since": "2026-12-14",
   "total": 392,
   "with_ticker": 377
  }
