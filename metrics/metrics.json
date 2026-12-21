@@ -281,11 +281,11 @@
    }
   }
  },
- "today": "2026-12-20",
+ "today": "2026-12-21",
  "uptime": {
   "days": 30,
-  "last_send_day": "2026-12-20",
-  "ledger_days": 27,
+  "last_send_day": "2026-12-21",
+  "ledger_days": 28,
   "missing_days": [],
   "runs": {
    "ok": 31
@@ -404,28 +404,27 @@
    "5": 84
   },
   "days": 30,
-  "since": "2026-11-21",
+  "since": "2026-11-22",
   "total": 1317,
   "with_ticker": 1278
  },
  "volume_7d": {
   "by_category": {
    "13G Stake": 10,
-   "Change in Control": 12,
-   "Completed Transaction": 19,
-   "Deal Update": 17,
+   "Change in Control": 9,
+   "Completed Transaction": 15,
+   "Deal Update": 16,
    "Defensive Measure": 3,
    "Distress": 7,
-   "Going-Private Proposal": 2,
-   "Insider Purchase": 174,
-   "Linked Filings": 13,
-   "Listing Status": 35,
-   "Merger Agreement": 20,
-   "Merger Vote": 10,
-   "Ownership Stake": 52,
+   "Insider Purchase": 142,
+   "Linked Filings": 9,
+   "Listing Status": 29,
+   "Merger Agreement": 15,
+   "Merger Vote": 7,
+   "Ownership Stake": 48,
    "Registration": 1,
-   "Strategic Review": 8,
-   "Tender Offer": 9
+   "Strategic Review": 7,
+   "Tender Offer": 6
   },
   "by_day": [
    {
@@ -443,28 +442,24 @@
    {
     "alerts": 77,
     "day": "2026-12-15"
-   },
-   {
-    "alerts": 68,
-    "day": "2026-12-14"
    }
   ],
   "by_source": {
-   "crosslink": 13,
-   "events": 26,
-   "form4": 174,
-   "form8k": 117,
-   "sc13d": 62
+   "crosslink": 9,
+   "events": 20,
+   "form4": 142,
+   "form8k": 95,
+   "sc13d": 58
   },
   "by_strength": {
-   "2": 53,
-   "3": 203,
-   "4": 107,
-   "5": 29
+   "2": 46,
+   "3": 165,
+   "4": 91,
+   "5": 22
   },
   "days": 7,
-  "since": "2026-12-14",
-  "total": 392,
-  "with_ticker": 377
+  "since": "2026-12-15",
+  "total": 324,
+  "with_ticker": 311
  }
 }
