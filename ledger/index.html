@@ -64,18 +64,25 @@
 
   <h2 id="verify">Check it yourself</h2>
   <ol>
-    <li>Download a record, for example <code>ledger/32.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
+    <li>Download a record, for example <code>ledger/33.json</code>, and compute its SHA-256 (on macOS or Linux: <code>shasum -a 256 FILE</code>; on Windows: <code>certutil -hashfile FILE SHA256</code>). It must equal the fingerprint listed for it.</li>
     <li>Open the record: its <code>prev_sha256</code> must equal the fingerprint of the record before it.</li>
     <li>Or check the whole chain at once with <code>scripts/verify_ledger.py</code>, which reads <a href="../ledger/index.json"><code>ledger/index.json</code></a> and every record.</li>
   </ol>
 
   <h2 id="records">Records</h2>
-  <p>32 records since 2026-11-24, covering 1306 alerts.</p>
+  <p>33 records since 2026-11-24, covering 1306 alerts.</p>
   <div class="data-frame">
     <table class="data-table">
       <caption>Ledger records, newest first</caption>
       <thead><tr><th scope="col">#</th><th scope="col">Day</th><th scope="col">Alerts</th><th scope="col">SHA-256</th><th scope="col">Record</th></tr></thead>
       <tbody>
+        <tr>
+          <td data-label="#">33</td>
+          <td data-label="Day"><time datetime="2026-12-26">2026-12-26</time></td>
+          <td data-label="Alerts">0</td>
+          <td data-label="SHA-256"><code class="hash">4ec1acefe7dfeaf5df8da60aaaa28d11941ab063438da8cc5c714a28cc83d492</code></td>
+          <td data-label="Record"><a class="edgar" href="../ledger/33.json">ledger/33.json</a></td>
+        </tr>
         <tr>
           <td data-label="#">32</td>
           <td data-label="Day"><time datetime="2026-12-25">2026-12-25</time></td>
