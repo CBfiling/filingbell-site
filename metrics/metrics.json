@@ -183,27 +183,17 @@
     "sent_median_min": 485.3,
     "sent_p90_min": 1021.9,
     "timed": 69
-   },
-   {
-    "alerts": 30,
-    "day": "2026-11-28",
-    "inconsistent": 0,
-    "seen_median_min": 1265.5,
-    "seen_p90_min": 1479.4,
-    "sent_median_min": 1265.6,
-    "sent_p90_min": 1480.3,
-    "timed": 30
    }
   ],
   "by_source": {
    "crosslink": {
-    "alerts": 37,
+    "alerts": 36,
     "inconsistent": 0,
-    "seen_median_min": 1101.1,
+    "seen_median_min": 1057.5,
     "seen_p90_min": 4602.6,
-    "sent_median_min": 1101.2,
+    "sent_median_min": 1058.5,
     "sent_p90_min": 4604.7,
-    "timed": 37
+    "timed": 36
    },
    "events": {
     "alerts": 85,
@@ -215,22 +205,22 @@
     "timed": 85
    },
    "form4": {
-    "alerts": 286,
+    "alerts": 280,
     "inconsistent": 0,
-    "seen_median_min": 1107.3,
+    "seen_median_min": 1099.0,
     "seen_p90_min": 2506.6,
-    "sent_median_min": 1107.8,
+    "sent_median_min": 1100.0,
     "sent_p90_min": 2509.2,
-    "timed": 286
+    "timed": 280
    },
    "form8k": {
-    "alerts": 422,
+    "alerts": 402,
     "inconsistent": 0,
-    "seen_median_min": 1197.5,
-    "seen_p90_min": 2015.9,
-    "sent_median_min": 1200.0,
-    "sent_p90_min": 2023.2,
-    "timed": 422
+    "seen_median_min": 1173.7,
+    "seen_p90_min": 2299.8,
+    "sent_median_min": 1175.8,
+    "sent_p90_min": 2306.6,
+    "timed": 402
    },
    "other": {
     "alerts": 44,
@@ -242,24 +232,24 @@
     "timed": 0
    },
    "sc13d": {
-    "alerts": 239,
+    "alerts": 236,
     "inconsistent": 0,
-    "seen_median_min": 1137.0,
+    "seen_median_min": 1126.0,
     "seen_p90_min": 3963.0,
-    "sent_median_min": 1137.1,
+    "sent_median_min": 1126.2,
     "sent_p90_min": 3963.5,
-    "timed": 239
+    "timed": 236
    }
   },
   "windows": {
    "30d": {
-    "alerts": 1113,
+    "alerts": 1083,
     "inconsistent": 0,
-    "seen_median_min": 1157.8,
-    "seen_p90_min": 2502.8,
-    "sent_median_min": 1159.7,
-    "sent_p90_min": 2506.6,
-    "timed": 1069
+    "seen_median_min": 1148.7,
+    "seen_p90_min": 2530.9,
+    "sent_median_min": 1150.5,
+    "sent_p90_min": 2538.0,
+    "timed": 1039
    },
    "7d": {
     "alerts": 190,
@@ -281,10 +271,10 @@
    }
   }
  },
- "today": "2026-12-27",
+ "today": "2026-12-28",
  "uptime": {
   "days": 30,
-  "last_send_day": "2026-12-27",
+  "last_send_day": "2026-12-28",
   "ledger_days": 30,
   "missing_days": [],
   "runs": {
@@ -400,27 +390,26 @@
    "5": 77
   },
   "days": 30,
-  "since": "2026-11-28",
+  "since": "2026-11-29",
   "total": 1249,
   "with_ticker": 1212
  },
  "volume_7d": {
   "by_category": {
-   "13G Stake": 6,
-   "Change in Control": 7,
-   "Completed Transaction": 15,
-   "Deal Update": 16,
-   "Defensive Measure": 1,
-   "Distress": 4,
-   "Insider Purchase": 67,
-   "Linked Filings": 5,
-   "Listing Status": 26,
-   "Merger Agreement": 9,
-   "Merger Vote": 6,
-   "Ownership Stake": 36,
+   "13G Stake": 4,
+   "Change in Control": 4,
+   "Completed Transaction": 9,
+   "Deal Update": 9,
+   "Distress": 3,
+   "Insider Purchase": 43,
+   "Linked Filings": 3,
+   "Listing Status": 20,
+   "Merger Agreement": 5,
+   "Merger Vote": 4,
+   "Ownership Stake": 22,
    "Process Ended": 1,
-   "Strategic Review": 6,
-   "Tender Offer": 7
+   "Strategic Review": 4,
+   "Tender Offer": 2
   },
   "by_day": [
    {
@@ -430,28 +419,24 @@
    {
     "alerts": 60,
     "day": "2026-12-22"
-   },
-   {
-    "alerts": 79,
-    "day": "2026-12-21"
    }
   ],
   "by_source": {
-   "crosslink": 5,
-   "events": 16,
-   "form4": 67,
-   "form8k": 82,
-   "sc13d": 42
+   "crosslink": 3,
+   "events": 7,
+   "form4": 43,
+   "form8k": 54,
+   "sc13d": 26
   },
   "by_strength": {
-   "2": 40,
-   "3": 115,
-   "4": 40,
-   "5": 17
+   "2": 28,
+   "3": 67,
+   "4": 27,
+   "5": 11
   },
   "days": 7,
-  "since": "2026-12-21",
-  "total": 212,
-  "with_ticker": 208
+  "since": "2026-12-22",
+  "total": 133,
+  "with_ticker": 131
  }
 }
