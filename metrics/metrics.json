@@ -1,9 +1,19 @@
 {
- "filings_read_30d": 17782,
+ "filings_read_30d": 17151,
  "method": "filingbell.metrics.compute",
  "notice": "FilingBell speed and volume. Operational measures of the software (time from SEC acceptance to the alert email, alert counts, daily-run results), computed from the public alert ledger and stored SEC filing data. They are not investment performance and say nothing about how any security did. Times in minutes; percentiles are nearest-rank. FilingBell surfaces public SEC filings for informational purposes only; it is not investment advice.",
  "speed": {
   "by_day": [
+   {
+    "alerts": 48,
+    "day": "2027-01-01",
+    "inconsistent": 0,
+    "seen_median_min": 1255.1,
+    "seen_p90_min": 1868.5,
+    "sent_median_min": 1256.4,
+    "sent_p90_min": 1869.5,
+    "timed": 48
+   },
    {
     "alerts": 72,
     "day": "2026-12-31",
@@ -183,54 +193,44 @@
     "sent_median_min": 929.6,
     "sent_p90_min": 1527.4,
     "timed": 62
-   },
-   {
-    "alerts": 50,
-    "day": "2026-12-02",
-    "inconsistent": 0,
-    "seen_median_min": 644.8,
-    "seen_p90_min": 1197.4,
-    "sent_median_min": 646.9,
-    "sent_p90_min": 1200.0,
-    "timed": 50
    }
   ],
   "by_source": {
    "crosslink": {
-    "alerts": 36,
+    "alerts": 37,
     "inconsistent": 0,
-    "seen_median_min": 1101.1,
+    "seen_median_min": 1113.3,
     "seen_p90_min": 4602.6,
-    "sent_median_min": 1101.2,
+    "sent_median_min": 1116.1,
     "sent_p90_min": 4604.7,
-    "timed": 36
+    "timed": 37
    },
    "events": {
-    "alerts": 100,
+    "alerts": 98,
     "inconsistent": 0,
-    "seen_median_min": 1327.6,
-    "seen_p90_min": 3130.5,
-    "sent_median_min": 1327.6,
-    "sent_p90_min": 3130.6,
-    "timed": 100
+    "seen_median_min": 1399.7,
+    "seen_p90_min": 3175.8,
+    "sent_median_min": 1399.8,
+    "sent_p90_min": 3175.9,
+    "timed": 98
    },
    "form4": {
     "alerts": 284,
     "inconsistent": 0,
-    "seen_median_min": 1145.2,
+    "seen_median_min": 1163.6,
     "seen_p90_min": 2640.2,
-    "sent_median_min": 1145.7,
+    "sent_median_min": 1165.0,
     "sent_p90_min": 2642.0,
     "timed": 284
    },
    "form8k": {
-    "alerts": 426,
+    "alerts": 429,
     "inconsistent": 0,
-    "seen_median_min": 1223.3,
-    "seen_p90_min": 2560.1,
-    "sent_median_min": 1225.3,
-    "sent_p90_min": 2562.3,
-    "timed": 426
+    "seen_median_min": 1243.0,
+    "seen_p90_min": 2603.7,
+    "sent_median_min": 1244.6,
+    "sent_p90_min": 2606.6,
+    "timed": 429
    },
    "other": {
     "alerts": 44,
@@ -242,49 +242,49 @@
     "timed": 0
    },
    "sc13d": {
-    "alerts": 262,
+    "alerts": 258,
     "inconsistent": 0,
-    "seen_median_min": 1187.1,
-    "seen_p90_min": 3511.1,
-    "sent_median_min": 1187.2,
-    "sent_p90_min": 3511.5,
-    "timed": 262
+    "seen_median_min": 1200.7,
+    "seen_p90_min": 3791.3,
+    "sent_median_min": 1200.9,
+    "sent_p90_min": 3791.8,
+    "timed": 258
    }
   },
   "windows": {
    "30d": {
-    "alerts": 1152,
+    "alerts": 1150,
     "inconsistent": 0,
-    "seen_median_min": 1200.1,
+    "seen_median_min": 1210.4,
     "seen_p90_min": 2736.3,
-    "sent_median_min": 1200.9,
+    "sent_median_min": 1212.2,
     "sent_p90_min": 2736.4,
-    "timed": 1108
+    "timed": 1106
    },
    "7d": {
-    "alerts": 138,
+    "alerts": 186,
     "inconsistent": 0,
-    "seen_median_min": 1423.6,
-    "seen_p90_min": 2887.0,
-    "sent_median_min": 1423.7,
-    "sent_p90_min": 2887.4,
-    "timed": 138
+    "seen_median_min": 1268.1,
+    "seen_p90_min": 2681.2,
+    "sent_median_min": 1268.2,
+    "sent_p90_min": 2684.7,
+    "timed": 186
    },
    "all": {
-    "alerts": 1444,
+    "alerts": 1492,
     "inconsistent": 0,
-    "seen_median_min": 1219.1,
-    "seen_p90_min": 2560.1,
-    "sent_median_min": 1220.9,
-    "sent_p90_min": 2562.3,
-    "timed": 1400
+    "seen_median_min": 1224.8,
+    "seen_p90_min": 2530.9,
+    "sent_median_min": 1225.8,
+    "sent_p90_min": 2538.0,
+    "timed": 1448
    }
   }
  },
- "today": "2026-12-31",
+ "today": "2027-01-01",
  "uptime": {
   "days": 30,
-  "last_send_day": "2026-12-31",
+  "last_send_day": "2027-01-01",
   "ledger_days": 30,
   "missing_days": [],
   "runs": {
@@ -293,26 +293,30 @@
  },
  "volume": {
   "by_category": {
-   "13G Stake": 50,
-   "Change in Control": 35,
+   "13G Stake": 43,
+   "Change in Control": 33,
    "Completed Transaction": 69,
-   "Deal Update": 71,
+   "Deal Update": 75,
    "Defensive Measure": 7,
-   "Distress": 21,
-   "Going-Private Proposal": 7,
+   "Distress": 23,
+   "Going-Private Proposal": 6,
    "Going-Private Transaction": 1,
-   "Insider Purchase": 456,
-   "Linked Filings": 36,
-   "Listing Status": 166,
+   "Insider Purchase": 449,
+   "Linked Filings": 35,
+   "Listing Status": 167,
    "Merger Agreement": 43,
-   "Merger Vote": 35,
-   "Ownership Stake": 199,
-   "Process Ended": 4,
+   "Merger Vote": 36,
+   "Ownership Stake": 193,
+   "Process Ended": 3,
    "Registration": 3,
-   "Strategic Review": 31,
-   "Tender Offer": 26
+   "Strategic Review": 30,
+   "Tender Offer": 25
   },
   "by_day": [
+   {
+    "alerts": 51,
+    "day": "2026-12-31"
+   },
    {
     "alerts": 40,
     "day": "2026-12-30"
@@ -384,49 +388,49 @@
    {
     "alerts": 62,
     "day": "2026-12-03"
-   },
-   {
-    "alerts": 70,
-    "day": "2026-12-02"
    }
   ],
   "by_source": {
-   "crosslink": 36,
-   "events": 95,
-   "form4": 456,
-   "form8k": 424,
-   "sc13d": 249
+   "crosslink": 35,
+   "events": 93,
+   "form4": 449,
+   "form8k": 428,
+   "sc13d": 236
   },
   "by_strength": {
-   "2": 244,
-   "3": 635,
-   "4": 308,
+   "2": 235,
+   "3": 637,
+   "4": 296,
    "5": 73
   },
   "days": 30,
-  "since": "2026-12-02",
-  "total": 1260,
-  "with_ticker": 1220
+  "since": "2026-12-03",
+  "total": 1241,
+  "with_ticker": 1203
  },
  "volume_7d": {
   "by_category": {
-   "13G Stake": 5,
-   "Change in Control": 5,
-   "Completed Transaction": 13,
-   "Deal Update": 13,
+   "13G Stake": 7,
+   "Change in Control": 8,
+   "Completed Transaction": 15,
+   "Deal Update": 20,
    "Defensive Measure": 2,
-   "Distress": 2,
+   "Distress": 4,
    "Going-Private Proposal": 3,
-   "Insider Purchase": 40,
-   "Linked Filings": 2,
-   "Listing Status": 17,
-   "Merger Agreement": 2,
-   "Merger Vote": 9,
-   "Ownership Stake": 30,
+   "Insider Purchase": 51,
+   "Linked Filings": 3,
+   "Listing Status": 29,
+   "Merger Agreement": 4,
+   "Merger Vote": 11,
+   "Ownership Stake": 37,
    "Strategic Review": 2,
    "Tender Offer": 9
   },
   "by_day": [
+   {
+    "alerts": 51,
+    "day": "2026-12-31"
+   },
    {
     "alerts": 40,
     "day": "2026-12-30"
@@ -441,21 +445,21 @@
    }
   ],
   "by_source": {
-   "crosslink": 2,
-   "events": 22,
-   "form4": 40,
-   "form8k": 55,
-   "sc13d": 35
+   "crosslink": 3,
+   "events": 25,
+   "form4": 51,
+   "form8k": 82,
+   "sc13d": 44
   },
   "by_strength": {
-   "2": 31,
-   "3": 78,
-   "4": 39,
-   "5": 6
+   "2": 45,
+   "3": 104,
+   "4": 48,
+   "5": 8
   },
   "days": 7,
-  "since": "2026-12-25",
-  "total": 154,
-  "with_ticker": 149
+  "since": "2026-12-26",
+  "total": 205,
+  "with_ticker": 198
  }
 }
